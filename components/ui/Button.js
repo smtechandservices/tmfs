@@ -7,6 +7,7 @@ export const BUTTON = {
   accent: `${BASE} border-brand bg-brand text-white hover:-translate-y-[1px] hover:border-brand-bright hover:bg-brand-bright hover:text-white hover:shadow-[0_8px_24px_rgba(219,20,28,.28)]`,
   navy: `${BASE} border-blue bg-blue text-white hover:-translate-y-[1px] hover:border-blue-mid hover:bg-blue-mid hover:text-white hover:shadow-[0_8px_24px_rgba(24,0,173,.18)]`,
   line: `${BASE} border-blue bg-transparent text-blue hover:bg-blue hover:text-white`,
+  white: `${BASE} border-white bg-white text-brand shadow-[0_8px_24px_rgba(0,0,0,.25)] hover:-translate-y-[1px] hover:border-brand hover:bg-brand hover:text-white`,
   lineLight: `${BASE} border-white bg-transparent text-white hover:border-white hover:bg-white hover:text-blue`,
 };
 

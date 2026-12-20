@@ -31,23 +31,28 @@ function Crumbs({ crumbs }) {
 
 export function Hero({ content, crumbs }) {
   return (
-    <section className="relative flex h-[625px] items-center overflow-hidden bg-blue-deep pt-[92px] max-[900px]:h-[460px] max-[480px]:h-[380px] max-[480px]:pt-[72px]">
+    <section className="relative flex h-[625px] items-center overflow-hidden bg-blue-deep pt-[100px] max-[900px]:h-auto max-[900px]:min-h-[460px] max-[900px]:pb-[40px] max-[480px]:min-h-[380px] max-[480px]:pt-[84px] max-[480px]:pb-[32px]">
       <div className="absolute inset-0 z-0">
         <div className="absolute inset-0 bg-[radial-gradient(at_75%_30%,rgba(219,20,28,.18)_0%,transparent_55%),radial-gradient(at_20%_80%,rgba(74,144,226,.12)_0%,transparent_50%),linear-gradient(135deg,#100a75_0%,#0b0652_50%,#060333_100%)]" />
         <div className="absolute inset-0 bg-[linear-gradient(#fff_1px,transparent_1px),linear-gradient(90deg,#fff_1px,transparent_1px)] bg-[size:64px_64px] bg-[position:-1px_-1px] opacity-[.06] [mask-image:radial-gradient(at_60%,#000_0%,transparent_70%)] max-[900px]:opacity-0" />
       </div>
       <div className="relative z-[2] mx-auto w-full max-w-[1320px] px-[24px] max-[480px]:px-[18px]">
         <Crumbs crumbs={crumbs} />
-        <h1 className="mb-[18px] text-[40px] leading-[60px] font-semibold tracking-[-.5px] text-white max-[900px]:text-[30px] max-[900px]:leading-[40px] max-[480px]:text-[24px] max-[480px]:leading-[32px]">
+        <h1 className="mb-[18px] text-[48px] leading-[1.15] font-bold tracking-[-.02em] text-white max-[900px]:text-[36px] max-[480px]:text-[30px] max-[480px]:leading-[1.2]">
           {content.title.map((line) => (
             <span key={line} className="block">
               {line}
             </span>
           ))}
         </h1>
-        <p className="mb-[28px] max-w-[560px] text-[15px] leading-[24px] text-white/80 max-[900px]:mb-[14px] max-[900px]:max-w-full max-[900px]:text-[14px] max-[900px]:leading-[22px] max-[480px]:mb-0 max-[480px]:text-[13px] max-[480px]:leading-[20px]">
+        <p className="mb-[28px] max-w-[560px] text-[16px] leading-[26px] text-white/80 max-[900px]:mb-[20px] max-[900px]:max-w-full max-[900px]:text-[14px] max-[900px]:leading-[22px] max-[480px]:text-[13.5px] max-[480px]:leading-[21px]">
           {content.lead}
         </p>
+        <div className="mb-[24px] max-[900px]:mb-0">
+          <Button href="/contact" variant="white">
+            Talk to an Expert
+          </Button>
+        </div>
         <ul className="flex flex-wrap gap-x-[10px] gap-y-[8px] max-[900px]:hidden">
           {content.chips.map((chip) => (
             <li key={chip} className="inline-flex items-center gap-[6px] rounded-full border border-white/[.22] bg-white/[.08] py-[7px] pr-[12px] pl-[10px] text-[12.5px] font-medium tracking-[.1px] text-white backdrop-blur-[6px]">

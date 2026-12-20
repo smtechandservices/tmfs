@@ -1,4 +1,6 @@
 
+import { SITE } from '@/content/site';
+
 export const metadata = {
   title: 'Terms of Service',
   description: 'The terms that apply when you engage Time Machine Financial Services.',
@@ -36,7 +38,7 @@ const SECTIONS = [
   },
   {
     h: '8. Contact',
-    p: 'Questions about these terms can be sent to info@timemachine.ae or +971 58 142 7348.',
+    p: `Questions about these terms can be sent to ${SITE.email} or ${SITE.phoneDisplay}.`,
   },
 ];
 

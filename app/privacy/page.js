@@ -1,4 +1,6 @@
 
+import { SITE } from '@/content/site';
+
 export const metadata = {
   title: 'Privacy Policy',
   description: 'How Time Machine Financial Services collects, uses and protects your information.',
@@ -32,7 +34,7 @@ const SECTIONS = [
   },
   {
     h: '7. Contact',
-    p: 'Questions about this policy can be sent to info@timemachine.ae or +971 58 142 7348.',
+    p: `Questions about this policy can be sent to ${SITE.email} or ${SITE.phoneDisplay}.`,
   },
 ];
 

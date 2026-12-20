@@ -56,7 +56,7 @@ export const metadata = {
   },
   // Favicon and home-screen icon use the same badge as the site logo.
   icons: {
-    icon: '/logo.png',
+    icon: [{ url: '/icon.svg', type: 'image/svg+xml' }, { url: '/logo.png', type: 'image/png' }],
     apple: '/logo.png',
   },
   robots: {
