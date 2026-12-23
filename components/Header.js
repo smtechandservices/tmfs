@@ -27,7 +27,7 @@ const HEAD = 'mb-[4px] border-b border-brand-light px-[14px] pt-[6px] pb-[10px] 
 function MenuLink({ item, small = false, chevron = false }) {
   return (
     <a href={item.href} className={`block rounded-[8px] px-[14px] transition-colors duration-150 hover:bg-soft ${chevron ? 'group-hover/sub:bg-soft' : ''} ${small ? 'py-[9px]' : 'py-[11px]'}`}>
-      <span className={`mb-[2px] flex items-center font-medium leading-[1.3] text-blue ${small ? 'text-[13.5px]' : 'text-[14px]'}`}>
+      <span className={`mb-[2px] flex items-center font-medium leading-[1.3] text-black ${small ? 'text-[13.5px]' : 'text-[14px]'}`}>
         {item.title}
         {chevron && (
           <Icon name="chevron-right" size={14} className="ml-[6px] text-brand opacity-55 transition-[transform,opacity] duration-200 group-hover/sub:translate-x-[2px] group-hover/sub:opacity-100" />
@@ -115,7 +115,7 @@ function MobileMenu({ open, onClose }) {
           <a href="/" aria-label={`${SITE.name}, home`}>
             <Logo title={SITE.name} className="block h-[68px] w-[68px]" />
           </a>
-          <button type="button" onClick={onClose} aria-label="Close menu" className="flex h-[38px] w-[38px] cursor-pointer items-center justify-center rounded-[8px] bg-grey text-blue hover:bg-rule">
+          <button type="button" onClick={onClose} aria-label="Close menu" className="flex h-[38px] w-[38px] cursor-pointer items-center justify-center rounded-[8px] bg-grey text-black hover:bg-rule">
             <Icon name="x" size={20} />
           </button>
         </div>
@@ -129,7 +129,7 @@ function MobileMenu({ open, onClose }) {
                   type="button"
                   aria-expanded={isOpen}
                   onClick={() => setSection(isOpen ? -1 : i)}
-                  className="flex w-full cursor-pointer items-center justify-between gap-[12px] px-[2px] py-[15px] text-left font-display text-[15.5px] font-semibold tracking-[-.01em] text-blue hover:text-brand"
+                  className="flex w-full cursor-pointer items-center justify-between gap-[12px] px-[2px] py-[15px] text-left font-display text-[15.5px] font-semibold tracking-[-.01em] text-black hover:text-brand"
                 >
                   <span>{g.label}</span>
                   <Icon name="chevron-down" size={18} className={`text-brand transition-transform duration-[280ms] ${isOpen ? 'rotate-180' : ''}`} />
@@ -140,7 +140,7 @@ function MobileMenu({ open, onClose }) {
                       <a
                         key={item.href}
                         href={item.href}
-                        className="flex items-center justify-between border-t border-rule-soft py-[11px] pr-[2px] pl-[14px] text-[14px] text-blue last:pb-[14px] hover:text-brand"
+                        className="flex items-center justify-between border-t border-rule-soft py-[11px] pr-[2px] pl-[14px] text-[14px] text-black last:pb-[14px] hover:text-brand"
                       >
                         {item.title}
                         <Icon name="chevron-right" size={16} className="text-slate-2" />
@@ -158,10 +158,10 @@ function MobileMenu({ open, onClose }) {
             Contact Us <Icon name="arrow-right" size={16} />
           </a>
           <div className="mt-[16px] flex flex-col gap-[8px] text-[13px]">
-            <a href={`tel:${SITE.phone}`} className="flex items-center gap-[8px] text-slate hover:text-blue">
+            <a href={`tel:${SITE.phone}`} className="flex items-center gap-[8px] text-slate hover:text-black">
               <Icon name="phone" size={14} /> {SITE.phoneDisplay}
             </a>
-            <a href={SITE.emailHref} className="flex items-center gap-[8px] text-slate hover:text-blue">
+            <a href={SITE.emailHref} className="flex items-center gap-[8px] text-slate hover:text-black">
               <Icon name="mail" size={14} /> {SITE.email}
             </a>
           </div>
@@ -195,8 +195,8 @@ export default function Header() {
 
   // Transparent over a dark hero until the page scrolls; solid everywhere else.
   const solid = !overHero || scrolled;
-  const linkColor = solid ? 'text-blue group-hover/nav:text-brand' : 'text-white group-hover/nav:text-white';
-  const iconColor = solid ? 'text-blue hover:bg-grey' : 'text-white hover:bg-white/[.12]';
+  const linkColor = solid ? 'text-black group-hover/nav:text-brand' : 'text-white group-hover/nav:text-white';
+  const iconColor = solid ? 'text-black hover:bg-grey' : 'text-white hover:bg-white/[.12]';
 
   return (
     <>

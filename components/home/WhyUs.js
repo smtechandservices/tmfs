@@ -5,11 +5,11 @@ import { DIFFERENTIATORS } from '@/content/home';
 
 export default function WhyUs({ content = DIFFERENTIATORS }) {
   return (
-    <section className="relative overflow-hidden bg-[linear-gradient(#fafbfd_0%,#f2f5f9_100%)] py-[120px] before:pointer-events-none before:absolute before:-top-[120px] before:-left-[160px] before:h-[540px] before:w-[540px] before:rounded-full before:bg-[radial-gradient(circle,rgba(219,20,28,.12)_0%,rgba(219,20,28,.03)_45%,transparent_70%)] before:blur-[30px] before:content-[''] after:pointer-events-none after:absolute after:-right-[180px] after:-bottom-[160px] after:h-[580px] after:w-[580px] after:rounded-full after:bg-[radial-gradient(circle,rgba(24,0,173,.12)_0%,rgba(24,0,173,.04)_40%,transparent_70%)] after:blur-[30px] after:content-[''] max-[1100px]:py-[80px] max-md:py-[56px]">
+    <section className="relative overflow-hidden bg-[linear-gradient(#fafbfd_0%,#f2f5f9_100%)] py-[120px] before:pointer-events-none before:absolute before:-top-[120px] before:-left-[160px] before:h-[540px] before:w-[540px] before:rounded-full before:bg-[radial-gradient(circle,rgba(219,20,28,.12)_0%,rgba(219,20,28,.03)_45%,transparent_70%)] before:blur-[30px] before:content-[''] after:pointer-events-none after:absolute after:-right-[180px] after:-bottom-[160px] after:h-[580px] after:w-[580px] after:rounded-full after:bg-[radial-gradient(circle,rgba(92,107,192,.12)_0%,rgba(92,107,192,.04)_40%,transparent_70%)] after:blur-[30px] after:content-[''] max-[1100px]:py-[80px] max-md:py-[56px]">
       <div className="mx-auto max-w-[1320px] px-[24px]">
         <Reveal className="relative z-[1] mx-auto mb-[64px] max-w-[760px] text-center max-md:mb-[36px]">
           <Eyebrow className="mb-[20px]">{content.eyebrow}</Eyebrow>
-          <h2 className="mb-[22px] text-[clamp(32px,3.6vw,54px)] leading-[1.08] font-extrabold tracking-[-.028em] text-blue max-md:text-[26px]">
+          <h2 className="mb-[22px] text-[clamp(32px,3.6vw,54px)] leading-[1.08] font-extrabold tracking-[-.028em] text-black max-md:text-[26px]">
             <Rich value={content.title} />
           </h2>
           <p className="mx-auto max-w-[620px] text-[16px] leading-[1.7] text-slate max-md:text-[14px]">{content.intro}</p>
@@ -28,7 +28,7 @@ export default function WhyUs({ content = DIFFERENTIATORS }) {
               <span className="relative z-[1] mb-[28px] flex h-[56px] w-[56px] items-center justify-center rounded-t-[14px] bg-brand text-white shadow-[0_8px_20px_rgba(219,20,28,.3)] transition-[background,transform,box-shadow] duration-300 group-hover/adv:scale-[1.06] group-hover/adv:-rotate-6 group-hover/adv:bg-brand-bright max-md:mb-[14px] max-md:h-[38px] max-md:w-[38px]">
                 <Icon name={item.icon} size={26} stroke={1.6} />
               </span>
-              <h3 className="relative z-[1] mb-[12px] font-display text-[17px] leading-[1.28] font-bold tracking-[-.016em] text-blue max-md:mb-[8px] max-md:text-[13px]">{item.title}</h3>
+              <h3 className="relative z-[1] mb-[12px] font-display text-[17px] leading-[1.28] font-bold tracking-[-.016em] text-black max-md:mb-[8px] max-md:text-[13px]">{item.title}</h3>
               <p className="relative z-[1] text-[13.5px] leading-[1.65] text-slate max-md:text-[11.5px] max-md:leading-[1.5]">{item.desc}</p>
             </Reveal>
           ))}

@@ -138,7 +138,7 @@ function ItemCard({ item, large }) {
   return (
     <div className={`rounded-[18px] border border-line bg-white ${large ? 'p-[30px]' : 'p-[22px]'}`}>
       <div className="mb-[8px] flex items-center gap-[8px]">
-        <h3 className={`font-semibold tracking-[-.01em] text-blue ${large ? 'text-[20px]' : 'text-[17px]'}`}>{item.title}</h3>
+        <h3 className={`font-semibold tracking-[-.01em] text-black ${large ? 'text-[20px]' : 'text-[17px]'}`}>{item.title}</h3>
         {item.badge && (
           <span className="rounded-full bg-brand-tint px-[9px] py-[2px] font-mono text-[9px] font-bold uppercase tracking-[.1em] text-brand">
             {item.badge}

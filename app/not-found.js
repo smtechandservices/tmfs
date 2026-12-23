@@ -19,7 +19,7 @@ export default function NotFound() {
         <a href={SITE.whatsapp} target="_blank" rel="noopener" className="flex min-h-[52px] items-center rounded-full bg-blue px-[28px] py-[15px] text-[15px] font-bold text-white hover:bg-brand hover:text-white">
           Chat on WhatsApp
         </a>
-        <a href="/" className="flex min-h-[52px] items-center px-[12px] text-[15px] font-bold text-blue hover:text-brand">
+        <a href="/" className="flex min-h-[52px] items-center px-[12px] text-[15px] font-bold text-black hover:text-brand">
           Back to home →
         </a>
       </div>

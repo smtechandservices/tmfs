@@ -11,7 +11,7 @@ export default function Process({ content = PROCESS }) {
         <Reveal className="mb-[56px] flex items-end justify-between gap-[48px] max-[1100px]:mb-[40px] max-[1100px]:flex-col max-[1100px]:items-start max-[1100px]:gap-[20px] max-md:mb-[32px]">
           <div>
             <Eyebrow className="mb-[16px]">{eyebrow}</Eyebrow>
-            <h2 className="max-w-[520px] text-[clamp(28px,3vw,44px)] leading-[1.12] font-semibold tracking-[-.026em] text-blue">{title}</h2>
+            <h2 className="max-w-[520px] text-[clamp(28px,3vw,44px)] leading-[1.12] font-semibold tracking-[-.026em] text-black">{title}</h2>
           </div>
           <p className="max-w-[360px] flex-none text-[15px] leading-[1.7] text-slate max-[1100px]:max-w-full">{intro}</p>
         </Reveal>
@@ -23,10 +23,10 @@ export default function Process({ content = PROCESS }) {
                 <span className="mb-[14px] flex h-[38px] w-[38px] items-center justify-center rounded-[10px] bg-[linear-gradient(135deg,var(--color-blue)_0%,var(--color-blue-mid)_100%)] text-white shadow-[0_4px_12px_rgba(10,37,64,.18)] transition-transform duration-300 group-hover/step:-rotate-[4deg] group-hover/step:bg-[linear-gradient(135deg,var(--color-brand)_0%,var(--color-brand-deep)_100%)] max-md:mb-[10px] max-md:h-[32px] max-md:w-[32px] max-md:rounded-[8px]">
                   <Icon name={s.icon} size={20} stroke={1.75} />
                 </span>
-                <div className="mb-[14px] bg-[linear-gradient(135deg,var(--color-blue)_0%,var(--color-brand)_130%)] bg-clip-text font-display text-[clamp(40px,4vw,56px)] leading-none font-bold tracking-[-.04em] text-transparent opacity-85 max-md:mb-[8px] max-md:text-[28px]">
+                <div className="mb-[14px] bg-[linear-gradient(135deg,#000_0%,var(--color-brand)_130%)] bg-clip-text font-display text-[clamp(40px,4vw,56px)] leading-none font-bold tracking-[-.04em] text-transparent opacity-85 max-md:mb-[8px] max-md:text-[28px]">
                   {s.n}
                 </div>
-                <h3 className="mb-[10px] min-h-[32px] font-sans text-[11.5px] leading-[1.35] font-bold uppercase tracking-[.14em] text-blue max-md:mb-[6px] max-md:min-h-0 max-md:text-[10px] max-md:tracking-[.08em]">{s.title}</h3>
+                <h3 className="mb-[10px] min-h-[32px] font-sans text-[11.5px] leading-[1.35] font-bold uppercase tracking-[.14em] text-black max-md:mb-[6px] max-md:min-h-0 max-md:text-[10px] max-md:tracking-[.08em]">{s.title}</h3>
                 <p className="flex-grow text-[13px] leading-[1.65] text-slate max-md:text-[11.5px] max-md:leading-[1.5]">{s.desc}</p>
               </article>
               {i < steps.length - 1 && (

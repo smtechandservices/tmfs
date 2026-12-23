@@ -18,12 +18,12 @@ export default function HomeFAQ({ content = FAQS }) {
   };
 
   return (
-    <section className="relative overflow-hidden bg-[linear-gradient(#f7f8fa_0%,#fff_100%)] py-[120px] before:pointer-events-none before:absolute before:-top-[140px] before:-right-[160px] before:h-[540px] before:w-[540px] before:rounded-full before:bg-[radial-gradient(circle,rgba(219,20,28,.1)_0%,rgba(219,20,28,.03)_40%,transparent_70%)] before:blur-[30px] before:content-[''] after:pointer-events-none after:absolute after:-bottom-[180px] after:-left-[180px] after:h-[540px] after:w-[540px] after:rounded-full after:bg-[radial-gradient(circle,rgba(24,0,173,.1)_0%,rgba(24,0,173,.04)_40%,transparent_70%)] after:blur-[30px] after:content-[''] max-[1100px]:py-[80px] max-md:py-[64px]">
+    <section className="relative overflow-hidden bg-[linear-gradient(#f7f8fa_0%,#fff_100%)] py-[120px] before:pointer-events-none before:absolute before:-top-[140px] before:-right-[160px] before:h-[540px] before:w-[540px] before:rounded-full before:bg-[radial-gradient(circle,rgba(219,20,28,.1)_0%,rgba(219,20,28,.03)_40%,transparent_70%)] before:blur-[30px] before:content-[''] after:pointer-events-none after:absolute after:-bottom-[180px] after:-left-[180px] after:h-[540px] after:w-[540px] after:rounded-full after:bg-[radial-gradient(circle,rgba(92,107,192,.1)_0%,rgba(92,107,192,.04)_40%,transparent_70%)] after:blur-[30px] after:content-[''] max-[1100px]:py-[80px] max-md:py-[64px]">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <div className="relative z-[1] mx-auto grid max-w-[1320px] grid-cols-2 items-start gap-[56px] px-[24px] max-[900px]:grid-cols-1 max-[900px]:gap-[40px]">
         <Reveal className="sticky top-[100px] max-[1100px]:static">
           <Eyebrow className="mb-[18px]">{content.eyebrow}</Eyebrow>
-          <h2 className="mb-[22px] text-[clamp(28px,3vw,44px)] leading-[1.1] font-bold tracking-[-.026em] text-blue">
+          <h2 className="mb-[22px] text-[clamp(28px,3vw,44px)] leading-[1.1] font-bold tracking-[-.026em] text-black">
             <Rich value={content.title} />
           </h2>
           <p className="mb-[28px] max-w-[360px] text-[15px] leading-[1.7] text-slate max-[900px]:max-w-full">{content.intro}</p>
@@ -57,7 +57,7 @@ export default function HomeFAQ({ content = FAQS }) {
                   }`}
                 >
                   <span className="w-[24px] flex-none text-[12px] font-bold tracking-[.12em] text-brand">{String(i + 1).padStart(2, '0')}</span>
-                  <span className="font-display text-[16px] leading-[1.4] font-bold tracking-[-.014em] text-blue max-md:text-[14.5px]">{f.q}</span>
+                  <span className="font-display text-[16px] leading-[1.4] font-bold tracking-[-.014em] text-black max-md:text-[14.5px]">{f.q}</span>
                   <span
                     aria-hidden="true"
                     className={`relative flex h-[36px] w-[36px] flex-none items-center justify-center rounded-t-[10px] transition-[background,color,transform] duration-[350ms] before:absolute before:top-1/2 before:left-1/2 before:h-[2px] before:w-[14px] before:-translate-1/2 before:rounded-[1px] before:bg-current before:content-[''] after:absolute after:top-1/2 after:left-1/2 after:h-[14px] after:w-[2px] after:-translate-1/2 after:rounded-[1px] after:bg-current after:transition-opacity after:duration-300 after:content-[''] max-md:h-[32px] max-md:w-[32px] ${

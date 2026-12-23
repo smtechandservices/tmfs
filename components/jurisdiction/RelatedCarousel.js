@@ -23,7 +23,7 @@ export default function RelatedCarousel({ cards }) {
             type="button"
             aria-label={b.label}
             onClick={() => scroll(b.dir)}
-            className="inline-flex h-[44px] w-[44px] cursor-pointer items-center justify-center rounded-full bg-[#eef1f6] text-blue transition-colors hover:bg-blue hover:text-white max-md:h-[38px] max-md:w-[38px]"
+            className="inline-flex h-[44px] w-[44px] cursor-pointer items-center justify-center rounded-full bg-[#eef1f6] text-black transition-colors hover:bg-blue hover:text-white max-md:h-[38px] max-md:w-[38px]"
           >
             <Icon name={b.icon} size={18} />
           </button>
@@ -41,7 +41,7 @@ export default function RelatedCarousel({ cards }) {
               <img src={c.image} alt={c.title} className="absolute inset-0 h-full w-full object-cover transition-transform duration-[400ms] group-hover/card:scale-[1.04]" />
             </div>
             <div className="flex flex-1 flex-col px-[22px] pt-[22px] pb-[24px]">
-              <h3 className="mb-[11px] line-clamp-2 font-sans text-[18px] leading-[1.3] font-bold tracking-[-.01em] text-blue">{c.title}</h3>
+              <h3 className="mb-[11px] line-clamp-2 font-sans text-[18px] leading-[1.3] font-bold tracking-[-.01em] text-black">{c.title}</h3>
               <p className="mb-[18px] line-clamp-3 text-[14px] leading-[1.6] text-slate">{c.desc}</p>
               <span className="mt-auto inline-flex items-center gap-[7px] self-start rounded-full bg-brand px-[20px] py-[10px] text-[13px] font-semibold text-white transition-[gap,background] duration-200 group-hover/card:gap-[11px] group-hover/card:bg-blue">
                 Read more <Icon name="arrow-right" size={14} />

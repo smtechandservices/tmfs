@@ -32,9 +32,9 @@ function TierCard({ tier }) {
       <span className="mb-[14px] inline-block w-fit rounded-full bg-brand-tint px-[13px] py-[5px] font-mono text-[10px] font-bold uppercase tracking-[.1em] text-brand">
         {tier.tag}
       </span>
-      <h3 className="mb-[10px] text-[22px] font-semibold tracking-[-.02em] text-blue">{tier.title}</h3>
+      <h3 className="mb-[10px] text-[22px] font-semibold tracking-[-.02em] text-black">{tier.title}</h3>
       <p className="mb-[18px] text-[14.5px] leading-[1.6] text-muted">{tier.desc}</p>
-      <a href="/contact" className="mt-auto text-[14px] font-bold text-blue hover:text-brand">
+      <a href="/contact" className="mt-auto text-[14px] font-bold text-black hover:text-brand">
         Get started →
       </a>
     </div>

@@ -52,7 +52,7 @@ function PackageCard({ pkg, dup }) {
       aria-hidden={dup || undefined}
       className="flex w-[270px] shrink-0 flex-col rounded-[18px] border border-line bg-white p-[22px]"
     >
-      <h3 className="mb-[8px] text-[18px] font-semibold tracking-[-.01em] text-blue">{pkg.name}</h3>
+      <h3 className="mb-[8px] text-[18px] font-semibold tracking-[-.01em] text-black">{pkg.name}</h3>
       <p className="mb-[16px] text-[13.5px] leading-[1.55] text-muted">{pkg.desc}</p>
       <ul className="mb-[20px] flex flex-1 flex-col gap-[7px]">
         {pkg.points.map((point) => (

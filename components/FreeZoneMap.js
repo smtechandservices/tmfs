@@ -41,7 +41,7 @@ export default function FreeZoneMap() {
       <div className="mt-[16px] grid grid-cols-[repeat(auto-fit,minmax(230px,1fr))] gap-[16px]">
         {HIGHLIGHTS.map((h) => (
           <Reveal key={h.title} delay={h.delay} className="rounded-[18px] border border-line bg-white p-[22px]">
-            <div className="mb-[10px] font-mono text-[10px] uppercase tracking-[.16em] text-blue">{h.eyebrow}</div>
+            <div className="mb-[10px] font-mono text-[10px] uppercase tracking-[.16em] text-black">{h.eyebrow}</div>
             <h3 className="mb-[7px] text-[17px] font-semibold">{h.title}</h3>
             <p className="text-[14px] leading-[1.6] text-muted">{h.desc}</p>
           </Reveal>

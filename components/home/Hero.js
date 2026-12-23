@@ -7,9 +7,9 @@ const SHADOW = '[text-shadow:0_2px_4px_rgba(11,6,82,.5),0_6px_24px_rgba(11,6,82,
 export default function Hero({ content = HERO }) {
   return (
     <section className="relative isolate flex min-h-[780px] items-center overflow-hidden pt-[180px] pb-[110px] text-white max-[1100px]:min-h-0 max-[1100px]:pt-[150px] max-[1100px]:pb-[80px] max-md:pt-[112px] max-md:pb-[56px]">
-      <div className="absolute inset-0 z-0 max-md:bg-[radial-gradient(120%_90%_at_82%_22%,rgba(219,20,28,.16)_0%,transparent_52%),linear-gradient(158deg,#1a128f_0%,#120a73_46%,#0b0652_100%)]">
+      <div className="absolute inset-0 z-0 max-md:bg-[radial-gradient(120%_90%_at_82%_22%,rgba(219,20,28,.16)_0%,transparent_52%),linear-gradient(158deg,#5c6bc0_0%,#5c6bc0_46%,#5c6bc0_100%)]">
         <img src={content.image.src} alt={content.image.alt} className="h-full w-full object-cover max-md:hidden" />
-        <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(11,6,82,.82)_0%,rgba(16,9,110,.72)_18%,rgba(16,9,110,.52)_32%,rgba(16,9,110,.2)_45%,transparent_58%),linear-gradient(transparent_70%,rgba(11,6,82,.18)_100%)] max-md:bg-[linear-gradient(rgba(11,6,82,.55)_0,transparent_120px)]" />
+        <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(92,107,192,.82)_0%,rgba(92,107,192,.72)_18%,rgba(92,107,192,.52)_32%,rgba(92,107,192,.2)_45%,transparent_58%),linear-gradient(transparent_70%,rgba(92,107,192,.18)_100%)] max-md:bg-[linear-gradient(rgba(92,107,192,.55)_0,transparent_120px)]" />
       </div>
 
       <div className="relative z-[3] mx-auto w-full max-w-[1320px] px-[48px] max-md:px-[20px]">

@@ -19,7 +19,7 @@ export default function SectionHead({ eyebrow, title, intro, action, dark = fals
         <Reveal delay={120}>
           <a
             href={action.href}
-            className={`text-[14px] font-bold ${dark ? 'text-white hover:text-brand' : 'text-blue hover:text-brand'}`}
+            className={`text-[14px] font-bold ${dark ? 'text-white hover:text-brand' : 'text-black hover:text-brand'}`}
           >
             {action.label} →
           </a>

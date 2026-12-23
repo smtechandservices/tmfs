@@ -19,7 +19,7 @@ export default function HomeCTA({ content = CONSULTATION }) {
       <div className="relative z-[1] mx-auto grid max-w-[1320px] grid-cols-[1fr_1.1fr] items-start gap-[80px] px-[24px] max-[1100px]:gap-[56px] max-[900px]:grid-cols-1 max-[900px]:gap-[40px]">
         <Reveal>
           <Eyebrow className="mb-[16px]">{content.eyebrow}</Eyebrow>
-          <h2 className="mb-[24px] max-w-[9ch] text-[clamp(30px,3.4vw,50px)] leading-[1.08] font-bold tracking-[-.028em] text-blue max-md:text-[28px]">{content.title}</h2>
+          <h2 className="mb-[24px] max-w-[9ch] text-[clamp(30px,3.4vw,50px)] leading-[1.08] font-bold tracking-[-.028em] text-black max-md:text-[28px]">{content.title}</h2>
           <p className="mb-[36px] max-w-[400px] text-[15px] leading-[1.75] text-slate max-[900px]:max-w-full">{content.intro}</p>
           <div className="flex flex-col gap-[12px]">
             {contacts.map((c) => {
@@ -29,7 +29,7 @@ export default function HomeCTA({ content = CONSULTATION }) {
                   {c.label}
                 </>
               );
-              const cls = 'inline-flex items-center gap-[10px] text-[14px] font-medium text-blue transition-colors max-md:text-[13.5px]';
+              const cls = 'inline-flex items-center gap-[10px] text-[14px] font-medium text-black transition-colors max-md:text-[13.5px]';
               return c.href ? (
                 <a key={c.label} href={c.href} className={`${cls} hover:text-brand`}>
                   {inner}

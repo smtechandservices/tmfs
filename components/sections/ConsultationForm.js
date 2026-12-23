@@ -9,7 +9,7 @@ import { SITE } from '@/content/site';
 import { attribution } from '../analytics/client';
 
 const FIELD_CLASS =
-  'min-h-[44px] w-full rounded-[6px] border border-rule bg-soft px-[15px] py-[13px] text-[14px] text-blue transition-[border-color,background,box-shadow] duration-200 placeholder:text-slate-2 focus:border-brand focus:bg-white focus:shadow-[0_0_0_3px_rgba(219,20,28,.12)] max-md:min-h-[48px] max-md:px-[14px] max-md:py-[12px] max-md:text-[16px]';
+  'min-h-[44px] w-full rounded-[6px] border border-rule bg-soft px-[15px] py-[13px] text-[14px] text-black transition-[border-color,background,box-shadow] duration-200 placeholder:text-slate-2 focus:border-brand focus:bg-white focus:shadow-[0_0_0_3px_rgba(219,20,28,.12)] max-md:min-h-[48px] max-md:px-[14px] max-md:py-[12px] max-md:text-[16px]';
 
 const SERVICE_OPTIONS = [...PRACTICES.map((p) => p.title), 'Golden Visa', 'Something else'];
 
@@ -111,7 +111,7 @@ export default function ConsultationForm({ defaultService = '', compact = false 
               name="dial"
               aria-label="Country code"
               defaultValue="+971"
-              className="min-h-[46px] flex-none cursor-pointer appearance-none rounded-l-[10px] border-r border-rule bg-transparent pr-[12px] pl-[14px] text-[14px] font-medium text-blue hover:bg-soft"
+              className="min-h-[46px] flex-none cursor-pointer appearance-none rounded-l-[10px] border-r border-rule bg-transparent pr-[12px] pl-[14px] text-[14px] font-medium text-black hover:bg-soft"
             >
               {DIAL_CODES.map(([flag, code]) => (
                 <option key={code} value={code}>
@@ -119,7 +119,7 @@ export default function ConsultationForm({ defaultService = '', compact = false 
                 </option>
               ))}
             </select>
-            <input id={`${id}-phone`} name="phone" type="tel" required autoComplete="tel-national" inputMode="tel" placeholder="50 000 0000" className="min-w-0 flex-1 bg-transparent px-[16px] py-[13px] text-[14.5px] text-blue placeholder:text-slate-2 max-md:text-[16px]" />
+            <input id={`${id}-phone`} name="phone" type="tel" required autoComplete="tel-national" inputMode="tel" placeholder="50 000 0000" className="min-w-0 flex-1 bg-transparent px-[16px] py-[13px] text-[14.5px] text-black placeholder:text-slate-2 max-md:text-[16px]" />
           </div>
         </Field>
       </div>
@@ -133,7 +133,7 @@ export default function ConsultationForm({ defaultService = '', compact = false 
                   <option key={o}>{o}</option>
                 ))}
               </select>
-              <Icon name="chevron-down" size={16} className="pointer-events-none absolute top-1/2 right-[15px] -translate-y-1/2 text-blue" />
+              <Icon name="chevron-down" size={16} className="pointer-events-none absolute top-1/2 right-[15px] -translate-y-1/2 text-black" />
             </div>
           </Field>
           <Field label="How can we help?" htmlFor={`${id}-message`}>

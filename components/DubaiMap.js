@@ -8,7 +8,7 @@ import L from 'leaflet';
 // content scanner picks them up even though they end up inside raw HTML
 // strings handed to Leaflet (divIcon / bindPopup), not JSX.
 const CATS = {
-  free: { label: 'Free zone', dot: 'bg-blue', text: 'text-blue' },
+  free: { label: 'Free zone', dot: 'bg-blue', text: 'text-black' },
   office: { label: 'Our office', dot: 'bg-brand', text: 'text-brand' },
 };
 
@@ -31,7 +31,7 @@ const PLACES = [
 const CHIP_BASE =
   'min-h-[40px] flex-none cursor-pointer whitespace-nowrap rounded-full border px-[15px] py-[9px] text-[13px] font-semibold transition-[background,color,border-color,transform] duration-[180ms] ease hover:-translate-y-[1px]';
 const CHIP_ON = 'border-blue bg-blue text-white';
-const CHIP_OFF = 'border-blue bg-white text-blue hover:bg-blue hover:text-white';
+const CHIP_OFF = 'border-blue bg-white text-black hover:bg-blue hover:text-white';
 
 export default function DubaiMap() {
   const mapElRef = useRef(null);

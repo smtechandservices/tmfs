@@ -2,9 +2,13 @@
 
 @theme {
   --color-ink: #14121a;
-  /* Brand palette: Royal Blue (primary), Signal Red (accent), Pure White. */
+  /* Brand palette: Indigo (backgrounds), Signal Red (accent), Pure White.
+     Text that used to be blue is black. Indigo scale: blue = 3, blue-light = 4,
+     blue-pale = 5 (#5c6bc0 / #9fa8da / #e8eaf6). */
   --color-brand: #db141c;
-  --color-blue: #1800ad;
+  --color-blue: #5c6bc0;
+  --color-blue-light: #9fa8da;
+  --color-blue-pale: #e8eaf6;
   --color-cream: #faf9f7;
   --color-cream-2: #f4f1eb;
   --color-line: #e5e0d8;
@@ -22,8 +26,8 @@
   --color-brand-deep: #b3101a;
   --color-brand-pale: #fff5f5;
   --color-brand-light: #ffe5e5;
-  --color-blue-deep: #0b0652;
-  --color-blue-mid: #2c20cf;
+  --color-blue-deep: #5c6bc0;
+  --color-blue-mid: #5c6bc0;
   --color-soft: #f7f8fa;
   --color-grey: #eef1f5;
   --color-rule: #e5e7eb;
@@ -152,7 +156,7 @@
     overflow-x: hidden;
   }
   a {
-    color: var(--color-blue);
+    color: #000;
     text-decoration: none;
   }
   a:hover {
@@ -161,7 +165,7 @@
   h1,
   h2,
   h3 {
-    color: var(--color-blue);
+    color: #000;
   }
   h1,
   h2,

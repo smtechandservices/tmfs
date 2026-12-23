@@ -58,7 +58,7 @@ export default function Process({ content = PROCESS }) {
                     >
                       {step.n}
                     </span>
-                    <span className={`text-[15px] font-semibold ${active === i ? 'text-blue' : 'text-muted'}`}>{step.title}</span>
+                    <span className={`text-[15px] font-semibold ${active === i ? 'text-black' : 'text-muted'}`}>{step.title}</span>
                   </button>
                 </li>
               ))}
@@ -80,7 +80,7 @@ export default function Process({ content = PROCESS }) {
                 <div className="mb-[14px] inline-block rounded-full bg-cream-2 px-[12px] py-[5px] text-[11px] font-bold tracking-[.04em] text-ink">
                   STEP {step.n}
                 </div>
-                <h3 className="mb-[8px] text-[21px] font-semibold tracking-[-.02em] text-blue">{step.title}</h3>
+                <h3 className="mb-[8px] text-[21px] font-semibold tracking-[-.02em] text-black">{step.title}</h3>
                 <p className="mb-[16px] max-w-[52ch] text-[15px] leading-[1.55] text-muted">{step.desc}</p>
                 <div className="flex flex-wrap items-center gap-x-[16px] gap-y-[6px]">
                   {step.highlights.map((h) => (

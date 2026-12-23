@@ -12,8 +12,8 @@ export default function Story({ content = STORY }) {
     >
       <div className="relative z-[1] mx-auto grid max-w-[1320px] grid-cols-[1.05fr_1fr] items-center gap-[96px] px-[24px] max-[1100px]:grid-cols-1 max-[1100px]:gap-[56px] max-md:gap-[32px]">
         <Reveal>
-          <h2 className="mb-[32px] text-[clamp(32px,3.6vw,52px)] leading-[1.1] font-semibold tracking-[-.026em] text-blue max-md:text-[28px]">{title}</h2>
-          <p className="mb-[28px] border-l-[3px] border-brand pl-[22px] font-display text-[clamp(17px,1.5vw,21px)] leading-[1.55] font-medium tracking-[-.012em] text-blue max-md:pl-[14px] max-md:text-[16px]">
+          <h2 className="mb-[32px] text-[clamp(32px,3.6vw,52px)] leading-[1.1] font-semibold tracking-[-.026em] text-black max-md:text-[28px]">{title}</h2>
+          <p className="mb-[28px] border-l-[3px] border-brand pl-[22px] font-display text-[clamp(17px,1.5vw,21px)] leading-[1.55] font-medium tracking-[-.012em] text-black max-md:pl-[14px] max-md:text-[16px]">
             {pull}
           </p>
           {paragraphs.map((p) => (
@@ -25,7 +25,7 @@ export default function Story({ content = STORY }) {
             {facts.map((f) => (
               <div key={f.label} className={f.wide ? 'col-span-2' : undefined}>
                 <dt className="mb-[8px] text-[11px] font-semibold uppercase tracking-[.14em] text-brand max-md:mb-[4px] max-md:text-[10px]">{f.label}</dt>
-                <dd className="font-display text-[17px] leading-[1.3] font-semibold tracking-[-.012em] text-blue max-md:text-[14px]">{f.value}</dd>
+                <dd className="font-display text-[17px] leading-[1.3] font-semibold tracking-[-.012em] text-black max-md:text-[14px]">{f.value}</dd>
               </div>
             ))}
           </dl>
@@ -39,7 +39,7 @@ export default function Story({ content = STORY }) {
           className="relative aspect-[4/5] overflow-hidden rounded-t-[40px] shadow-[0_20px_60px_rgba(10,37,64,.18)] after:pointer-events-none after:absolute after:inset-0 after:bg-[linear-gradient(135deg,transparent_55%,rgba(10,37,64,.18)_100%)] after:content-[''] max-[1100px]:aspect-auto max-[1100px]:h-[420px] max-md:h-[280px]"
         >
           <img src={image.src} alt={image.alt} className="absolute inset-0 h-full w-full object-cover" />
-          <div className="absolute top-[24px] right-[24px] z-[2] flex items-center gap-[14px] rounded-t-[16px] border border-white/[.18] bg-[rgba(11,6,82,.72)] px-[18px] py-[14px] shadow-[0_12px_32px_rgba(10,37,64,.3)] backdrop-blur-[6px] max-md:top-[14px] max-md:right-[14px] max-md:px-[12px] max-md:py-[10px]">
+          <div className="absolute top-[24px] right-[24px] z-[2] flex items-center gap-[14px] rounded-t-[16px] border border-white/[.18] bg-[rgba(92,107,192,.72)] px-[18px] py-[14px] shadow-[0_12px_32px_rgba(10,37,64,.3)] backdrop-blur-[6px] max-md:top-[14px] max-md:right-[14px] max-md:px-[12px] max-md:py-[10px]">
             <span className="flex h-[38px] w-[38px] flex-none items-center justify-center rounded-[10px] bg-[linear-gradient(135deg,var(--color-brand)_0%,var(--color-brand-deep)_100%)] text-white shadow-[0_4px_12px_rgba(219,20,28,.35)] max-md:h-[32px] max-md:w-[32px]">
               <Icon name={badgeTop.icon} size={22} />
             </span>
@@ -53,7 +53,7 @@ export default function Story({ content = STORY }) {
             </div>
           </div>
           <div className="absolute bottom-[24px] left-[24px] z-[2] flex items-center gap-[14px] rounded-t-[16px] border border-white/50 bg-white/[.78] px-[22px] py-[16px] shadow-[0_12px_32px_rgba(10,37,64,.18)] backdrop-blur-[6px] max-md:bottom-[14px] max-md:left-[14px] max-md:gap-[10px] max-md:px-[16px] max-md:py-[12px]">
-            <span className="font-display text-[32px] leading-none font-bold tracking-[-.022em] text-blue max-md:text-[26px]">
+            <span className="font-display text-[32px] leading-none font-bold tracking-[-.022em] text-black max-md:text-[26px]">
               {badge.value}
               {badge.sup && <span className="text-brand">{badge.sup}</span>}
             </span>

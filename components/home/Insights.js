@@ -21,7 +21,7 @@ export default function Insights({ content = INSIGHTS, articles = ARTICLES }) {
         <Reveal className="mb-[56px] flex items-end justify-between gap-[48px] max-md:mb-[28px] max-md:flex-col max-md:items-start max-md:gap-[14px]">
           <div>
             <Eyebrow className="mb-[20px]">{content.eyebrow}</Eyebrow>
-            <h2 className="mt-[20px] max-w-[680px] text-[clamp(32px,4.2vw,56px)] leading-[1.08] font-semibold tracking-[-.024em] text-blue max-md:mt-0 max-md:text-[24px]">
+            <h2 className="mt-[20px] max-w-[680px] text-[clamp(32px,4.2vw,56px)] leading-[1.08] font-semibold tracking-[-.024em] text-black max-md:mt-0 max-md:text-[24px]">
               <Rich value={content.title} />
             </h2>
           </div>
@@ -41,7 +41,7 @@ export default function Insights({ content = INSIGHTS, articles = ARTICLES }) {
                 type="button"
                 aria-label={b.label}
                 onClick={() => scroll(b.dir)}
-                className="inline-flex h-[44px] w-[44px] cursor-pointer items-center justify-center rounded-full bg-[#eef1f6] text-blue transition-colors hover:bg-blue hover:text-white max-md:h-[38px] max-md:w-[38px]"
+                className="inline-flex h-[44px] w-[44px] cursor-pointer items-center justify-center rounded-full bg-[#eef1f6] text-black transition-colors hover:bg-blue hover:text-white max-md:h-[38px] max-md:w-[38px]"
               >
                 <Icon name={b.icon} size={18} />
               </button>
@@ -59,7 +59,7 @@ export default function Insights({ content = INSIGHTS, articles = ARTICLES }) {
                   <img src={a.img} alt={a.alt} className="absolute inset-0 h-full w-full object-cover transition-transform duration-[400ms] group-hover/card:scale-[1.04]" />
                 </div>
                 <div className="flex flex-1 flex-col px-[22px] pt-[22px] pb-[24px]">
-                  <h3 className="mb-[11px] line-clamp-2 font-sans text-[18px] leading-[1.3] font-bold tracking-[-.01em] text-blue">{a.title}</h3>
+                  <h3 className="mb-[11px] line-clamp-2 font-sans text-[18px] leading-[1.3] font-bold tracking-[-.01em] text-black">{a.title}</h3>
                   <p className="mb-[18px] line-clamp-3 text-[14px] leading-[1.6] text-slate">{a.desc}</p>
                   <span className="mt-auto inline-flex items-center gap-[7px] self-start rounded-full bg-brand px-[20px] py-[10px] text-[13px] font-semibold text-white transition-[gap,background] duration-200 group-hover/card:gap-[11px] group-hover/card:bg-blue">
                     Read more <Icon name="arrow-right" size={14} />

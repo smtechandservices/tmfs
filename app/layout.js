@@ -91,7 +91,7 @@ const orgJsonLd = {
 const GTM_ID = 'GTM-KZM6KQNC';
 
 export const viewport = {
-  themeColor: '#1800ad',
+  themeColor: '#5c6bc0',
 };
 
 export default function RootLayout({ children }) {

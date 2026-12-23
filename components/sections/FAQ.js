@@ -49,11 +49,11 @@ export default function FAQ({ content }) {
                     className="flex w-full cursor-pointer items-start gap-[16px] py-[22px] text-left"
                   >
                     <span className="pt-[3px] font-mono text-[12px] text-brand">{String(i + 1).padStart(2, '0')}</span>
-                    <span className={`flex-1 text-[17px] font-semibold leading-[1.4] tracking-[-.01em] ${isOpen ? 'text-blue' : 'text-ink'}`}>{f.q}</span>
+                    <span className={`flex-1 text-[17px] font-semibold leading-[1.4] tracking-[-.01em] ${isOpen ? 'text-black' : 'text-ink'}`}>{f.q}</span>
                     <span
                       aria-hidden="true"
                       className={`flex h-[28px] w-[28px] flex-none items-center justify-center rounded-full text-[18px] leading-none transition-transform duration-200 ${
-                        isOpen ? 'rotate-45 bg-blue text-white' : 'bg-cream-2 text-blue'
+                        isOpen ? 'rotate-45 bg-blue text-white' : 'bg-cream-2 text-black'
                       }`}
                     >
                       +
