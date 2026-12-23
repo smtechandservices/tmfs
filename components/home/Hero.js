@@ -6,7 +6,7 @@ const SHADOW = '[text-shadow:0_2px_4px_rgba(11,6,82,.5),0_6px_24px_rgba(11,6,82,
 
 export default function Hero({ content = HERO }) {
   return (
-    <section className="relative isolate flex min-h-[780px] items-center overflow-hidden pt-[180px] pb-[110px] text-white max-[1100px]:min-h-0 max-[1100px]:pt-[150px] max-[1100px]:pb-[80px] max-md:pt-[112px] max-md:pb-[56px]">
+    <section className="relative isolate flex min-h-[620px] items-center overflow-hidden pt-[140px] pb-[72px] text-white max-[1100px]:min-h-0 max-[1100px]:pt-[130px] max-[1100px]:pb-[64px] max-md:pt-[112px] max-md:pb-[56px]">
       <div className="absolute inset-0 z-0 max-md:bg-[radial-gradient(120%_90%_at_82%_22%,rgba(219,20,28,.16)_0%,transparent_52%),linear-gradient(158deg,#5c6bc0_0%,#5c6bc0_46%,#5c6bc0_100%)]">
         <img src={content.image.src} alt={content.image.alt} className="h-full w-full object-cover max-md:hidden" />
         <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(92,107,192,.82)_0%,rgba(92,107,192,.72)_18%,rgba(92,107,192,.52)_32%,rgba(92,107,192,.2)_45%,transparent_58%),linear-gradient(transparent_70%,rgba(92,107,192,.18)_100%)] max-md:bg-[linear-gradient(rgba(92,107,192,.55)_0,transparent_120px)]" />
@@ -17,7 +17,7 @@ export default function Hero({ content = HERO }) {
           <span className="mb-[32px] inline-flex items-center gap-[10px] rounded-full border border-white/[.28] bg-[rgba(219,20,28,.22)] px-[16px] py-[8px] text-[12px] font-semibold uppercase tracking-[.16em] before:h-[6px] before:w-[6px] before:rounded-full before:bg-brand-bright before:shadow-[0_0_12px_var(--color-brand-bright)] before:content-[''] max-md:hidden">
             {content.eyebrow}
           </span>
-          <h1 className={`mb-[22px] text-[clamp(40px,6vw,78px)] leading-[1.02] font-light tracking-[-.024em] text-white max-md:mb-[18px] max-md:text-[clamp(34px,9.5vw,44px)] ${SHADOW}`}>
+          <h1 className={`mb-[22px] text-[clamp(38px,4.8vw,64px)] leading-[1.05] font-light tracking-[-.024em] text-white max-md:mb-[18px] max-md:text-[clamp(34px,9.5vw,44px)] ${SHADOW}`}>
             <Rich value={content.title} />
           </h1>
           <p className={`mb-[14px] max-w-[620px] text-[clamp(15px,1.15vw,17px)] leading-[1.5] font-medium max-md:mb-[10px] max-md:text-[14.5px] ${SHADOW}`}>{content.sub}</p>

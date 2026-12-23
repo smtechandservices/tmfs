@@ -41,7 +41,7 @@ export const STORY = {
     { label: 'Since', value: '2019' },
     { label: 'Group', value: 'Time Machine Group' },
   ],
-  image: { src: '/images/business-district.jpg', alt: 'Dubai business district skyline' },
+  image: { src: '/images/difc-gate-dusk.jpg', alt: 'DIFC Gate, the Museum of the Future and the Emirates Towers at dusk, Dubai' },
   badgeTop: { icon: 'world', value: '8', label: ['Jurisdictions', 'filed directly'] },
   badge: { value: '18', label: ['UAE banking', 'partners'] },
   action: { label: 'Read about TMFS', href: '/about' },

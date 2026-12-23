@@ -39,8 +39,8 @@ export default function Story({ content = STORY }) {
           className="relative aspect-[4/5] overflow-hidden rounded-t-[40px] shadow-[0_20px_60px_rgba(10,37,64,.18)] after:pointer-events-none after:absolute after:inset-0 after:bg-[linear-gradient(135deg,transparent_55%,rgba(10,37,64,.18)_100%)] after:content-[''] max-[1100px]:aspect-auto max-[1100px]:h-[420px] max-md:h-[280px]"
         >
           <img src={image.src} alt={image.alt} className="absolute inset-0 h-full w-full object-cover" />
-          <div className="absolute top-[24px] right-[24px] z-[2] flex items-center gap-[14px] rounded-t-[16px] border border-white/[.18] bg-[rgba(92,107,192,.72)] px-[18px] py-[14px] shadow-[0_12px_32px_rgba(10,37,64,.3)] backdrop-blur-[6px] max-md:top-[14px] max-md:right-[14px] max-md:px-[12px] max-md:py-[10px]">
-            <span className="flex h-[38px] w-[38px] flex-none items-center justify-center rounded-[10px] bg-[linear-gradient(135deg,var(--color-brand)_0%,var(--color-brand-deep)_100%)] text-white shadow-[0_4px_12px_rgba(219,20,28,.35)] max-md:h-[32px] max-md:w-[32px]">
+          <div className="absolute top-[24px] right-[24px] z-[2] flex items-center gap-[14px] rounded-t-[16px] border border-white/[.18] bg-[rgba(2,48,91,.8)] px-[18px] py-[14px] shadow-[0_12px_32px_rgba(2,48,91,.35)] backdrop-blur-[6px] max-md:top-[14px] max-md:right-[14px] max-md:px-[12px] max-md:py-[10px]">
+            <span className="flex h-[38px] w-[38px] flex-none items-center justify-center rounded-[10px] bg-white text-[#25557a] shadow-[0_4px_12px_rgba(2,48,91,.3)] max-md:h-[32px] max-md:w-[32px]">
               <Icon name={badgeTop.icon} size={22} />
             </span>
             <div>

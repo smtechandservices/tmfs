@@ -14,14 +14,14 @@ const CARDS = [
 
 export default function Solutions({ head = PRACTICES_HEAD }) {
   return (
-    <section className="relative overflow-hidden bg-blue py-[120px] text-white before:pointer-events-none before:absolute before:-top-[200px] before:-right-[120px] before:h-[720px] before:w-[720px] before:rounded-full before:bg-[radial-gradient(circle,rgba(219,20,28,.55)_0%,rgba(219,20,28,.18)_30%,transparent_60%)] before:blur-[40px] before:content-[''] after:pointer-events-none after:absolute after:right-[18%] after:-bottom-[240px] after:h-[560px] after:w-[560px] after:rounded-full after:bg-[radial-gradient(circle,rgba(240,58,65,.4)_0%,rgba(219,20,28,.1)_35%,transparent_65%)] after:blur-[40px] after:content-[''] max-[1100px]:py-[80px] max-md:py-[56px]">
+    <section className="relative overflow-hidden bg-[#e8eaf6] py-[120px] text-black before:pointer-events-none before:absolute before:-top-[200px] before:-right-[120px] before:h-[720px] before:w-[720px] before:rounded-full before:bg-[radial-gradient(circle,rgba(219,20,28,.12)_0%,rgba(219,20,28,.04)_30%,transparent_60%)] before:blur-[40px] before:content-[''] after:pointer-events-none after:absolute after:right-[18%] after:-bottom-[240px] after:h-[560px] after:w-[560px] after:rounded-full after:bg-[radial-gradient(circle,rgba(240,58,65,.1)_0%,rgba(219,20,28,.03)_35%,transparent_65%)] after:blur-[40px] after:content-[''] max-[1100px]:py-[80px] max-md:py-[56px]">
       <div className="mx-auto max-w-[1320px] px-[24px]">
         <Reveal className="relative z-[2] mb-[64px] max-w-[760px] max-md:mb-[36px]">
-          <Eyebrow light className="mb-[20px]">
+          <Eyebrow className="mb-[20px]">
             {head.eyebrow}
           </Eyebrow>
-          <h2 className="mb-[24px] text-[clamp(28px,3vw,40px)] leading-[1.2] font-normal tracking-[-.01em] text-white max-md:text-[26px]">{head.title}</h2>
-          <p className="max-w-[620px] text-[16px] leading-[1.72] text-white/80 max-md:text-[14.5px]">{head.intro}</p>
+          <h2 className="mb-[24px] text-[clamp(28px,3vw,40px)] leading-[1.2] font-normal tracking-[-.01em] text-black max-md:text-[26px]">{head.title}</h2>
+          <p className="max-w-[620px] text-[16px] leading-[1.72] text-slate max-md:text-[14.5px]">{head.intro}</p>
         </Reveal>
 
         <div className="relative z-[2] grid grid-cols-3 gap-[24px] max-[1100px]:grid-cols-2 max-[1100px]:gap-[20px] max-md:gap-[12px]">
@@ -29,14 +29,14 @@ export default function Solutions({ head = PRACTICES_HEAD }) {
             <Reveal key={c.key} delay={(i % 3) * 80}>
               <a
                 href={c.href}
-                className="group/sol relative flex h-full flex-col overflow-hidden rounded-t-[30px] border border-white/[.14] bg-[rgba(159,168,218,.22)] px-[32px] py-[36px] text-white shadow-[inset_0_1px_rgba(255,255,255,.16),0_8px_32px_rgba(0,0,0,.25)] transition-[transform,box-shadow,border-color,background] duration-300 before:pointer-events-none before:absolute before:inset-0 before:rounded-t-[30px] before:bg-[linear-gradient(135deg,rgba(255,255,255,.08)_0%,transparent_40%)] before:content-[''] after:pointer-events-none after:absolute after:top-0 after:right-0 after:h-[120px] after:w-[120px] after:bg-[radial-gradient(circle_at_100%_0,rgba(219,20,28,.5)_0%,transparent_70%)] after:opacity-0 after:transition-opacity after:duration-[350ms] after:content-[''] hover:-translate-y-[6px] hover:border-[rgba(219,20,28,.45)] hover:bg-[rgba(159,168,218,.36)] hover:text-white hover:shadow-[inset_0_1px_rgba(255,255,255,.2),0_24px_56px_rgba(0,0,0,.4),0_4px_16px_rgba(219,20,28,.25)] hover:after:opacity-100 max-[1100px]:px-[28px] max-[1100px]:py-[32px] max-md:px-[16px] max-md:pt-[20px] max-md:pb-[18px]"
+                className="group/sol relative flex h-full flex-col overflow-hidden rounded-t-[30px] border border-white bg-white px-[32px] py-[36px] text-black shadow-[0_8px_28px_rgba(26,35,126,.08)] transition-[transform,box-shadow,border-color,background] duration-300 after:pointer-events-none after:absolute after:top-0 after:right-0 after:h-[120px] after:w-[120px] after:bg-[radial-gradient(circle_at_100%_0,rgba(219,20,28,.12)_0%,transparent_70%)] after:opacity-0 after:transition-opacity after:duration-[350ms] after:content-[''] hover:-translate-y-[6px] hover:border-[rgba(26,35,126,.18)] hover:bg-white hover:text-black hover:shadow-[0_20px_44px_rgba(26,35,126,.14)] hover:after:opacity-100 max-[1100px]:px-[28px] max-[1100px]:py-[32px] max-md:px-[16px] max-md:pt-[20px] max-md:pb-[18px]"
               >
-                <span className="relative z-[1] mb-[24px] flex h-[56px] w-[56px] items-center justify-center rounded-t-[14px] bg-brand text-white shadow-[0_8px_20px_rgba(219,20,28,.35)] transition-[background,transform] duration-300 group-hover/sol:scale-[1.08] group-hover/sol:-rotate-6 group-hover/sol:bg-brand-bright max-md:mb-[14px] max-md:h-[40px] max-md:w-[40px]">
+                <span className="relative z-[1] mb-[24px] flex h-[56px] w-[56px] items-center justify-center rounded-t-[14px] bg-[#1a237e] text-white shadow-[0_8px_20px_rgba(26,35,126,.35)] transition-[background,transform] duration-300 group-hover/sol:scale-[1.08] group-hover/sol:-rotate-6 group-hover/sol:bg-[#3949ab] max-md:mb-[14px] max-md:h-[40px] max-md:w-[40px]">
                   <Icon name={PRACTICE_ICONS[c.key]} size={26} />
                 </span>
-                <h3 className="relative z-[1] mb-[14px] text-[26px] leading-[1.15] font-normal tracking-[-.02em] text-white max-md:mb-[10px] max-md:text-[15px]">{c.title}</h3>
-                <p className="relative z-[1] mb-[28px] flex-1 text-[14.5px] leading-[1.7] text-white/[.72] max-md:mb-[16px] max-md:text-[12.5px] max-md:leading-[1.55]">{c.desc}</p>
-                <span className="relative z-[1] inline-flex items-center gap-[6px] text-[12px] font-bold uppercase tracking-[.12em] text-white/85 transition-[gap,color] duration-200 group-hover/sol:gap-[10px] group-hover/sol:text-black max-md:text-[10px]">
+                <h3 className="relative z-[1] mb-[14px] text-[26px] leading-[1.15] font-normal tracking-[-.02em] text-black max-md:mb-[10px] max-md:text-[15px]">{c.title}</h3>
+                <p className="relative z-[1] mb-[28px] flex-1 text-[14.5px] leading-[1.7] text-slate max-md:mb-[16px] max-md:text-[12.5px] max-md:leading-[1.55]">{c.desc}</p>
+                <span className="relative z-[1] inline-flex items-center gap-[6px] text-[12px] font-bold uppercase tracking-[.12em] text-black transition-[gap,color] duration-200 group-hover/sol:gap-[10px] group-hover/sol:text-black max-md:text-[10px]">
                   Explore <Icon name="arrow-right" size={14} />
                 </span>
               </a>
