@@ -36,7 +36,7 @@ export default function Solutions({ head = PRACTICES_HEAD }) {
                 </span>
                 <h3 className="font-corporate relative z-[1] mb-[14px] text-[26px] leading-[1.15] font-semibold tracking-[-.02em] text-black max-md:mb-[10px] max-md:text-[15px]">{c.title}</h3>
                 <p className="relative z-[1] mb-[28px] flex-1 text-[14.5px] leading-[1.7] text-slate max-md:mb-[16px] max-md:text-[12.5px] max-md:leading-[1.55]">{c.desc}</p>
-                <span className="relative z-[1] inline-flex items-center gap-[6px] text-[12px] font-bold uppercase tracking-[.12em] text-black transition-[gap,color] duration-200 group-hover/sol:gap-[10px] group-hover/sol:text-black max-md:text-[10px]">
+                <span className="relative z-[1] inline-flex items-center gap-[6px] text-[13px] font-bold uppercase tracking-[.12em] text-black transition-[gap,color] duration-200 group-hover/sol:gap-[10px] group-hover/sol:text-black max-md:text-[12px]">
                   Explore <Icon name="arrow-right" size={14} />
                 </span>
               </a>

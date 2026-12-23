@@ -30,7 +30,7 @@ const DIAL_CODES = [
 function Field({ label, htmlFor, children }) {
   return (
     <div className="flex flex-col gap-[6px]">
-      <label htmlFor={htmlFor} className="text-[11px] font-bold uppercase tracking-[.12em] text-black max-md:text-[10.5px]">
+      <label htmlFor={htmlFor} className="text-[13px] font-bold uppercase tracking-[.12em] text-black max-md:text-[12px]">
         {label}
       </label>
       {children}

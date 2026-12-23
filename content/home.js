@@ -6,7 +6,7 @@ import { SITE } from './site';
 
 export const HERO = {
   eyebrow: 'Dubai · UAE · Since 2019',
-  title: ['Company Setup in the ', { em: 'UAE Made Simple.' }],
+  title: ['Company Setup in the ', { em: 'UAE made Simple.' }],
   sub: 'Start, structure and grow your business in the UAE with confidence.',
   intro: 'We simplify UAE business setup for startups, investors, and established businesses with expert guidance and seamless support.',
   tagline: 'Your vision, our expertise.',
@@ -170,7 +170,7 @@ export const LEADERSHIP = {
 
 export const DIFFERENTIATORS = {
   eyebrow: 'Why TMFS',
-  title: ['One team. ', { em: 'One contact.' }, ' No runaround.'],
+  title: ['One team. ', { em: 'One contact.' }, ' No run around.'],
   intro: 'Setup, banking, tax and visas under one roof, so nothing gets lost between providers.',
   items: [
     { icon: 'user-star', title: 'One contact from call to renewal', desc: 'The consultant you meet first owns your file through licence, bank account, visas and every renewal after.' },

@@ -115,7 +115,7 @@ function JurisdictionPicker() {
       <div className="grid grid-cols-[repeat(auto-fit,minmax(190px,1fr))] gap-[8px] p-[8px]">
         {PICKER_FIELDS.map((f) => (
           <label key={f.l} className="flex flex-col gap-[5px] rounded-[14px] border border-line bg-white px-[14px] py-[11px]">
-            <span className="font-mono text-[9px] uppercase tracking-[.16em] text-muted-2">{f.l}</span>
+            <span className="font-mono text-[11px] uppercase tracking-[.16em] text-muted-2">{f.l}</span>
             <select className="min-h-[26px] cursor-pointer border-0 bg-transparent px-0 py-[2px] text-[15px] font-semibold">
               {f.o.map((opt) => (
                 <option key={opt}>{opt}</option>
@@ -140,7 +140,7 @@ function ItemCard({ item, large }) {
       <div className="mb-[8px] flex items-center gap-[8px]">
         <h3 className={`font-corporate font-semibold tracking-[-.01em] text-black ${large ? 'text-[20px]' : 'text-[17px]'}`}>{item.title}</h3>
         {item.badge && (
-          <span className="rounded-full bg-brand-tint px-[9px] py-[2px] font-mono text-[9px] font-bold uppercase tracking-[.1em] text-black">
+          <span className="rounded-full bg-brand-tint px-[9px] py-[2px] font-mono text-[11px] font-bold uppercase tracking-[.1em] text-black">
             {item.badge}
           </span>
         )}
@@ -150,7 +150,7 @@ function ItemCard({ item, large }) {
         <div className="mt-[14px] flex flex-col gap-[10px] border-t border-line-2 pt-[14px]">
           {item.notes.map((n) => (
             <div key={n.label}>
-              <div className="font-mono text-[9px] uppercase tracking-[.14em] text-black">{n.label}</div>
+              <div className="font-mono text-[11px] uppercase tracking-[.14em] text-black">{n.label}</div>
               <p className="mt-[3px] text-[13px] leading-[1.5] text-muted">{n.text}</p>
             </div>
           ))}
@@ -176,7 +176,7 @@ function Section({ section }) {
         </Reveal>
       )}
       <Reveal className="mb-[28px]">
-        <div className="mb-[14px] font-mono text-[11px] uppercase tracking-[.2em] text-black">{section.eyebrow}</div>
+        <div className="mb-[14px] font-mono text-[13px] uppercase tracking-[.2em] text-black">{section.eyebrow}</div>
         <h2 className="font-corporate max-w-[24ch] text-pretty text-[clamp(28px,3vw,40px)] font-semibold leading-[1.2] tracking-[-.01em]">{section.title}</h2>
       </Reveal>
 
@@ -186,7 +186,7 @@ function Section({ section }) {
             <ItemCard key={item.title} item={item} large />
           ))}
           <div className="flex flex-col justify-center rounded-[18px] border border-blue bg-blue p-[30px]">
-            <div className="mb-[10px] font-mono text-[11px] uppercase tracking-[.16em] text-black">{section.aside.label}</div>
+            <div className="mb-[10px] font-mono text-[13px] uppercase tracking-[.16em] text-black">{section.aside.label}</div>
             <p className="text-[15px] leading-[1.65] text-fog-2">{section.aside.text}</p>
           </div>
         </div>
@@ -214,7 +214,7 @@ export default function ServicesDetail() {
     <>
       <section className="mx-auto max-w-[1320px] px-[20px] pt-12 pb-6">
         <Reveal>
-          <span className="mb-[24px] inline-block rounded-full bg-brand-tint px-[14px] py-[6px] text-[11px] font-bold uppercase tracking-[.1em] text-black">
+          <span className="mb-[24px] inline-block rounded-full bg-brand-tint px-[14px] py-[6px] text-[13px] font-bold uppercase tracking-[.1em] text-black">
             Services
           </span>
           <h1 className="font-corporate mb-[18px] max-w-[20ch] text-pretty text-[clamp(40px,6vw,78px)] font-semibold leading-[1.02] tracking-[-.03em]">

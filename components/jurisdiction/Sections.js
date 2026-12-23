@@ -49,7 +49,7 @@ export function WhyZone({ content }) {
   return (
     <Section gray>
       <Reveal className="mx-auto mb-[48px] max-w-[720px] text-center">
-        <span className="mb-[20px] inline-block rounded-full bg-brand px-[16px] py-[8px] text-[12px] leading-[1.45] font-bold uppercase tracking-[.06em] text-white max-[620px]:rounded-[12px] max-[620px]:text-[11px]">{content.badge}</span>
+        <span className="mb-[20px] inline-block rounded-full bg-brand px-[16px] py-[8px] text-[13px] leading-[1.45] font-bold uppercase tracking-[.06em] text-white max-[620px]:rounded-[12px] max-[620px]:text-[13px]">{content.badge}</span>
         <h2 className={`mb-[14px] ${H2}`}>{content.title}</h2>
         <p className="text-[17px] leading-[1.6] text-[#4a4a4a] max-[620px]:text-[15px]">{content.body}</p>
       </Reveal>
@@ -69,7 +69,7 @@ export function WhyZone({ content }) {
         ))}
       </div>
       <Reveal className="grid grid-cols-[auto_1fr] items-center gap-[22px] rounded-[14px] border border-l-4 border-[#e6eaf0] border-l-brand bg-white px-[26px] py-[22px] max-[700px]:grid-cols-1 max-[700px]:gap-[12px]">
-        <span className="text-[11px] font-bold uppercase tracking-[.14em] text-black">Ideal for</span>
+        <span className="text-[13px] font-bold uppercase tracking-[.14em] text-black">Ideal for</span>
         <ul className="flex flex-wrap gap-x-[22px] gap-y-[14px]">
           {content.idealFor.map((item) => (
             <li key={item} className="inline-flex items-center gap-[8px] text-[14px] font-medium text-black">
@@ -166,7 +166,7 @@ export function Documents({ content }) {
         <div className="flex flex-col gap-[40px]">
           {(content.groups ?? [{ items: content.items }]).map((g) => (
             <div key={g.label ?? 'documents'}>
-              {g.label && <h3 className="mb-[8px] border-b-2 border-[#f3e1e4] pb-[12px] font-sans text-[12px] font-bold uppercase tracking-[.12em] text-black">{g.label}</h3>}
+              {g.label && <h3 className="mb-[8px] border-b-2 border-[#f3e1e4] pb-[12px] font-sans text-[13px] font-bold uppercase tracking-[.12em] text-black">{g.label}</h3>}
               <ul className="grid grid-cols-2 gap-x-[32px] max-[900px]:grid-cols-1">
                 {g.items.map((item) => (
                   <li key={item} className="flex items-center gap-[14px] border-b border-[#f0f0f0] py-[16px] text-[14px] leading-[1.45] font-medium text-black">
@@ -221,12 +221,12 @@ export function TaxBlock({ content }) {
       <div className="mb-[28px] grid grid-cols-2 gap-[20px] max-[980px]:grid-cols-1">
         {content.cards.map((card, i) => (
           <Reveal key={card.eyebrow} delay={i * 80} className="relative overflow-hidden rounded-[14px] border border-t-4 border-[#e6eaf0] border-t-brand bg-[linear-gradient(#fafbfd_0%,#f4f6fb_100%)] px-[30px] pt-[30px] pb-[26px]">
-            <div className="mb-[10px] text-[11px] font-bold uppercase tracking-[.16em] text-black">{card.eyebrow}</div>
+            <div className="mb-[10px] text-[13px] font-bold uppercase tracking-[.16em] text-black">{card.eyebrow}</div>
             <h3 className="font-corporate mb-[12px] text-[22px] leading-[1.25] font-semibold tracking-[-.01em] text-black">{card.headline}</h3>
             <p className="mb-[16px] text-[15px] leading-[1.65] text-[#4a5870]">{card.body}</p>
             {card.note && (
               <div className={`rounded-[10px] border px-[16px] py-[14px] text-[13.5px] leading-[1.55] ${NOTE_TONES[card.note.tone ?? 'neutral']}`}>
-                <b className="mb-[6px] block text-[11px] font-bold uppercase tracking-[.08em]">{card.note.label}</b>
+                <b className="mb-[6px] block text-[13px] font-bold uppercase tracking-[.08em]">{card.note.label}</b>
                 {card.note.text}
               </div>
             )}
@@ -383,7 +383,7 @@ export function Faqs({ content }) {
 }
 
 const NOTE_BOX = 'mx-auto max-w-[760px] rounded-[10px] border border-l-[3px] border-[#e5e5e5] border-l-brand bg-white px-[26px] pt-[22px] pb-[20px]';
-const NOTE_HEAD = 'mb-[10px] text-[10.5px] font-bold uppercase tracking-[.18em] text-black';
+const NOTE_HEAD = 'mb-[10px] text-[12px] font-bold uppercase tracking-[.18em] text-black';
 
 /** Official references for a service page (jurisdiction pages list theirs under the tax block). */
 export function Sources({ sources }) {

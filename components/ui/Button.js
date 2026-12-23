@@ -24,7 +24,7 @@ export default function Button({ href, variant = 'accent', arrow = true, classNa
 /** Small uppercase label above section headings. */
 export function Eyebrow({ children, light = false, className = '' }) {
   return (
-    <div className={`text-[11px] font-semibold uppercase tracking-[.22em] ${light ? 'text-white/80' : 'text-black'} ${className}`}>
+    <div className={`text-[13px] font-semibold uppercase tracking-[.22em] ${light ? 'text-white/80' : 'text-black'} ${className}`}>
       {children}
     </div>
   );

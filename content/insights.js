@@ -44,7 +44,7 @@ export const ARTICLES = [
     category: 'Accounting & Audit',
     readTime: '5 min',
     date: 'Jul 2026',
-    title: 'Bookkeeping habits that make your FTA audit painless',
+    title: 'Book keeping habits that make your FTA audit painless',
     desc: 'The records auditors ask for first, and the filing cadence that keeps them ready year-round.',
   },
   {

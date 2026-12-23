@@ -29,7 +29,7 @@ export default function HomeFAQ({ content = FAQS }) {
           <p className="mb-[28px] max-w-[360px] text-[15px] leading-[1.7] text-slate max-[900px]:max-w-full">{content.intro}</p>
           <a
             href={content.action.href}
-            className={`group/ask inline-flex items-center gap-[8px] border-b-2 border-brand py-[12px] text-[12px] font-bold uppercase tracking-[.12em] text-black transition-[gap,color] duration-[250ms] ${EASE} hover:gap-[12px] hover:border-brand-deep hover:text-black`}
+            className={`group/ask inline-flex items-center gap-[8px] border-b-2 border-brand py-[12px] text-[13px] font-bold uppercase tracking-[.12em] text-black transition-[gap,color] duration-[250ms] ${EASE} hover:gap-[12px] hover:border-brand-deep hover:text-black`}
           >
             {content.action.label}
             <Icon name="arrow-right" size={16} className="transition-transform duration-[250ms] group-hover/ask:translate-x-[3px]" />

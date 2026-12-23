@@ -45,7 +45,7 @@ function Panel({ place }) {
             className="inline-flex items-center gap-[6px] rounded-full border border-[#d7e2f0] bg-white px-[12px] py-[6px] text-[12.5px] font-semibold text-black hover:border-brand hover:text-black"
           >
             {l.title}
-            {l.advisory && <span className="text-[9px] font-bold uppercase tracking-[.1em] text-slate-2">Advisory</span>}
+            {l.advisory && <span className="text-[11px] font-bold uppercase tracking-[.1em] text-slate-2">Advisory</span>}
           </a>
         ))}
       </div>
@@ -121,7 +121,7 @@ export default function Markets({ content = MARKETS }) {
         </Reveal>
 
         <div className="mt-[18px] max-md:hidden">
-          <div className="mb-[12px] flex items-center gap-[6px] text-[11px] font-bold uppercase tracking-[.14em] text-[#5a728c]">
+          <div className="mb-[12px] flex items-center gap-[6px] text-[13px] font-bold uppercase tracking-[.14em] text-[#5a728c]">
             <Icon name="map-pin" size={13} className="text-brand" />
             {content.stripHead}
           </div>

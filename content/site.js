@@ -15,13 +15,13 @@ export const SITE = {
   address: 'Millennium Central Hotel, Al Asayel Street, Next to Dubai Mall',
   poBox: 'PO Box 8405, Dubai Central Post Office',
   socials: [
-    { href: 'https://www.facebook.com/profile.php?id=61560742015182', label: 'Facebook', icon: 'facebook', bg: '#1877F2' },
-    { href: 'https://www.linkedin.com/in/tmfs-financial-services-64763a330/', label: 'LinkedIn', icon: 'linkedin', bg: '#0A66C2' },
+    { href: 'https://www.facebook.com/profile.php?id=61560742015182', label: 'Facebook', icon: 'facebook', color: '#0866FF' },
+    { href: 'https://www.linkedin.com/in/tmfs-financial-services-64763a330/', label: 'LinkedIn', icon: 'linkedin', color: '#0A66C2' },
     {
       href: 'https://www.instagram.com/timemachinefinancialservices/',
       label: 'Instagram',
       icon: 'instagram',
-      bg: 'radial-gradient(circle at 30% 107%, #FDF497 0%, #FDF497 5%, #FD5949 45%, #D6249F 60%, #285AEB 90%)',
+      color: '#D62976',
     },
   ],
 };

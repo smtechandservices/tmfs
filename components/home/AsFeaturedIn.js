@@ -6,7 +6,7 @@ export default function AsFeaturedIn({ items = PRESS }) {
   return (
     <section aria-label="TMFS in the media" className="border-y border-rule bg-white py-[2.4rem]">
       <div className="mx-auto flex max-w-[1180px] flex-wrap items-center justify-center gap-[clamp(1.2rem,4vw,3rem)] px-[clamp(1rem,4vw,2rem)] max-[640px]:flex-col">
-        <span className="whitespace-nowrap text-[.72rem] font-bold uppercase tracking-[.14em] text-[#6b7280]">As featured in</span>
+        <span className="whitespace-nowrap text-[.85rem] font-bold uppercase tracking-[.14em] text-[#6b7280]">As featured in</span>
         <ul className="flex flex-wrap items-start justify-center gap-[clamp(1.4rem,5vw,3.4rem)]">
           {items.map((item) => (
             <li key={item.outlet.join('')} className="flex max-w-[26rem] flex-col items-start gap-[.55rem]">

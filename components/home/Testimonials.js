@@ -41,7 +41,7 @@ export function ReviewCarousel({ quotes = TESTIMONIALS, fits = 4 }) {
             <article className="flex min-h-[224px] flex-col rounded-[16px] border border-rule-soft bg-white px-[22px] pt-[22px] pb-[20px] shadow-[0_4px_16px_rgba(10,37,64,.05)]">
               <div className="mb-[14px] flex items-center gap-[7px]">
                 {q.placeholder ? (
-                  <span className="rounded-full border border-dashed border-slate-2 px-[10px] py-[3px] text-[10.5px] font-bold uppercase tracking-[.12em] text-slate-2">Placeholder</span>
+                  <span className="rounded-full border border-dashed border-slate-2 px-[10px] py-[3px] text-[12px] font-bold uppercase tracking-[.12em] text-slate-2">Placeholder</span>
                 ) : (
                   <Stars size={15} />
                 )}

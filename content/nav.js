@@ -72,34 +72,19 @@ export const MOBILE_NAV = [
   ...NAV.slice(1).map((entry) => ({ label: entry.label, items: flat(entry) })),
 ];
 
-export const FOOTER_COLUMNS = [
-  {
-    title: 'Company setup',
-    items: [
-      { title: 'All setup options', href: '/company-setup' },
-      ...MAINLAND.items.slice(0, 3),
-      { title: 'All mainland emirates', href: MAINLAND.href },
-      ...FREE_ZONES.items.filter((z) => !z.advisory),
-      { title: 'Offshore (RAK ICC)', href: OFFSHORE.items[0].href },
-    ],
-  },
-  {
-    title: 'Banking & tax',
-    items: [...BANKING.items, ...TAX.items],
-  },
-  {
-    title: 'Accounting & corporate',
-    items: [...ACCOUNTING.items, ...PRO_VISAS.items, ...LICENCE_COMPLIANCE.items],
-  },
-  {
-    title: 'Company',
-    items: [
-      { title: 'About us', href: '/about' },
-      { title: 'All services', href: '/services' },
-      { title: 'Insights', href: '/insights' },
-      { title: 'Contact', href: '/contact' },
-    ],
-  },
+// Footer: one link per service category, plus the company pages.
+export const FOOTER_SERVICES = [
+  { title: 'Company Setup', href: '/company-setup' },
+  { title: 'Banking & Finance', href: BANKING.href },
+  { title: 'Tax', href: TAX.href },
+  { title: 'Accounting & Audit', href: ACCOUNTING.href },
+  { title: 'Corporate Services', href: '/corporate-services' },
+];
+
+export const FOOTER_COMPANY = [
+  { title: 'About us', href: '/about' },
+  { title: 'Insights', href: '/insights' },
+  { title: 'Contact', href: '/contact' },
 ];
 
 export const LEGAL_LINKS = [

@@ -1,45 +1,86 @@
 import Logo from './Logo';
-import FooterGroup from './FooterGroup';
 import { SITE, FOOTER_BLURB, DISCLAIMER } from '@/content/site';
-import { FOOTER_COLUMNS, LEGAL_LINKS } from '@/content/nav';
+import { FOOTER_SERVICES, FOOTER_COMPANY, LEGAL_LINKS } from '@/content/nav';
 
+// Official brand marks from Simple Icons (simple-icons.org, CC0), drawn as
+// vectors so they stay sharp at any size and pixel density.
 const ICONS = {
   facebook: (
-    <svg viewBox="0 0 24 24" fill="currentColor" className="h-[16px] w-[16px]">
-      <path d="M22 12.06C22 6.48 17.52 2 11.94 2 6.36 2 1.88 6.48 1.88 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.42V9.85c0-2.39 1.42-3.71 3.6-3.71 1.04 0 2.14.19 2.14.19v2.36h-1.21c-1.19 0-1.56.74-1.56 1.5v1.8h2.66l-.43 2.91h-2.23V22c4.78-.76 8.44-4.92 8.44-9.94Z" />
+    <svg viewBox="0 0 24 24" fill="currentColor" className="h-[22px] w-[22px]" aria-hidden="true">
+      <path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z" />
     </svg>
   ),
   linkedin: (
-    <svg viewBox="0 0 24 24" fill="currentColor" className="h-[16px] w-[16px]">
-      <path d="M6.94 8.5H3.56V20h3.38V8.5ZM5.25 3.25a1.96 1.96 0 1 0 0 3.92 1.96 1.96 0 0 0 0-3.92ZM20.45 20h-3.37v-5.9c0-1.41-.03-3.22-1.96-3.22-1.97 0-2.27 1.54-2.27 3.12V20H9.48V8.5h3.24v1.57h.05c.45-.86 1.56-1.77 3.21-1.77 3.44 0 4.47 2.26 4.47 5.2V20Z" />
+    <svg viewBox="0 0 24 24" fill="currentColor" className="h-[20px] w-[20px]" aria-hidden="true">
+      <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
     </svg>
   ),
   instagram: (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" className="h-[16px] w-[16px]">
-      <rect x="3" y="3" width="18" height="18" rx="5" />
-      <circle cx="12" cy="12" r="4.2" />
-      <circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none" />
+    <svg viewBox="0 0 24 24" className="h-[21px] w-[21px]" aria-hidden="true">
+      <defs>
+        <linearGradient id="footer-ig" x1="0" y1="1" x2="1" y2="0">
+          <stop offset="0" stopColor="#FEDA75" />
+          <stop offset=".25" stopColor="#FA7E1E" />
+          <stop offset=".5" stopColor="#D62976" />
+          <stop offset=".75" stopColor="#962FBF" />
+          <stop offset="1" stopColor="#4F5BD5" />
+        </linearGradient>
+      </defs>
+      <path fill="url(#footer-ig)" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077" />
     </svg>
   ),
 };
 
+const HEAD = 'mb-[12px] text-[13px] font-semibold uppercase tracking-[.18em] text-black/55';
+const LINK = 'text-[14px] text-black/80 hover:text-black';
+
 export default function Footer() {
   return (
-    <footer className="bg-blue text-white">
-      <div className="mx-auto max-w-[1320px] px-[20px] pt-[44px] pb-[28px] max-navd:pt-[32px]">
-        {/* Brand row: logo, blurb, contact and socials side by side on desktop. */}
-        <div className="grid items-start gap-[20px] border-b border-white/15 pb-[28px] navd:grid-cols-[auto_minmax(0,1.5fr)_minmax(0,1fr)_auto] navd:gap-[40px]">
-          <a href="/" className="inline-block">
-            <Logo className="block h-[64px] w-[64px]" />
+    <footer className="bg-blue-pale text-black">
+      <div className="mx-auto grid max-w-[1320px] gap-[28px] px-[20px] pt-[40px] pb-[28px] navp:grid-cols-2 navd:grid-cols-[1.7fr_1fr_.7fr_1.3fr] navd:gap-[40px]">
+        {/* Brand */}
+        <div>
+          <a href="/" className="mb-[14px] inline-block">
+            <Logo className="block h-[56px] w-[56px]" />
           </a>
-          <p className="max-w-[62ch] text-[13px] leading-[1.6] text-white/75 max-navp:hidden">{FOOTER_BLURB}</p>
-          <ul className="flex flex-col gap-[4px] text-[13px] leading-[1.5]">
-            <li className="text-white/75">
+          <p className="max-w-[52ch] text-[13px] leading-[1.6] text-slate">{FOOTER_BLURB}</p>
+        </div>
+
+        {/* Service categories */}
+        <div>
+          <h4 className={HEAD}>Services</h4>
+          <ul className="flex flex-col gap-[8px]">
+            {FOOTER_SERVICES.map((l) => (
+              <li key={l.href}>
+                <a href={l.href} className={LINK}>{l.title}</a>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div>
+          <h4 className={HEAD}>Company</h4>
+          <ul className="flex flex-col gap-[8px]">
+            {FOOTER_COMPANY.map((l) => (
+              <li key={l.href}>
+                <a href={l.href} className={LINK}>{l.title}</a>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        {/* Contact */}
+        <div>
+          <h4 className={HEAD}>Contact</h4>
+          <ul className="mb-[16px] flex flex-col gap-[6px] text-[13px] leading-[1.5]">
+            <li className="text-slate">
               {SITE.address}, {SITE.poBox}
             </li>
-            <li className="flex flex-wrap gap-x-[16px]">
-              <a href={`tel:${SITE.phone}`} className="font-semibold text-white hover:text-white/75">{SITE.phoneDisplay}</a>
-              <a href={SITE.emailHref} className="text-white hover:text-white/75">{SITE.email}</a>
+            <li>
+              <a href={`tel:${SITE.phone}`} className="font-semibold text-black hover:text-black/70">{SITE.phoneDisplay}</a>
+            </li>
+            <li>
+              <a href={SITE.emailHref} className="text-black hover:text-black/70">{SITE.email}</a>
             </li>
           </ul>
           <div className="flex gap-[8px]">
@@ -50,35 +91,28 @@ export default function Footer() {
                 target="_blank"
                 rel="noopener"
                 aria-label={s.label}
-                style={{ background: s.bg }}
-                className="flex h-[34px] w-[34px] items-center justify-center rounded-[9px] text-white hover:text-white hover:opacity-90 hover:-translate-y-[2px]"
+                style={{ color: s.color }}
+                className="flex h-[38px] w-[38px] items-center justify-center rounded-[10px] bg-white shadow-[0_4px_12px_rgba(26,35,126,.12)] transition-transform duration-200 hover:-translate-y-[2px]"
               >
                 {ICONS[s.icon]}
               </a>
             ))}
           </div>
         </div>
-
-        {/* Link columns; long lists run in two columns so none of them sets the height alone. */}
-        <div className="grid pt-[8px] navd:grid-cols-[2fr_1.15fr_2fr_0.8fr] navd:gap-x-[32px] navd:pt-[28px]">
-          {FOOTER_COLUMNS.map((col) => (
-            <FooterGroup key={col.title} title={col.title} items={col.items} split={col.items.length > 11} />
-          ))}
-        </div>
       </div>
 
-      <div className="mx-auto max-w-[1320px] border-t border-white/15 px-[20px] pt-[16px] pb-[20px]">
-        <div className="mb-[8px] flex flex-wrap items-center justify-between gap-x-[14px] gap-y-[6px]">
-          <span className="text-[12px] text-white/60">© {SITE.since}–{new Date().getFullYear()} Time Machine Group | All rights reserved</span>
+      <div className="mx-auto max-w-[1320px] border-t border-black/10 px-[20px] pt-[14px] pb-[18px]">
+        <div className="mb-[6px] flex flex-wrap items-center justify-between gap-x-[14px] gap-y-[6px]">
+          <span className="text-[12px] text-slate">© {SITE.since}–{new Date().getFullYear()} Time Machine Group | All rights reserved</span>
           <ul className="flex gap-[18px]">
             {LEGAL_LINKS.map((l) => (
               <li key={l.href}>
-                <a href={l.href} className="text-[12px] text-white/85 hover:text-white">{l.title}</a>
+                <a href={l.href} className="text-[12px] text-black/80 hover:text-black">{l.title}</a>
               </li>
             ))}
           </ul>
         </div>
-        <p className="text-[11px] leading-[1.5] text-white/55">{DISCLAIMER}</p>
+        <p className="text-[11px] leading-[1.5] text-slate/80">{DISCLAIMER}</p>
       </div>
     </footer>
   );

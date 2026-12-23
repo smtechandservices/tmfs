@@ -22,7 +22,7 @@ export default function StatsStrip({ head = STATS_HEAD, stats = STATS }) {
                 {s.value}
                 {s.sup && <span className="ml-[2px] align-super text-[.55em] font-extrabold tracking-normal text-black">{s.sup}</span>}
               </div>
-              <div className="mb-[8px] text-[12px] leading-[1.3] font-bold uppercase tracking-[.14em] text-black max-md:text-[11px]">{s.label}</div>
+              <div className="mb-[8px] text-[13px] leading-[1.3] font-bold uppercase tracking-[.14em] text-black max-md:text-[13px]">{s.label}</div>
               <div className="text-[13px] leading-[1.55] text-slate max-md:text-[12px]">{s.sub}</div>
             </Reveal>
           ))}

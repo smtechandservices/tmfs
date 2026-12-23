@@ -45,7 +45,7 @@ export default function Process({ content = PROCESS }) {
 
         <Reveal className="relative flex items-center justify-between gap-[32px] overflow-hidden rounded-t-[24px] bg-[linear-gradient(135deg,var(--color-blue-deep)_0%,var(--color-blue)_50%,var(--color-blue-mid)_100%)] px-[40px] py-[28px] shadow-[0_20px_50px_rgba(10,37,64,.25)] before:pointer-events-none before:absolute before:top-0 before:right-0 before:h-full before:w-[320px] before:bg-[radial-gradient(circle_at_100%_0,rgba(219,20,28,.25)_0%,transparent_70%)] before:content-[''] max-md:flex-col max-md:items-start max-md:gap-[18px] max-md:rounded-t-[18px] max-md:px-[22px] max-md:pt-[22px] max-md:pb-[24px]">
           <div className="relative z-[1]">
-            <div className="mb-[6px] text-[11.5px] font-bold uppercase tracking-[.14em] text-black">{cta.label}</div>
+            <div className="mb-[6px] text-[13px] font-bold uppercase tracking-[.14em] text-black">{cta.label}</div>
             <div className="font-display text-[clamp(18px,1.6vw,22px)] leading-[1.35] font-normal tracking-[-.012em] text-white max-md:text-[16px]">
               <Rich value={cta.headline} emClass="italic" />
             </div>

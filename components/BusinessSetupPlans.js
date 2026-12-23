@@ -29,7 +29,7 @@ const TIERS = [
 function TierCard({ tier }) {
   return (
     <div id={tier.id} className="scroll-mt-[112px] flex h-full flex-col rounded-[20px] border border-line bg-white p-[26px]">
-      <span className="mb-[14px] inline-block w-fit rounded-full bg-brand-tint px-[13px] py-[5px] font-mono text-[10px] font-bold uppercase tracking-[.1em] text-black">
+      <span className="mb-[14px] inline-block w-fit rounded-full bg-brand-tint px-[13px] py-[5px] font-mono text-[12px] font-bold uppercase tracking-[.1em] text-black">
         {tier.tag}
       </span>
       <h3 className="font-corporate mb-[10px] text-[22px] font-semibold tracking-[-.02em] text-black">{tier.title}</h3>
@@ -46,7 +46,7 @@ export default function BusinessSetupPlans() {
     <>
       <section className="mx-auto max-w-[1320px] px-[20px] pt-12 pb-8">
         <Reveal>
-          <span className="mb-[24px] inline-block rounded-full bg-brand-tint px-[14px] py-[6px] text-[11px] font-bold uppercase tracking-[.1em] text-black">
+          <span className="mb-[24px] inline-block rounded-full bg-brand-tint px-[14px] py-[6px] text-[13px] font-bold uppercase tracking-[.1em] text-black">
             Business Setup Plans
           </span>
           <h1 className="font-corporate mb-[18px] max-w-[22ch] text-pretty text-[clamp(40px,6vw,78px)] font-semibold leading-[1.02] tracking-[-.03em]">

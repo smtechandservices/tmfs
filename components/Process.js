@@ -37,7 +37,7 @@ export default function Process({ content = PROCESS }) {
         <div>
           <div className="navd:sticky navd:top-[108px]">
             <Reveal>
-              <div className="mb-[14px] font-mono text-[11px] uppercase tracking-[.2em] text-black">{eyebrow}</div>
+              <div className="mb-[14px] font-mono text-[13px] uppercase tracking-[.2em] text-black">{eyebrow}</div>
               <h2 className="font-corporate mb-[18px] text-pretty text-[clamp(28px,3vw,40px)] font-semibold leading-[1.2] tracking-[-.01em]">{title}</h2>
               <p className="mb-[32px] max-w-[42ch] text-[16px] leading-[1.65] text-muted">{intro}</p>
             </Reveal>

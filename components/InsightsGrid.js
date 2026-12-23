@@ -14,7 +14,7 @@ export default function InsightsGrid() {
     <>
       <section className="mx-auto max-w-[1320px] px-[20px] pt-12 pb-6">
         <Reveal>
-          <span className="mb-[24px] inline-block rounded-full bg-brand-tint px-[14px] py-[6px] text-[11px] font-bold uppercase tracking-[.1em] text-black">
+          <span className="mb-[24px] inline-block rounded-full bg-brand-tint px-[14px] py-[6px] text-[13px] font-bold uppercase tracking-[.1em] text-black">
             Insights
           </span>
           <h1 className="font-corporate mb-[18px] max-w-[20ch] text-pretty text-[clamp(40px,6vw,78px)] font-semibold leading-[1.02] tracking-[-.03em]">
@@ -50,7 +50,7 @@ export default function InsightsGrid() {
                   <img src={a.img} alt={a.alt} className="block h-full w-full object-cover" />
                 </div>
                 <div className="flex flex-1 flex-col p-[24px]">
-                  <div className="mb-[10px] flex items-center gap-[8px] font-mono text-[10px] uppercase tracking-[.16em] text-muted-2">
+                  <div className="mb-[10px] flex items-center gap-[8px] font-mono text-[12px] uppercase tracking-[.16em] text-muted-2">
                     <span>{a.category}</span>
                     <span>·</span>
                     <span>{a.readTime}</span>

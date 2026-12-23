@@ -2,19 +2,19 @@ import Icon from '../ui/Icon';
 import Button, { Rich } from '../ui/Button';
 import { HERO } from '@/content/home';
 
-const SHADOW = '[text-shadow:0_2px_4px_rgba(11,6,82,.5),0_6px_24px_rgba(11,6,82,.4)]';
+const SHADOW = '[text-shadow:0_2px_4px_rgba(0,0,0,.45),0_6px_24px_rgba(0,0,0,.35)]';
 
 export default function Hero({ content = HERO }) {
   return (
     <section className="relative isolate flex min-h-[620px] items-center overflow-hidden pt-[140px] pb-[72px] text-white max-[1100px]:min-h-0 max-[1100px]:pt-[130px] max-[1100px]:pb-[64px] max-md:pt-[112px] max-md:pb-[56px]">
-      <div className="absolute inset-0 z-0 max-md:bg-[radial-gradient(120%_90%_at_82%_22%,rgba(219,20,28,.16)_0%,transparent_52%),linear-gradient(158deg,#5c6bc0_0%,#5c6bc0_46%,#5c6bc0_100%)]">
-        <img src={content.image.src} alt={content.image.alt} className="h-full w-full object-cover max-md:hidden" />
-        <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(92,107,192,.82)_0%,rgba(92,107,192,.72)_18%,rgba(92,107,192,.52)_32%,rgba(92,107,192,.2)_45%,transparent_58%),linear-gradient(transparent_70%,rgba(92,107,192,.18)_100%)] max-md:bg-[linear-gradient(rgba(92,107,192,.55)_0,transparent_120px)]" />
+      <div className="absolute inset-0 z-0 bg-ink">
+        <img src={content.image.src} alt={content.image.alt} className="h-full w-full object-cover" />
+        <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(0,0,0,.62)_0%,rgba(0,0,0,.5)_20%,rgba(0,0,0,.3)_36%,rgba(0,0,0,.08)_50%,transparent_60%)] max-md:bg-[linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.45))]" />
       </div>
 
       <div className="relative z-[3] mx-auto w-full max-w-[1320px] px-[48px] max-md:px-[20px]">
         <div className="max-w-[720px] pt-[24px] max-[1100px]:pt-0">
-          <span className="mb-[32px] inline-flex items-center gap-[10px] rounded-full border border-white/[.28] bg-[rgba(219,20,28,.22)] px-[16px] py-[8px] text-[12px] font-semibold uppercase tracking-[.16em] before:h-[6px] before:w-[6px] before:rounded-full before:bg-brand-bright before:shadow-[0_0_12px_var(--color-brand-bright)] before:content-[''] max-md:hidden">
+          <span className="mb-[32px] inline-flex items-center gap-[10px] rounded-full border border-white/[.28] bg-[rgba(219,20,28,.22)] px-[16px] py-[8px] text-[13px] font-semibold uppercase tracking-[.16em] before:h-[6px] before:w-[6px] before:rounded-full before:bg-brand-bright before:shadow-[0_0_12px_var(--color-brand-bright)] before:content-[''] max-md:hidden">
             {content.eyebrow}
           </span>
           <h1 className={`font-corporate mb-[22px] text-[clamp(38px,4.8vw,64px)] leading-[1.05] font-semibold tracking-[-.024em] text-white max-md:mb-[18px] max-md:text-[clamp(34px,9.5vw,44px)] ${SHADOW}`}>
@@ -44,7 +44,7 @@ export default function Hero({ content = HERO }) {
                   <Icon name={tool.icon} size={22} stroke={1.8} />
                 </span>
                 <span className="flex min-w-0 flex-1 flex-col gap-[1px]">
-                  <span className="text-[11px] font-semibold uppercase tracking-[.12em] text-white/85">{tool.label}</span>
+                  <span className="text-[13px] font-semibold uppercase tracking-[.12em] text-white/85">{tool.label}</span>
                   <span className="font-display text-[16px] leading-[1.2] font-normal tracking-[-.01em]">{tool.title}</span>
                 </span>
                 <Icon name="arrow-right" size={18} className="text-white transition-[transform,color] duration-[250ms] group-hover/tool:translate-x-[3px] group-hover/tool:text-brand-bright" />

@@ -5,7 +5,7 @@ export const metadata = { title: 'Page not found' };
 export default function NotFound() {
   return (
     <section className="mx-auto max-w-[1320px] px-[20px] py-[clamp(80px,12vw,160px)]">
-      <div className="mb-[14px] font-mono text-[11px] uppercase tracking-[.2em] text-black">404</div>
+      <div className="mb-[14px] font-mono text-[13px] uppercase tracking-[.2em] text-black">404</div>
       <h1 className="font-corporate mb-[18px] max-w-[20ch] text-pretty text-[clamp(40px,6vw,78px)] font-semibold leading-[1.02] tracking-[-.03em]">
         This page isn’t here yet
       </h1>

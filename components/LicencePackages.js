@@ -146,7 +146,7 @@ export default function LicencePackages() {
   return (
     <section className="mx-auto max-w-[1320px] px-[20px] pt-4 pb-12">
       <Reveal className="mb-[28px]">
-        <div className="mb-[14px] font-mono text-[11px] uppercase tracking-[.2em] text-black">Packages</div>
+        <div className="mb-[14px] font-mono text-[13px] uppercase tracking-[.2em] text-black">Packages</div>
         <h2 className="font-corporate max-w-[24ch] text-pretty text-[clamp(28px,3vw,40px)] font-semibold leading-[1.2] tracking-[-.01em]">
           A licence package for every zone we file in
         </h2>

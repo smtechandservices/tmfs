@@ -62,7 +62,7 @@ export default function DubaiMap() {
       });
       return L.marker(p.ll, { icon, title: p.n, riseOnHover: true })
         .bindPopup(
-          `<div class="font-mono text-[10px] uppercase tracking-[.14em] ${cat.text}">${cat.label}</div><div class="my-[5px] text-[16px] font-bold leading-[1.2]">${p.n}</div><p class="m-0 text-[13px] leading-[1.5] text-[#4A4652]">${p.d}</p>`
+          `<div class="font-mono text-[12px] uppercase tracking-[.14em] ${cat.text}">${cat.label}</div><div class="my-[5px] text-[16px] font-bold leading-[1.2]">${p.n}</div><p class="m-0 text-[13px] leading-[1.5] text-[#4A4652]">${p.d}</p>`
         )
         .addTo(map);
     });

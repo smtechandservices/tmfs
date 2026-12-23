@@ -22,7 +22,7 @@ export default function FAQ({ content }) {
       <div className="mx-auto grid max-w-[1320px] grid-cols-1 gap-[clamp(28px,5vw,72px)] px-[20px] py-[clamp(64px,9vw,116px)] navd:grid-cols-[minmax(280px,400px)_1fr]">
         <Reveal>
           <div className="navd:sticky navd:top-[100px]">
-            <div className="mb-[14px] font-mono text-[11px] uppercase tracking-[.2em] text-black">{content.eyebrow}</div>
+            <div className="mb-[14px] font-mono text-[13px] uppercase tracking-[.2em] text-black">{content.eyebrow}</div>
             <h2 className="font-corporate mb-[16px] text-pretty text-[clamp(28px,3vw,40px)] font-semibold leading-[1.2] tracking-[-.01em]">{content.title}</h2>
             {content.intro && <p className="mb-[24px] max-w-[40ch] text-[16px] leading-[1.65] text-muted">{content.intro}</p>}
             {content.action && (
