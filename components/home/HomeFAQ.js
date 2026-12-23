@@ -23,7 +23,7 @@ export default function HomeFAQ({ content = FAQS }) {
       <div className="relative z-[1] mx-auto grid max-w-[1320px] grid-cols-2 items-start gap-[56px] px-[24px] max-[900px]:grid-cols-1 max-[900px]:gap-[40px]">
         <Reveal className="sticky top-[100px] max-[1100px]:static">
           <Eyebrow className="mb-[18px]">{content.eyebrow}</Eyebrow>
-          <h2 className="mb-[22px] text-[clamp(28px,3vw,40px)] leading-[1.2] font-normal tracking-[-.01em] text-black">
+          <h2 className="font-corporate mb-[22px] text-[clamp(28px,3vw,40px)] leading-[1.2] font-semibold tracking-[-.01em] text-black">
             <Rich value={content.title} />
           </h2>
           <p className="mb-[28px] max-w-[360px] text-[15px] leading-[1.7] text-slate max-[900px]:max-w-full">{content.intro}</p>

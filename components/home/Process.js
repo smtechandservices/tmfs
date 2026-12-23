@@ -11,7 +11,7 @@ export default function Process({ content = PROCESS }) {
         <Reveal className="mb-[56px] flex items-end justify-between gap-[48px] max-[1100px]:mb-[40px] max-[1100px]:flex-col max-[1100px]:items-start max-[1100px]:gap-[20px] max-md:mb-[32px]">
           <div>
             <Eyebrow className="mb-[16px]">{eyebrow}</Eyebrow>
-            <h2 className="max-w-[520px] text-[clamp(28px,3vw,40px)] leading-[1.2] font-normal tracking-[-.01em] text-black">{title}</h2>
+            <h2 className="font-corporate max-w-[520px] text-[clamp(28px,3vw,40px)] leading-[1.2] font-semibold tracking-[-.01em] text-black">{title}</h2>
           </div>
           <p className="max-w-[360px] flex-none text-[15px] leading-[1.7] text-slate max-[1100px]:max-w-full">{intro}</p>
         </Reveal>

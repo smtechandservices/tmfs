@@ -32,10 +32,10 @@ export function Eyebrow({ children, light = false, className = '' }) {
 
 /**
  * Renders a heading written as an array of strings and `{ em }` pieces, so the
- * italic emphasised words live in the content files, e.g.
+ * emphasised words live in the content files, e.g.
  * ['Seven emirates, ', { em: 'one' }, ' team.'].
  */
-export function Rich({ value, emClass = 'italic' }) {
+export function Rich({ value, emClass = '' }) {
   if (!Array.isArray(value)) return value;
   return value.map((part, i) =>
     typeof part === 'string' ? (

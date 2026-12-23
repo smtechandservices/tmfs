@@ -20,7 +20,7 @@ export default function Solutions({ head = PRACTICES_HEAD }) {
           <Eyebrow className="mb-[20px]">
             {head.eyebrow}
           </Eyebrow>
-          <h2 className="mb-[24px] text-[clamp(28px,3vw,40px)] leading-[1.2] font-normal tracking-[-.01em] text-black max-md:text-[26px]">{head.title}</h2>
+          <h2 className="font-corporate mb-[24px] text-[clamp(28px,3vw,40px)] leading-[1.2] font-semibold tracking-[-.01em] text-black max-md:text-[26px]">{head.title}</h2>
           <p className="max-w-[620px] text-[16px] leading-[1.72] text-slate max-md:text-[14.5px]">{head.intro}</p>
         </Reveal>
 
@@ -34,7 +34,7 @@ export default function Solutions({ head = PRACTICES_HEAD }) {
                 <span className="relative z-[1] mb-[24px] flex h-[56px] w-[56px] items-center justify-center rounded-t-[14px] bg-[#1a237e] text-white shadow-[0_8px_20px_rgba(26,35,126,.35)] transition-[background,transform] duration-300 group-hover/sol:scale-[1.08] group-hover/sol:-rotate-6 group-hover/sol:bg-[#3949ab] max-md:mb-[14px] max-md:h-[40px] max-md:w-[40px]">
                   <Icon name={PRACTICE_ICONS[c.key]} size={26} />
                 </span>
-                <h3 className="relative z-[1] mb-[14px] text-[26px] leading-[1.15] font-normal tracking-[-.02em] text-black max-md:mb-[10px] max-md:text-[15px]">{c.title}</h3>
+                <h3 className="font-corporate relative z-[1] mb-[14px] text-[26px] leading-[1.15] font-semibold tracking-[-.02em] text-black max-md:mb-[10px] max-md:text-[15px]">{c.title}</h3>
                 <p className="relative z-[1] mb-[28px] flex-1 text-[14.5px] leading-[1.7] text-slate max-md:mb-[16px] max-md:text-[12.5px] max-md:leading-[1.55]">{c.desc}</p>
                 <span className="relative z-[1] inline-flex items-center gap-[6px] text-[12px] font-bold uppercase tracking-[.12em] text-black transition-[gap,color] duration-200 group-hover/sol:gap-[10px] group-hover/sol:text-black max-md:text-[10px]">
                   Explore <Icon name="arrow-right" size={14} />

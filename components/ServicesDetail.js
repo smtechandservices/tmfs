@@ -138,7 +138,7 @@ function ItemCard({ item, large }) {
   return (
     <div className={`rounded-[18px] border border-line bg-white ${large ? 'p-[30px]' : 'p-[22px]'}`}>
       <div className="mb-[8px] flex items-center gap-[8px]">
-        <h3 className={`font-normal tracking-[-.01em] text-black ${large ? 'text-[20px]' : 'text-[17px]'}`}>{item.title}</h3>
+        <h3 className={`font-corporate font-semibold tracking-[-.01em] text-black ${large ? 'text-[20px]' : 'text-[17px]'}`}>{item.title}</h3>
         {item.badge && (
           <span className="rounded-full bg-brand-tint px-[9px] py-[2px] font-mono text-[9px] font-bold uppercase tracking-[.1em] text-black">
             {item.badge}
@@ -177,7 +177,7 @@ function Section({ section }) {
       )}
       <Reveal className="mb-[28px]">
         <div className="mb-[14px] font-mono text-[11px] uppercase tracking-[.2em] text-black">{section.eyebrow}</div>
-        <h2 className="max-w-[24ch] text-pretty text-[clamp(28px,3vw,40px)] font-normal leading-[1.2] tracking-[-.01em]">{section.title}</h2>
+        <h2 className="font-corporate max-w-[24ch] text-pretty text-[clamp(28px,3vw,40px)] font-semibold leading-[1.2] tracking-[-.01em]">{section.title}</h2>
       </Reveal>
 
       {section.aside ? (
@@ -217,7 +217,7 @@ export default function ServicesDetail() {
           <span className="mb-[24px] inline-block rounded-full bg-brand-tint px-[14px] py-[6px] text-[11px] font-bold uppercase tracking-[.1em] text-black">
             Services
           </span>
-          <h1 className="mb-[18px] max-w-[20ch] text-pretty text-[clamp(40px,6vw,78px)] font-light leading-[1.02] tracking-[-.03em]">
+          <h1 className="font-corporate mb-[18px] max-w-[20ch] text-pretty text-[clamp(40px,6vw,78px)] font-semibold leading-[1.02] tracking-[-.03em]">
             One team for the whole UAE stack
           </h1>
           <p className="max-w-[52ch] text-[16px] leading-[1.6] text-muted">
@@ -234,7 +234,7 @@ export default function ServicesDetail() {
 
       <section className="border-t border-line bg-white">
         <div className="mx-auto flex max-w-[1320px] flex-wrap items-center justify-between gap-[20px] px-[20px] py-[clamp(40px,6vw,64px)]">
-          <h3 className="max-w-[28ch] text-pretty text-[24px] font-normal tracking-[-.02em]">Not sure which service you need?</h3>
+          <h3 className="font-corporate max-w-[28ch] text-pretty text-[24px] font-semibold tracking-[-.02em]">Not sure which service you need?</h3>
           <div className="flex flex-wrap gap-[12px]">
             <a href="/contact" className="flex min-h-[52px] items-center rounded-full bg-brand px-[28px] py-[15px] text-[12.5px] font-semibold uppercase tracking-[.14em] text-white hover:bg-blue hover:text-white">
               Book a free consultation

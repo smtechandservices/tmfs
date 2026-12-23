@@ -74,7 +74,7 @@ export default function ConsultationForm({ defaultService = '', compact = false 
     return (
       <div className="flex animate-tm-slide-down-med flex-col items-start gap-[14px] py-[28px]">
         <span className="flex h-[52px] w-[52px] items-center justify-center rounded-full bg-brand-pale text-[24px] font-extrabold text-brand">✓</span>
-        <h3 className="text-[24px] font-normal tracking-[-.02em]">Thank You! We've Received Your Enquiry.</h3>
+        <h3 className="font-corporate text-[24px] font-semibold tracking-[-.02em]">Thank You! We've Received Your Enquiry.</h3>
         <p className="text-[15px] leading-[1.6] text-slate">
           We appreciate you getting in touch with us. One of our consultants will contact you within one working day to assist you.
         </p>

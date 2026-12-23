@@ -17,7 +17,7 @@ export default function Hero({ content = HERO }) {
           <span className="mb-[32px] inline-flex items-center gap-[10px] rounded-full border border-white/[.28] bg-[rgba(219,20,28,.22)] px-[16px] py-[8px] text-[12px] font-semibold uppercase tracking-[.16em] before:h-[6px] before:w-[6px] before:rounded-full before:bg-brand-bright before:shadow-[0_0_12px_var(--color-brand-bright)] before:content-[''] max-md:hidden">
             {content.eyebrow}
           </span>
-          <h1 className={`mb-[22px] text-[clamp(38px,4.8vw,64px)] leading-[1.05] font-light tracking-[-.024em] text-white max-md:mb-[18px] max-md:text-[clamp(34px,9.5vw,44px)] ${SHADOW}`}>
+          <h1 className={`font-corporate mb-[22px] text-[clamp(38px,4.8vw,64px)] leading-[1.05] font-semibold tracking-[-.024em] text-white max-md:mb-[18px] max-md:text-[clamp(34px,9.5vw,44px)] ${SHADOW}`}>
             <Rich value={content.title} />
           </h1>
           <p className={`mb-[14px] max-w-[620px] text-[clamp(15px,1.15vw,17px)] leading-[1.5] font-medium max-md:mb-[10px] max-md:text-[14.5px] ${SHADOW}`}>{content.sub}</p>

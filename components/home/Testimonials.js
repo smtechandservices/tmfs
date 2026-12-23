@@ -75,7 +75,7 @@ export default function Testimonials({ head = TESTIMONIALS_HEAD, quotes = TESTIM
       <div className="mx-auto max-w-[1320px] px-[24px]">
         <Reveal className="relative z-[1] mb-[56px] max-w-[760px] max-md:mb-[28px]">
           <Eyebrow className="mb-[16px]">{head.eyebrow}</Eyebrow>
-          <h2 className="mb-[24px] text-[clamp(28px,3vw,40px)] leading-[1.2] font-normal tracking-[-.01em] text-black">{head.title}</h2>
+          <h2 className="font-corporate mb-[24px] text-[clamp(28px,3vw,40px)] leading-[1.2] font-semibold tracking-[-.01em] text-black">{head.title}</h2>
           {head.rating && (
             <span className="inline-flex items-center gap-[10px] whitespace-nowrap rounded-full border border-white/95 bg-white/75 px-[18px] py-[10px] shadow-[inset_0_1px_#fff,0_4px_14px_rgba(10,37,64,.06)] max-md:gap-[8px] max-md:px-[14px] max-md:py-[8px]">
               <Stars size={16} />

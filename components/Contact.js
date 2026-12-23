@@ -9,7 +9,7 @@ export default function Contact({ content = CONSULTATION, defaultService }) {
       <div className="grid grid-cols-[repeat(auto-fit,minmax(300px,1fr))] gap-[clamp(28px,4vw,56px)]">
         <Reveal>
           <div className="mb-[14px] font-mono text-[11px] uppercase tracking-[.2em] text-black">{content.eyebrow}</div>
-          <h2 className="mb-[18px] max-w-[20ch] text-pretty text-[clamp(28px,3vw,40px)] font-normal leading-[1.2] tracking-[-.01em]">{content.title}</h2>
+          <h2 className="font-corporate mb-[18px] max-w-[20ch] text-pretty text-[clamp(28px,3vw,40px)] font-semibold leading-[1.2] tracking-[-.01em]">{content.title}</h2>
           <p className="mb-[32px] max-w-[44ch] text-[16px] leading-[1.65] text-muted">{content.intro}</p>
           <ul className="flex flex-col gap-[20px]">
             <li>

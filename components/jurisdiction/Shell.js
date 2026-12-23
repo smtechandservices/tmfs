@@ -38,7 +38,7 @@ export function Hero({ content, crumbs }) {
       </div>
       <div className="relative z-[2] mx-auto w-full max-w-[1320px] px-[24px] max-[480px]:px-[18px]">
         <Crumbs crumbs={crumbs} />
-        <h1 className="mb-[18px] text-[48px] leading-[1.15] font-light tracking-[-.02em] text-white max-[900px]:text-[36px] max-[480px]:text-[30px] max-[480px]:leading-[1.2]">
+        <h1 className="font-corporate mb-[18px] text-[48px] leading-[1.15] font-semibold tracking-[-.02em] text-white max-[900px]:text-[36px] max-[480px]:text-[30px] max-[480px]:leading-[1.2]">
           {content.title.map((line) => (
             <span key={line} className="block">
               {line}
@@ -108,7 +108,7 @@ export function LeadBand({ content }) {
       <div className="mx-auto grid max-w-[1320px] grid-cols-2 items-center gap-[clamp(32px,5vw,64px)] px-[24px] max-[900px]:grid-cols-1 max-[900px]:gap-[28px]">
         <div className="max-w-[520px] max-[900px]:max-w-none">
           <span className="mb-[14px] inline-block text-[11px] font-bold uppercase tracking-[.14em] text-black">{content.eyebrow}</span>
-          <h2 className="mb-[16px] text-[clamp(28px,3vw,40px)] leading-[1.2] font-normal tracking-[-.01em] text-black">{content.title}</h2>
+          <h2 className="font-corporate mb-[16px] text-[clamp(28px,3vw,40px)] leading-[1.2] font-semibold tracking-[-.01em] text-black">{content.title}</h2>
           <p className="text-[clamp(15px,1.1vw,16.5px)] leading-[1.65] text-slate">{content.blurb}</p>
           <ul className="mt-[22px] grid gap-[12px]">
             {content.points.map((p) => (
@@ -134,7 +134,7 @@ export function CtaCard({ content }) {
         <div className="relative overflow-hidden rounded-t-[30px] border-t-4 border-brand bg-[linear-gradient(#fff_0%,#fafbfd_60%,#f4f6fb_100%)] px-[32px] pt-[72px] pb-[80px] shadow-[0_18px_48px_rgba(10,37,64,.1),0_6px_16px_rgba(10,37,64,.05)] max-md:px-[20px] max-md:pt-[48px] max-md:pb-[56px]">
           <div aria-hidden="true" className="pointer-events-none absolute -top-[160px] -right-[180px] z-0 h-[540px] w-[540px] bg-[radial-gradient(circle,rgba(219,20,28,.1)_0%,transparent_65%)] blur-[30px]" />
           <div className="relative z-[1] mx-auto max-w-[720px] text-center">
-            <h2 className="mb-[18px] text-[40px] leading-[1.2] font-normal tracking-[-.01em] text-black max-md:text-[26px]">{content.title}</h2>
+            <h2 className="font-corporate mb-[18px] text-[40px] leading-[1.2] font-semibold tracking-[-.01em] text-black max-md:text-[26px]">{content.title}</h2>
             <p className="mx-auto mb-[32px] max-w-[620px] text-[15px] leading-[26px] text-slate">{content.body}</p>
             <Button href={content.action.href}>{content.action.label}</Button>
           </div>

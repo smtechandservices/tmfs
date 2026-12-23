@@ -9,7 +9,7 @@ export default function WhyUs({ content = DIFFERENTIATORS }) {
       <div className="mx-auto max-w-[1320px] px-[24px]">
         <Reveal className="relative z-[1] mx-auto mb-[64px] max-w-[760px] text-center max-md:mb-[36px]">
           <Eyebrow className="mb-[20px]">{content.eyebrow}</Eyebrow>
-          <h2 className="mb-[22px] text-[clamp(28px,3vw,40px)] leading-[1.2] font-normal tracking-[-.01em] text-black max-md:text-[26px]">
+          <h2 className="font-corporate mb-[22px] text-[clamp(28px,3vw,40px)] leading-[1.2] font-semibold tracking-[-.01em] text-black max-md:text-[26px]">
             <Rich value={content.title} />
           </h2>
           <p className="mx-auto max-w-[620px] text-[16px] leading-[1.7] text-slate max-md:text-[14px]">{content.intro}</p>
@@ -28,7 +28,7 @@ export default function WhyUs({ content = DIFFERENTIATORS }) {
               <span className="relative z-[1] mb-[28px] flex h-[56px] w-[56px] items-center justify-center rounded-t-[14px] bg-brand text-white shadow-[0_8px_20px_rgba(219,20,28,.3)] transition-[background,transform,box-shadow] duration-300 group-hover/adv:scale-[1.06] group-hover/adv:-rotate-6 group-hover/adv:bg-brand-bright max-md:mb-[14px] max-md:h-[38px] max-md:w-[38px]">
                 <Icon name={item.icon} size={26} stroke={1.6} />
               </span>
-              <h3 className="relative z-[1] mb-[12px] font-display text-[17px] leading-[1.28] font-normal tracking-[-.016em] text-black max-md:mb-[8px] max-md:text-[13px]">{item.title}</h3>
+              <h3 className="font-corporate relative z-[1] mb-[12px] text-[17px] leading-[1.28] font-semibold tracking-[-.016em] text-black max-md:mb-[8px] max-md:text-[13px]">{item.title}</h3>
               <p className="relative z-[1] text-[13.5px] leading-[1.65] text-slate max-md:text-[11.5px] max-md:leading-[1.5]">{item.desc}</p>
             </Reveal>
           ))}

@@ -52,7 +52,7 @@ function PackageCard({ pkg, dup }) {
       aria-hidden={dup || undefined}
       className="flex w-[270px] shrink-0 flex-col rounded-[18px] border border-line bg-white p-[22px]"
     >
-      <h3 className="mb-[8px] text-[18px] font-normal tracking-[-.01em] text-black">{pkg.name}</h3>
+      <h3 className="font-corporate mb-[8px] text-[18px] font-semibold tracking-[-.01em] text-black">{pkg.name}</h3>
       <p className="mb-[16px] text-[13.5px] leading-[1.55] text-muted">{pkg.desc}</p>
       <ul className="mb-[20px] flex flex-1 flex-col gap-[7px]">
         {pkg.points.map((point) => (
@@ -147,7 +147,7 @@ export default function LicencePackages() {
     <section className="mx-auto max-w-[1320px] px-[20px] pt-4 pb-12">
       <Reveal className="mb-[28px]">
         <div className="mb-[14px] font-mono text-[11px] uppercase tracking-[.2em] text-black">Packages</div>
-        <h2 className="max-w-[24ch] text-pretty text-[clamp(28px,3vw,40px)] font-normal leading-[1.2] tracking-[-.01em]">
+        <h2 className="font-corporate max-w-[24ch] text-pretty text-[clamp(28px,3vw,40px)] font-semibold leading-[1.2] tracking-[-.01em]">
           A licence package for every zone we file in
         </h2>
       </Reveal>

@@ -10,7 +10,7 @@ export default function Leadership({ content = LEADERSHIP, people = TEAM, id }) 
       <div className="mx-auto max-w-[1320px] px-[24px]">
         <Reveal className="mb-[72px] text-center max-md:mb-[36px]">
           <Eyebrow className="mb-[24px]">{content.eyebrow}</Eyebrow>
-          <h2 className="mx-auto mb-[20px] max-w-[680px] text-[clamp(28px,3vw,40px)] leading-[1.2] font-normal tracking-[-.01em] text-black">
+          <h2 className="font-corporate mx-auto mb-[20px] max-w-[680px] text-[clamp(28px,3vw,40px)] leading-[1.2] font-semibold tracking-[-.01em] text-black">
             <Rich value={content.title} />
           </h2>
           <p className="mx-auto max-w-[640px] text-[17px] leading-[1.7] text-slate max-md:text-[15px]">{content.intro}</p>
@@ -29,7 +29,7 @@ export default function Leadership({ content = LEADERSHIP, people = TEAM, id }) 
                 </span>
               </div>
               <div className="absolute inset-x-[18px] bottom-[18px] z-[2] rounded-t-[18px] border border-white/[.18] bg-[rgba(92,107,192,.42)] px-[20px] pt-[18px] pb-[20px] text-white backdrop-blur-[6px] max-md:inset-x-[10px] max-md:bottom-[10px] max-md:px-[12px] max-md:py-[14px]">
-                <h3 className="mb-[8px] text-center text-[22px] leading-[1.18] font-normal tracking-[-.02em] text-white [text-shadow:0_2px_8px_rgba(0,0,0,.3)] max-md:text-[15px]">{p.name}</h3>
+                <h3 className="font-corporate mb-[8px] text-center text-[22px] leading-[1.18] font-semibold tracking-[-.02em] text-white [text-shadow:0_2px_8px_rgba(0,0,0,.3)] max-md:text-[15px]">{p.name}</h3>
                 <p className="text-center text-[12.5px] leading-[1.4] tracking-[.01em] text-white max-md:text-[10.5px]">{p.title}</p>
               </div>
             </Reveal>

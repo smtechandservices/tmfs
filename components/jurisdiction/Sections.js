@@ -5,7 +5,7 @@ import Icon from '../ui/Icon';
 import RelatedCarousel from './RelatedCarousel';
 import { ReviewCarousel } from '../home/Testimonials';
 
-const H2 = 'text-[40px] leading-[1.2] font-normal tracking-[-.01em] text-black max-[900px]:text-[32px] max-[480px]:text-[26px]';
+const H2 = 'font-corporate text-[40px] leading-[1.2] font-semibold tracking-[-.01em] text-black max-[900px]:text-[32px] max-[480px]:text-[26px]';
 const BODY = 'text-[14px] leading-[24px] text-[#333]';
 const CARD = 'rounded-[12px] border border-[#e5e5e5] bg-white transition-[border-color,box-shadow,transform] duration-[250ms] hover:-translate-y-[3px] hover:border-[rgba(219,20,28,.35)] hover:shadow-[0_14px_28px_rgba(11,6,82,.08)]';
 // Navy icon tile that turns red when its card is hovered (card needs `group/card`).
@@ -63,7 +63,7 @@ export function WhyZone({ content }) {
             <span className="mb-[4px] inline-flex h-[44px] w-[44px] items-center justify-center rounded-[10px] bg-brand/[.08] text-brand">
               <Icon name={item.icon} size={22} stroke={1.8} />
             </span>
-            <h3 className="font-sans text-[17px] leading-[1.3] font-semibold text-black">{item.title}</h3>
+            <h3 className="font-corporate text-[17px] leading-[1.3] font-semibold text-black">{item.title}</h3>
             <p className="text-[14.5px] leading-[1.6] text-[#4a5870]">{item.body}</p>
           </Reveal>
         ))}
@@ -93,7 +93,7 @@ export function LicenceTypes({ content }) {
             <span className={`h-[48px] w-[48px] ${ICON_TILE}`}>
               <Icon name={item.icon} size={22} stroke={1.8} />
             </span>
-            <h3 className="font-sans text-[17px] leading-[1.32] font-semibold tracking-[-.2px] text-black">{item.title}</h3>
+            <h3 className="font-corporate text-[17px] leading-[1.32] font-semibold tracking-[-.2px] text-black">{item.title}</h3>
             <p className="text-[13.5px] leading-[22px] text-[#555]">{item.body}</p>
             <ul className="mt-[6px] flex flex-col border-t border-[#f0f0f0]">
               {item.list.map((li) => (
@@ -123,7 +123,7 @@ export function Structures({ content }) {
             <span className="mb-[16px] inline-flex h-[28px] w-[38px] items-center justify-center rounded-[6px] bg-brand/[.08] text-[12px] font-bold tracking-[.8px] text-black">
               {String(i + 1).padStart(2, '0')}
             </span>
-            <h3 className="mb-[10px] font-sans text-[17px] leading-[1.32] font-semibold tracking-[-.2px] text-black">{item.title}</h3>
+            <h3 className="font-corporate mb-[10px] text-[17px] leading-[1.32] font-semibold tracking-[-.2px] text-black">{item.title}</h3>
             <p className="text-[13.5px] leading-[22px] text-[#555]">{item.body}</p>
           </Reveal>
         ))}
@@ -147,7 +147,7 @@ export function ProcessSteps({ content }) {
               {String(i + 1).padStart(2, '0')}
             </span>
             <div className="flex flex-col gap-[6px] pt-[12px] max-[480px]:pt-[8px]">
-              <h3 className="font-sans text-[17px] leading-[1.3] font-semibold tracking-[-.2px] text-black">{step.title}</h3>
+              <h3 className="font-corporate text-[17px] leading-[1.3] font-semibold tracking-[-.2px] text-black">{step.title}</h3>
               <p className="text-[14px] leading-[22px] text-[#555]">{step.body}</p>
             </div>
           </Reveal>
@@ -222,7 +222,7 @@ export function TaxBlock({ content }) {
         {content.cards.map((card, i) => (
           <Reveal key={card.eyebrow} delay={i * 80} className="relative overflow-hidden rounded-[14px] border border-t-4 border-[#e6eaf0] border-t-brand bg-[linear-gradient(#fafbfd_0%,#f4f6fb_100%)] px-[30px] pt-[30px] pb-[26px]">
             <div className="mb-[10px] text-[11px] font-bold uppercase tracking-[.16em] text-black">{card.eyebrow}</div>
-            <h3 className="mb-[12px] font-sans text-[22px] leading-[1.25] font-semibold tracking-[-.01em] text-black">{card.headline}</h3>
+            <h3 className="font-corporate mb-[12px] text-[22px] leading-[1.25] font-semibold tracking-[-.01em] text-black">{card.headline}</h3>
             <p className="mb-[16px] text-[15px] leading-[1.65] text-[#4a5870]">{card.body}</p>
             {card.note && (
               <div className={`rounded-[10px] border px-[16px] py-[14px] text-[13.5px] leading-[1.55] ${NOTE_TONES[card.note.tone ?? 'neutral']}`}>
@@ -234,7 +234,7 @@ export function TaxBlock({ content }) {
         ))}
       </div>
       <Reveal className="mb-[22px] rounded-[14px] bg-blue-deep px-[32px] py-[28px] text-white max-[480px]:px-[22px]">
-        <h3 className="mb-[14px] font-sans text-[16px] font-semibold tracking-[.02em] text-white">Ongoing Compliance Obligations</h3>
+        <h3 className="font-corporate mb-[14px] text-[16px] font-semibold tracking-[.02em] text-white">Ongoing Compliance Obligations</h3>
         <ul className="grid grid-cols-2 gap-x-[24px] gap-y-[12px] max-[980px]:grid-cols-1">
           {content.ongoing.map((item) => (
             <li key={item} className="flex items-center gap-[10px] text-[14px] text-white/[.88]">
@@ -273,7 +273,7 @@ export function IndustryGrid({ content }) {
             <span className={`h-[44px] w-[44px] ${ICON_TILE}`}>
               <Icon name={item.icon} size={22} stroke={1.8} />
             </span>
-            <h3 className="font-sans text-[14.5px] leading-[1.35] font-semibold tracking-[-.1px] text-black">{item.title}</h3>
+            <h3 className="font-corporate text-[14.5px] leading-[1.35] font-semibold tracking-[-.1px] text-black">{item.title}</h3>
           </Reveal>
         ))}
       </div>
@@ -291,7 +291,7 @@ export function Advantage({ content }) {
             <span className={`h-[46px] w-[46px] ${ICON_TILE}`}>
               <Icon name={item.icon} size={22} stroke={1.8} />
             </span>
-            <h3 className="font-sans text-[16px] leading-[1.35] font-semibold tracking-[-.2px] text-black">{item.title}</h3>
+            <h3 className="font-corporate text-[16px] leading-[1.35] font-semibold tracking-[-.2px] text-black">{item.title}</h3>
             <p className="text-[13.5px] leading-[22px] text-[#555]">{item.body}</p>
           </Reveal>
         ))}
@@ -319,7 +319,7 @@ export function Pillars({ content }) {
                 <Icon name={item.icon} size={22} stroke={1.8} />
               </span>
               <div>
-                <h3 className="mb-[6px] font-sans text-[17px] leading-[1.3] font-semibold tracking-[-.2px] text-black">{item.title}</h3>
+                <h3 className="font-corporate mb-[6px] text-[17px] leading-[1.3] font-semibold tracking-[-.2px] text-black">{item.title}</h3>
                 <p className="text-[13.5px] leading-[22px] text-[#555]">{item.body}</p>
               </div>
             </Reveal>

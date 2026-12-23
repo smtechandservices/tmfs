@@ -27,7 +27,7 @@ export default function FreeZoneMap() {
       <div className="mb-[36px] flex flex-wrap items-end justify-between gap-[22px]">
         <Reveal>
           <div className="mb-[14px] font-mono text-[11px] uppercase tracking-[.2em] text-black">Where we file</div>
-          <h2 className="max-w-[22ch] text-pretty text-[clamp(28px,3vw,40px)] font-normal leading-[1.2] tracking-[-.01em]">Every free zone we file in, mapped</h2>
+          <h2 className="font-corporate max-w-[22ch] text-pretty text-[clamp(28px,3vw,40px)] font-semibold leading-[1.2] tracking-[-.01em]">Every free zone we file in, mapped</h2>
         </Reveal>
         <Reveal as="p" delay={120} className="max-w-[38ch] text-[16px] leading-[1.6] text-muted">
           Free zones in blue, our office in red. Tap a pin for the short version of what it suits.
@@ -42,7 +42,7 @@ export default function FreeZoneMap() {
         {HIGHLIGHTS.map((h) => (
           <Reveal key={h.title} delay={h.delay} className="rounded-[18px] border border-line bg-white p-[22px]">
             <div className="mb-[10px] font-mono text-[10px] uppercase tracking-[.16em] text-black">{h.eyebrow}</div>
-            <h3 className="mb-[7px] text-[17px] font-normal">{h.title}</h3>
+            <h3 className="font-corporate mb-[7px] text-[17px] font-semibold">{h.title}</h3>
             <p className="text-[14px] leading-[1.6] text-muted">{h.desc}</p>
           </Reveal>
         ))}

@@ -35,7 +35,7 @@ function Panel({ place }) {
         <Icon name="map-pin" size={13} />
         {place.hq ? 'Head office' : 'Emirate'}
       </span>
-      <h3 className="mt-[10px] mb-[2px] text-[22px] font-normal text-black">{place.name}</h3>
+      <h3 className="font-corporate mt-[10px] mb-[2px] text-[22px] font-semibold text-black">{place.name}</h3>
       <p className="text-[14px] text-[#5a728c]">{place.meta}</p>
       <div className="mt-[14px] flex flex-wrap gap-[8px]">
         {links.map((l) => (
@@ -74,7 +74,7 @@ export default function Markets({ content = MARKETS }) {
         <Reveal className="mb-[26px] flex flex-wrap items-end justify-between gap-[24px] max-md:flex-col max-md:items-start">
           <div>
             <Eyebrow className="tracking-[.16em]">{content.eyebrow}</Eyebrow>
-            <h2 className="mt-[10px] text-[clamp(28px,3vw,40px)] leading-[1.2] font-normal tracking-[-.01em] text-black">
+            <h2 className="font-corporate mt-[10px] text-[clamp(28px,3vw,40px)] leading-[1.2] font-semibold tracking-[-.01em] text-black">
               <Rich value={content.title} />
             </h2>
             <p className="mt-[12px] max-w-[560px] text-[15px] leading-[1.6] text-[#5a728c]">{content.intro}</p>

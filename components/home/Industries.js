@@ -9,7 +9,7 @@ export default function Industries({ content = INDUSTRIES }) {
       <div className="mx-auto max-w-[1320px] px-[24px]">
         <Reveal className="relative z-[2] mb-[64px] max-w-[720px] max-md:mb-[36px]">
           <Eyebrow className="mb-[16px]">{content.eyebrow}</Eyebrow>
-          <h2 className="mb-[20px] text-[clamp(28px,3vw,40px)] leading-[1.2] font-normal tracking-[-.01em] text-black">{content.title}</h2>
+          <h2 className="font-corporate mb-[20px] text-[clamp(28px,3vw,40px)] leading-[1.2] font-semibold tracking-[-.01em] text-black">{content.title}</h2>
           <p className="max-w-[560px] text-[15px] leading-[1.72] text-slate">{content.intro}</p>
         </Reveal>
         <div className="relative z-[2] grid grid-cols-4 gap-[20px] max-[1100px]:grid-cols-3 max-[1100px]:gap-[16px] max-[900px]:grid-cols-2 max-md:gap-[12px]">
@@ -22,7 +22,7 @@ export default function Industries({ content = INDUSTRIES }) {
               <span className="mb-[18px] flex h-[48px] w-[48px] items-center justify-center rounded-t-[12px] border border-[rgba(92,107,192,.16)] bg-[linear-gradient(135deg,rgba(92,107,192,.12)_0%,rgba(92,107,192,.04)_100%)] text-black transition-[background,color,transform,border-color] duration-300 group-hover/ind:scale-105 group-hover/ind:-rotate-[5deg] group-hover/ind:border-brand group-hover/ind:bg-brand group-hover/ind:text-white max-md:mb-[12px] max-md:h-[38px] max-md:w-[38px]">
                 <Icon name={item.icon} size={22} />
               </span>
-              <h3 className="mb-[10px] text-[19px] leading-[1.22] font-normal tracking-[-.018em] text-black max-md:mb-[6px] max-md:text-[14.5px]">{item.title}</h3>
+              <h3 className="font-corporate mb-[10px] text-[19px] leading-[1.22] font-semibold tracking-[-.018em] text-black max-md:mb-[6px] max-md:text-[14.5px]">{item.title}</h3>
               <p className="text-[13.5px] leading-[1.65] text-slate max-md:text-[11.5px] max-md:leading-[1.5]">{item.desc}</p>
             </Reveal>
           ))}

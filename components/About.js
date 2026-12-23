@@ -16,7 +16,7 @@ export default function About() {
     <section id="about" className="mx-auto max-w-[1320px] px-[20px] py-12">
       <Reveal className="mb-[48px]">
         <div className="mb-[14px] font-mono text-[11px] uppercase tracking-[.2em] text-black">About us</div>
-        <h2 className="max-w-[20ch] text-pretty text-[clamp(28px,3vw,40px)] font-normal leading-[1.2] tracking-[-.01em]">Time Machine Financial Services</h2>
+        <h2 className="font-corporate max-w-[20ch] text-pretty text-[clamp(28px,3vw,40px)] font-semibold leading-[1.2] tracking-[-.01em]">Time Machine Financial Services</h2>
       </Reveal>
 
       <div className="mb-[56px] grid grid-cols-1 gap-[24px] navp:grid-cols-2">
@@ -47,12 +47,12 @@ export default function About() {
       <div className="mb-[56px]">
         <Reveal className="mb-[20px]">
           <div className="mb-[10px] font-mono text-[11px] uppercase tracking-[.2em] text-black">What we stand for</div>
-          <h3 className="text-[22px] font-normal tracking-[-.01em] text-black">Brand values</h3>
+          <h3 className="font-corporate text-[22px] font-semibold tracking-[-.01em] text-black">Brand values</h3>
         </Reveal>
         <div className="grid grid-cols-1 gap-[16px] navp:grid-cols-2 navd:grid-cols-3">
           {VALUES.map((v, i) => (
             <Reveal key={v.title} delay={i * 60} className="rounded-[18px] border border-line bg-white p-[22px]">
-              <h4 className="mb-[7px] text-[17px] font-normal tracking-[-.01em] text-black">{v.title}</h4>
+              <h4 className="font-corporate mb-[7px] text-[17px] font-semibold tracking-[-.01em] text-black">{v.title}</h4>
               <p className="text-[13.5px] leading-[1.6] text-muted">{v.desc}</p>
             </Reveal>
           ))}
