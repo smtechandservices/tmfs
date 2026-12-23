@@ -44,7 +44,7 @@ export default function Story({ content = STORY }) {
               <Icon name={badgeTop.icon} size={22} />
             </span>
             <div>
-              <div className="mb-[2px] font-display text-[22px] leading-none font-normal tracking-[-.022em] text-white max-md:text-[18px]">{badgeTop.value}</div>
+              <div className="mb-[2px] font-corporate text-[22px] leading-none font-semibold tracking-[-.022em] text-white max-md:text-[18px]">{badgeTop.value}</div>
               <div className="text-[11.5px] leading-[1.3] font-medium text-white/85 max-md:text-[10.5px]">
                 {badgeTop.label[0]}
                 <br />
@@ -53,7 +53,7 @@ export default function Story({ content = STORY }) {
             </div>
           </div>
           <div className="absolute bottom-[24px] left-[24px] z-[2] flex items-center gap-[14px] rounded-t-[16px] border border-white/50 bg-white/[.78] px-[22px] py-[16px] shadow-[0_12px_32px_rgba(10,37,64,.18)] backdrop-blur-[6px] max-md:bottom-[14px] max-md:left-[14px] max-md:gap-[10px] max-md:px-[16px] max-md:py-[12px]">
-            <span className="font-display text-[32px] leading-none font-light tracking-[-.022em] text-black max-md:text-[26px]">
+            <span className="font-corporate text-[32px] leading-none font-semibold tracking-[-.022em] text-black max-md:text-[26px]">
               {badge.value}
               {badge.sup && <span className="text-black">{badge.sup}</span>}
             </span>

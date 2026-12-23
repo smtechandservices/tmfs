@@ -1,5 +1,5 @@
 import Hero from '@/components/home/Hero';
-import FreeZoneStrip from '@/components/FreeZoneStrip';
+import BankStrip from '@/components/BankStrip';
 import StatsStrip from '@/components/home/StatsStrip';
 import AsFeaturedIn from '@/components/home/AsFeaturedIn';
 import Story from '@/components/home/Story';
@@ -18,7 +18,7 @@ export default function Home() {
   return (
     <div className="w-full">
       <Hero />
-      <FreeZoneStrip />
+      <BankStrip />
       <StatsStrip />
       <AsFeaturedIn />
       <Story />

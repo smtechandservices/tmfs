@@ -79,7 +79,7 @@ export default function Testimonials({ head = TESTIMONIALS_HEAD, quotes = TESTIM
           {head.rating && (
             <span className="inline-flex items-center gap-[10px] whitespace-nowrap rounded-full border border-white/95 bg-white/75 px-[18px] py-[10px] shadow-[inset_0_1px_#fff,0_4px_14px_rgba(10,37,64,.06)] max-md:gap-[8px] max-md:px-[14px] max-md:py-[8px]">
               <Stars size={16} />
-              <span className="font-display text-[13.5px] leading-none text-black">
+              <span className="font-corporate font-semibold text-[13.5px] leading-none text-black">
                 <strong className="text-[15px] font-extrabold">{head.rating.value}</strong>/5
               </span>
               <span aria-hidden="true" className="text-[14px] leading-none text-slate-2">

@@ -4,7 +4,7 @@ import { SpeedInsights } from '@vercel/speed-insights/next';
 import './globals.css';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import FreeZoneStrip from '@/components/FreeZoneStrip';
+import BankStrip from '@/components/BankStrip';
 import WhatsAppButton from '@/components/WhatsAppButton';
 import Tracker from '@/components/analytics/Tracker';
 import { SITE } from '@/content/site';
@@ -130,7 +130,7 @@ gtag('js', new Date());`,
         <WhatsAppButton />
         <Header />
         <main>{children}</main>
-        <FreeZoneStrip />
+        <BankStrip />
         <Footer />
         <Tracker />
         <Analytics />

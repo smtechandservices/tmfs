@@ -23,7 +23,7 @@ export default function Process({ content = PROCESS }) {
                 <span className="mb-[14px] flex h-[38px] w-[38px] items-center justify-center rounded-[10px] bg-[linear-gradient(135deg,var(--color-blue)_0%,var(--color-blue-mid)_100%)] text-white shadow-[0_4px_12px_rgba(10,37,64,.18)] transition-transform duration-300 group-hover/step:-rotate-[4deg] group-hover/step:bg-[linear-gradient(135deg,var(--color-brand)_0%,var(--color-brand-deep)_100%)] max-md:mb-[10px] max-md:h-[32px] max-md:w-[32px] max-md:rounded-[8px]">
                   <Icon name={s.icon} size={20} stroke={1.75} />
                 </span>
-                <div className="mb-[14px] font-display text-[clamp(40px,4vw,56px)] leading-none font-light tracking-[-.04em] text-black opacity-85 max-md:mb-[8px] max-md:text-[28px]">
+                <div className="mb-[14px] font-corporate text-[clamp(40px,4vw,56px)] leading-none font-semibold tracking-[-.02em] text-black opacity-85 max-md:mb-[8px] max-md:text-[28px]">
                   {s.n}
                 </div>
                 <h3 className="mb-[10px] min-h-[32px] font-sans text-[11.5px] leading-[1.35] font-bold uppercase tracking-[.14em] text-black max-md:mb-[6px] max-md:min-h-0 max-md:text-[10px] max-md:tracking-[.08em]">{s.title}</h3>
