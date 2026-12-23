@@ -22,13 +22,13 @@ export default function FAQ({ content }) {
       <div className="mx-auto grid max-w-[1320px] grid-cols-1 gap-[clamp(28px,5vw,72px)] px-[20px] py-[clamp(64px,9vw,116px)] navd:grid-cols-[minmax(280px,400px)_1fr]">
         <Reveal>
           <div className="navd:sticky navd:top-[100px]">
-            <div className="mb-[14px] font-mono text-[11px] uppercase tracking-[.2em] text-brand">{content.eyebrow}</div>
-            <h2 className="mb-[16px] text-pretty text-[clamp(28px,4vw,46px)] font-bold leading-[1.06] tracking-[-.03em]">{content.title}</h2>
+            <div className="mb-[14px] font-mono text-[11px] uppercase tracking-[.2em] text-black">{content.eyebrow}</div>
+            <h2 className="mb-[16px] text-pretty text-[clamp(36px,4.4vw,62px)] font-light leading-[1.05] tracking-[-.03em]">{content.title}</h2>
             {content.intro && <p className="mb-[24px] max-w-[40ch] text-[16px] leading-[1.65] text-muted">{content.intro}</p>}
             {content.action && (
               <a
                 href={content.action.href}
-                className="inline-flex min-h-[48px] items-center rounded-full bg-brand px-[24px] py-[12px] text-[14px] font-bold text-white hover:bg-blue hover:text-white"
+                className="inline-flex min-h-[48px] items-center rounded-full bg-brand px-[24px] py-[12px] text-[12.5px] font-semibold uppercase tracking-[.14em] text-white hover:bg-blue hover:text-white"
               >
                 {content.action.label}
               </a>
@@ -48,7 +48,7 @@ export default function FAQ({ content }) {
                     onClick={() => setOpen(isOpen ? -1 : i)}
                     className="flex w-full cursor-pointer items-start gap-[16px] py-[22px] text-left"
                   >
-                    <span className="pt-[3px] font-mono text-[12px] text-brand">{String(i + 1).padStart(2, '0')}</span>
+                    <span className="pt-[3px] font-mono text-[12px] text-black">{String(i + 1).padStart(2, '0')}</span>
                     <span className={`flex-1 text-[17px] font-semibold leading-[1.4] tracking-[-.01em] ${isOpen ? 'text-black' : 'text-ink'}`}>{f.q}</span>
                     <span
                       aria-hidden="true"

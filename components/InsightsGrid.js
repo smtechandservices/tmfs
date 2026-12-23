@@ -14,10 +14,10 @@ export default function InsightsGrid() {
     <>
       <section className="mx-auto max-w-[1320px] px-[20px] pt-12 pb-6">
         <Reveal>
-          <span className="mb-[24px] inline-block rounded-full bg-brand-tint px-[14px] py-[6px] text-[11px] font-bold uppercase tracking-[.1em] text-brand">
+          <span className="mb-[24px] inline-block rounded-full bg-brand-tint px-[14px] py-[6px] text-[11px] font-bold uppercase tracking-[.1em] text-black">
             Insights
           </span>
-          <h1 className="mb-[18px] max-w-[20ch] text-pretty text-[clamp(32px,5vw,58px)] font-extrabold leading-[1.04] tracking-[-.03em]">
+          <h1 className="mb-[18px] max-w-[20ch] text-pretty text-[clamp(40px,6vw,78px)] font-light leading-[1.02] tracking-[-.03em]">
             Notes from the filing desk
           </h1>
           <p className="max-w-[52ch] text-[16px] leading-[1.6] text-muted">
@@ -57,7 +57,7 @@ export default function InsightsGrid() {
                     <span>·</span>
                     <span>{a.date}</span>
                   </div>
-                  <h3 className="mb-[8px] text-[19px] font-semibold leading-[1.25] tracking-[-.01em] text-black">{a.title}</h3>
+                  <h3 className="mb-[8px] text-[19px] font-normal leading-[1.25] tracking-[-.01em] text-black">{a.title}</h3>
                   <p className="text-[14.5px] leading-[1.6] text-muted">{a.desc}</p>
                 </div>
               </div>

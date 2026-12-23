@@ -36,14 +36,12 @@
   --color-slate-2: #646b76;
   --color-gold: #fbbf24;
 
-  /* Brand guide: Mont for display, headings and captions; Helvetica Now for
-     body. Both are commercial, so each stack names the licensed face first
-     (picked up automatically once installed or self-hosted via @font-face),
-     then the closest free match: Montserrat for Mont, and Helvetica Neue /
-     Inter for Helvetica Now. */
-  --font-display: "Mont", "Montserrat", system-ui, sans-serif;
-  --font-sans: "Helvetica Now Text", "Helvetica Neue", Helvetica, "Inter", Arial, sans-serif;
-  --font-mono: "Mont", "Montserrat", system-ui, sans-serif;
+  /* Editorial type: Fraunces (light serif with italic accents) for display and
+     headings, DM Sans for body, labels and buttons. Both load from Google Fonts
+     in app/layout.js. */
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --font-mono: "DM Sans", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
 
   --breakpoint-navd: 940px;
   --breakpoint-navp: 620px;
@@ -152,6 +150,7 @@
     background: #fff;
     color: var(--color-ink);
     font-family: var(--font-sans);
+    line-height: 1.7;
     -webkit-font-smoothing: antialiased;
     overflow-x: hidden;
   }
@@ -160,7 +159,7 @@
     text-decoration: none;
   }
   a:hover {
-    color: var(--color-brand);
+    color: #000;
   }
   h1,
   h2,
@@ -172,6 +171,8 @@
   h3,
   h4 {
     font-family: var(--font-display);
+    font-weight: 300;
+    letter-spacing: -0.025em;
   }
   h1,
   h2,

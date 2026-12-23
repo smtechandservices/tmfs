@@ -5,7 +5,7 @@ export default function SectionHead({ eyebrow, title, intro, action, dark = fals
   return (
     <div className={`mb-[clamp(28px,4vw,44px)] flex flex-wrap items-end justify-between gap-[22px] ${className}`}>
       <Reveal>
-        {eyebrow && <div className="mb-[14px] font-mono text-[11px] uppercase tracking-[.2em] text-brand">{eyebrow}</div>}
+        {eyebrow && <div className="mb-[14px] font-mono text-[11px] uppercase tracking-[.2em] text-black">{eyebrow}</div>}
         <h2
           className={`max-w-[22ch] text-pretty text-[clamp(28px,4vw,46px)] font-bold leading-[1.06] tracking-[-.03em] ${dark ? 'text-white' : ''}`}
         >
@@ -19,7 +19,7 @@ export default function SectionHead({ eyebrow, title, intro, action, dark = fals
         <Reveal delay={120}>
           <a
             href={action.href}
-            className={`text-[14px] font-bold ${dark ? 'text-white hover:text-brand' : 'text-black hover:text-brand'}`}
+            className={`text-[14px] font-bold ${dark ? 'text-white hover:text-black' : 'text-black hover:text-black'}`}
           >
             {action.label} →
           </a>

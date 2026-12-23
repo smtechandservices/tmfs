@@ -15,13 +15,13 @@ export default function About() {
   return (
     <section id="about" className="mx-auto max-w-[1320px] px-[20px] py-12">
       <Reveal className="mb-[48px]">
-        <div className="mb-[14px] font-mono text-[11px] uppercase tracking-[.2em] text-brand">About us</div>
-        <h2 className="max-w-[20ch] text-pretty text-[clamp(30px,4.6vw,54px)] font-bold leading-[1.05] tracking-[-.03em]">Time Machine Financial Services</h2>
+        <div className="mb-[14px] font-mono text-[11px] uppercase tracking-[.2em] text-black">About us</div>
+        <h2 className="max-w-[20ch] text-pretty text-[clamp(36px,4.4vw,62px)] font-light leading-[1.05] tracking-[-.03em]">Time Machine Financial Services</h2>
       </Reveal>
 
       <div className="mb-[56px] grid grid-cols-1 gap-[24px] navp:grid-cols-2">
         <Reveal className="rounded-[20px] border border-line bg-white p-[28px]">
-          <span className="mb-[14px] inline-block rounded-full bg-brand-tint px-[13px] py-[5px] font-mono text-[10px] font-bold uppercase tracking-[.1em] text-brand">
+          <span className="mb-[14px] inline-block rounded-full bg-brand-tint px-[13px] py-[5px] font-mono text-[10px] font-bold uppercase tracking-[.1em] text-black">
             Company vision
           </span>
           <p className="text-[14.5px] leading-[1.65] text-muted">
@@ -29,7 +29,7 @@ export default function About() {
           </p>
         </Reveal>
         <Reveal delay={100} className="rounded-[20px] border border-line bg-white p-[28px]">
-          <span className="mb-[14px] inline-block rounded-full bg-brand-tint px-[13px] py-[5px] font-mono text-[10px] font-bold uppercase tracking-[.1em] text-brand">
+          <span className="mb-[14px] inline-block rounded-full bg-brand-tint px-[13px] py-[5px] font-mono text-[10px] font-bold uppercase tracking-[.1em] text-black">
             Company mission
           </span>
           <p className="text-[14.5px] leading-[1.65] text-muted">
@@ -39,20 +39,20 @@ export default function About() {
       </div>
 
       <Reveal className="mb-[56px] rounded-[20px] border border-blue bg-blue px-[28px] py-[clamp(36px,6vw,56px)] text-center">
-        <p className="text-pretty font-display text-[clamp(22px,3.6vw,34px)] font-extrabold leading-[1.15] tracking-[-.02em] text-white">
-          Your vision, <span className="text-brand">our</span> expertise.
+        <p className="text-pretty font-display text-[clamp(22px,3.6vw,34px)] font-light leading-[1.15] tracking-[-.02em] text-white">
+          Your vision, <span className="text-black">our</span> expertise.
         </p>
       </Reveal>
 
       <div className="mb-[56px]">
         <Reveal className="mb-[20px]">
-          <div className="mb-[10px] font-mono text-[11px] uppercase tracking-[.2em] text-brand">What we stand for</div>
-          <h3 className="text-[22px] font-semibold tracking-[-.01em] text-black">Brand values</h3>
+          <div className="mb-[10px] font-mono text-[11px] uppercase tracking-[.2em] text-black">What we stand for</div>
+          <h3 className="text-[22px] font-normal tracking-[-.01em] text-black">Brand values</h3>
         </Reveal>
         <div className="grid grid-cols-1 gap-[16px] navp:grid-cols-2 navd:grid-cols-3">
           {VALUES.map((v, i) => (
             <Reveal key={v.title} delay={i * 60} className="rounded-[18px] border border-line bg-white p-[22px]">
-              <h4 className="mb-[7px] text-[17px] font-bold tracking-[-.01em] text-black">{v.title}</h4>
+              <h4 className="mb-[7px] text-[17px] font-normal tracking-[-.01em] text-black">{v.title}</h4>
               <p className="text-[13.5px] leading-[1.6] text-muted">{v.desc}</p>
             </Reveal>
           ))}

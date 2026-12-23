@@ -11,7 +11,7 @@ export default function AsFeaturedIn({ items = PRESS }) {
           {items.map((item) => (
             <li key={item.outlet.join('')} className="flex max-w-[26rem] flex-col items-start gap-[.55rem]">
               <span className="inline-flex items-baseline gap-[.18em] font-serif text-[1.5rem] leading-none font-extrabold tracking-[-.01em]">
-                <span className="text-brand">{item.outlet[0]}</span>
+                <span className="text-black">{item.outlet[0]}</span>
                 <span className="text-[#1a2233]">{item.outlet[1]}</span>
               </span>
               <ul className="flex flex-col gap-[.32rem]">

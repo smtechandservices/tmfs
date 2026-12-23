@@ -20,7 +20,7 @@ export default function Solutions({ head = PRACTICES_HEAD }) {
           <Eyebrow light className="mb-[20px]">
             {head.eyebrow}
           </Eyebrow>
-          <h2 className="mb-[24px] text-[clamp(30px,3.2vw,48px)] leading-[1.12] font-bold tracking-[-.026em] text-white max-md:text-[26px]">{head.title}</h2>
+          <h2 className="mb-[24px] text-[clamp(36px,4.4vw,62px)] leading-[1.05] font-light tracking-[-.026em] text-white max-md:text-[32px]">{head.title}</h2>
           <p className="max-w-[620px] text-[16px] leading-[1.72] text-white/80 max-md:text-[14.5px]">{head.intro}</p>
         </Reveal>
 
@@ -34,9 +34,9 @@ export default function Solutions({ head = PRACTICES_HEAD }) {
                 <span className="relative z-[1] mb-[24px] flex h-[56px] w-[56px] items-center justify-center rounded-t-[14px] bg-brand text-white shadow-[0_8px_20px_rgba(219,20,28,.35)] transition-[background,transform] duration-300 group-hover/sol:scale-[1.08] group-hover/sol:-rotate-6 group-hover/sol:bg-brand-bright max-md:mb-[14px] max-md:h-[40px] max-md:w-[40px]">
                   <Icon name={PRACTICE_ICONS[c.key]} size={26} />
                 </span>
-                <h3 className="relative z-[1] mb-[14px] text-[22px] leading-[1.22] font-bold uppercase tracking-[-.02em] text-white max-md:mb-[10px] max-md:text-[15px]">{c.title}</h3>
+                <h3 className="relative z-[1] mb-[14px] text-[26px] leading-[1.15] font-normal tracking-[-.02em] text-white max-md:mb-[10px] max-md:text-[15px]">{c.title}</h3>
                 <p className="relative z-[1] mb-[28px] flex-1 text-[14.5px] leading-[1.7] text-white/[.72] max-md:mb-[16px] max-md:text-[12.5px] max-md:leading-[1.55]">{c.desc}</p>
-                <span className="relative z-[1] inline-flex items-center gap-[6px] text-[12px] font-bold uppercase tracking-[.12em] text-white/85 transition-[gap,color] duration-200 group-hover/sol:gap-[10px] group-hover/sol:text-brand-bright max-md:text-[10px]">
+                <span className="relative z-[1] inline-flex items-center gap-[6px] text-[12px] font-bold uppercase tracking-[.12em] text-white/85 transition-[gap,color] duration-200 group-hover/sol:gap-[10px] group-hover/sol:text-black max-md:text-[10px]">
                   Explore <Icon name="arrow-right" size={14} />
                 </span>
               </a>

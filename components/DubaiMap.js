@@ -9,7 +9,7 @@ import L from 'leaflet';
 // strings handed to Leaflet (divIcon / bindPopup), not JSX.
 const CATS = {
   free: { label: 'Free zone', dot: 'bg-blue', text: 'text-black' },
-  office: { label: 'Our office', dot: 'bg-brand', text: 'text-brand' },
+  office: { label: 'Our office', dot: 'bg-brand', text: 'text-black' },
 };
 
 // Every free zone TMFS files in directly, plus DMCC and DIFC, which we

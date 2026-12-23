@@ -12,8 +12,8 @@ export default function Story({ content = STORY }) {
     >
       <div className="relative z-[1] mx-auto grid max-w-[1320px] grid-cols-[1.05fr_1fr] items-center gap-[96px] px-[24px] max-[1100px]:grid-cols-1 max-[1100px]:gap-[56px] max-md:gap-[32px]">
         <Reveal>
-          <h2 className="mb-[32px] text-[clamp(32px,3.6vw,52px)] leading-[1.1] font-semibold tracking-[-.026em] text-black max-md:text-[28px]">{title}</h2>
-          <p className="mb-[28px] border-l-[3px] border-brand pl-[22px] font-display text-[clamp(17px,1.5vw,21px)] leading-[1.55] font-medium tracking-[-.012em] text-black max-md:pl-[14px] max-md:text-[16px]">
+          <h2 className="mb-[32px] text-[clamp(36px,4.4vw,62px)] leading-[1.05] font-light tracking-[-.026em] text-black max-md:text-[32px]">{title}</h2>
+          <p className="mb-[28px] border-l-[3px] border-brand pl-[22px] font-display text-[clamp(17px,1.5vw,21px)] leading-[1.55] font-normal tracking-[-.012em] text-black max-md:pl-[14px] max-md:text-[16px]">
             {pull}
           </p>
           {paragraphs.map((p) => (
@@ -24,8 +24,8 @@ export default function Story({ content = STORY }) {
           <dl className="mt-[40px] mb-[36px] grid max-w-[560px] grid-cols-2 gap-[24px] max-md:my-[28px] max-md:gap-[12px]">
             {facts.map((f) => (
               <div key={f.label} className={f.wide ? 'col-span-2' : undefined}>
-                <dt className="mb-[8px] text-[11px] font-semibold uppercase tracking-[.14em] text-brand max-md:mb-[4px] max-md:text-[10px]">{f.label}</dt>
-                <dd className="font-display text-[17px] leading-[1.3] font-semibold tracking-[-.012em] text-black max-md:text-[14px]">{f.value}</dd>
+                <dt className="mb-[8px] text-[11px] font-semibold uppercase tracking-[.14em] text-black max-md:mb-[4px] max-md:text-[10px]">{f.label}</dt>
+                <dd className="font-display text-[17px] leading-[1.3] font-normal tracking-[-.012em] text-black max-md:text-[14px]">{f.value}</dd>
               </div>
             ))}
           </dl>
@@ -44,7 +44,7 @@ export default function Story({ content = STORY }) {
               <Icon name={badgeTop.icon} size={22} />
             </span>
             <div>
-              <div className="mb-[2px] font-display text-[22px] leading-none font-bold tracking-[-.022em] text-white max-md:text-[18px]">{badgeTop.value}</div>
+              <div className="mb-[2px] font-display text-[22px] leading-none font-normal tracking-[-.022em] text-white max-md:text-[18px]">{badgeTop.value}</div>
               <div className="text-[11.5px] leading-[1.3] font-medium text-white/85 max-md:text-[10.5px]">
                 {badgeTop.label[0]}
                 <br />
@@ -53,9 +53,9 @@ export default function Story({ content = STORY }) {
             </div>
           </div>
           <div className="absolute bottom-[24px] left-[24px] z-[2] flex items-center gap-[14px] rounded-t-[16px] border border-white/50 bg-white/[.78] px-[22px] py-[16px] shadow-[0_12px_32px_rgba(10,37,64,.18)] backdrop-blur-[6px] max-md:bottom-[14px] max-md:left-[14px] max-md:gap-[10px] max-md:px-[16px] max-md:py-[12px]">
-            <span className="font-display text-[32px] leading-none font-bold tracking-[-.022em] text-black max-md:text-[26px]">
+            <span className="font-display text-[32px] leading-none font-light tracking-[-.022em] text-black max-md:text-[26px]">
               {badge.value}
-              {badge.sup && <span className="text-brand">{badge.sup}</span>}
+              {badge.sup && <span className="text-black">{badge.sup}</span>}
             </span>
             <div className="text-[12px] leading-[1.3] font-medium text-slate max-md:text-[11px]">
               {badge.label[0]}

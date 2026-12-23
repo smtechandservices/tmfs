@@ -5,7 +5,7 @@ import Icon from '../ui/Icon';
 import RelatedCarousel from './RelatedCarousel';
 import { ReviewCarousel } from '../home/Testimonials';
 
-const H2 = 'text-[40px] leading-[44px] font-semibold tracking-[-.5px] text-black max-[900px]:text-[32px] max-[900px]:leading-[38px] max-[480px]:text-[26px] max-[480px]:leading-[32px]';
+const H2 = 'text-[44px] leading-[1.05] font-light tracking-[-.025em] text-black max-[900px]:text-[32px] max-[900px]:leading-[38px] max-[480px]:text-[26px] max-[480px]:leading-[32px]';
 const BODY = 'text-[14px] leading-[24px] text-[#333]';
 const CARD = 'rounded-[12px] border border-[#e5e5e5] bg-white transition-[border-color,box-shadow,transform] duration-[250ms] hover:-translate-y-[3px] hover:border-[rgba(219,20,28,.35)] hover:shadow-[0_14px_28px_rgba(11,6,82,.08)]';
 // Navy icon tile that turns red when its card is hovered (card needs `group/card`).
@@ -69,7 +69,7 @@ export function WhyZone({ content }) {
         ))}
       </div>
       <Reveal className="grid grid-cols-[auto_1fr] items-center gap-[22px] rounded-[14px] border border-l-4 border-[#e6eaf0] border-l-brand bg-white px-[26px] py-[22px] max-[700px]:grid-cols-1 max-[700px]:gap-[12px]">
-        <span className="text-[11px] font-bold uppercase tracking-[.14em] text-brand">Ideal for</span>
+        <span className="text-[11px] font-bold uppercase tracking-[.14em] text-black">Ideal for</span>
         <ul className="flex flex-wrap gap-x-[22px] gap-y-[14px]">
           {content.idealFor.map((item) => (
             <li key={item} className="inline-flex items-center gap-[8px] text-[14px] font-medium text-black">
@@ -120,7 +120,7 @@ export function Structures({ content }) {
             delay={(i % 2) * 80}
             className={`relative overflow-hidden px-[26px] pt-[28px] pb-[26px] before:absolute before:inset-x-0 before:top-0 before:h-[3px] before:origin-left before:scale-x-0 before:bg-brand before:opacity-0 before:transition-[opacity,transform] before:duration-300 before:content-[''] hover:before:scale-x-100 hover:before:opacity-100 ${CARD}`}
           >
-            <span className="mb-[16px] inline-flex h-[28px] w-[38px] items-center justify-center rounded-[6px] bg-brand/[.08] text-[12px] font-bold tracking-[.8px] text-brand">
+            <span className="mb-[16px] inline-flex h-[28px] w-[38px] items-center justify-center rounded-[6px] bg-brand/[.08] text-[12px] font-bold tracking-[.8px] text-black">
               {String(i + 1).padStart(2, '0')}
             </span>
             <h3 className="mb-[10px] font-sans text-[17px] leading-[1.32] font-semibold tracking-[-.2px] text-black">{item.title}</h3>
@@ -143,7 +143,7 @@ export function ProcessSteps({ content }) {
             key={step.title}
             className="grid grid-cols-[72px_1fr] items-start gap-[28px] border-b border-[#e5e5e5] py-[22px] last:border-b-0 max-[900px]:grid-cols-[56px_1fr] max-[900px]:gap-[18px] max-[480px]:grid-cols-[44px_1fr] max-[480px]:gap-[14px] max-[480px]:py-[18px]"
           >
-            <span className="inline-flex h-[56px] w-[56px] items-center justify-center rounded-full border-[1.5px] border-brand bg-brand/[.06] text-[16px] font-bold tracking-[1px] text-brand max-[480px]:h-[44px] max-[480px]:w-[44px] max-[480px]:text-[14px]">
+            <span className="inline-flex h-[56px] w-[56px] items-center justify-center rounded-full border-[1.5px] border-brand bg-brand/[.06] text-[16px] font-bold tracking-[1px] text-black max-[480px]:h-[44px] max-[480px]:w-[44px] max-[480px]:text-[14px]">
               {String(i + 1).padStart(2, '0')}
             </span>
             <div className="flex flex-col gap-[6px] pt-[12px] max-[480px]:pt-[8px]">
@@ -166,7 +166,7 @@ export function Documents({ content }) {
         <div className="flex flex-col gap-[40px]">
           {(content.groups ?? [{ items: content.items }]).map((g) => (
             <div key={g.label ?? 'documents'}>
-              {g.label && <h3 className="mb-[8px] border-b-2 border-[#f3e1e4] pb-[12px] font-sans text-[12px] font-bold uppercase tracking-[.12em] text-brand">{g.label}</h3>}
+              {g.label && <h3 className="mb-[8px] border-b-2 border-[#f3e1e4] pb-[12px] font-sans text-[12px] font-bold uppercase tracking-[.12em] text-black">{g.label}</h3>}
               <ul className="grid grid-cols-2 gap-x-[32px] max-[900px]:grid-cols-1">
                 {g.items.map((item) => (
                   <li key={item} className="flex items-center gap-[14px] border-b border-[#f0f0f0] py-[16px] text-[14px] leading-[1.45] font-medium text-black">
@@ -221,7 +221,7 @@ export function TaxBlock({ content }) {
       <div className="mb-[28px] grid grid-cols-2 gap-[20px] max-[980px]:grid-cols-1">
         {content.cards.map((card, i) => (
           <Reveal key={card.eyebrow} delay={i * 80} className="relative overflow-hidden rounded-[14px] border border-t-4 border-[#e6eaf0] border-t-brand bg-[linear-gradient(#fafbfd_0%,#f4f6fb_100%)] px-[30px] pt-[30px] pb-[26px]">
-            <div className="mb-[10px] text-[11px] font-bold uppercase tracking-[.16em] text-brand">{card.eyebrow}</div>
+            <div className="mb-[10px] text-[11px] font-bold uppercase tracking-[.16em] text-black">{card.eyebrow}</div>
             <h3 className="mb-[12px] font-sans text-[22px] leading-[1.25] font-semibold tracking-[-.01em] text-black">{card.headline}</h3>
             <p className="mb-[16px] text-[15px] leading-[1.65] text-[#4a5870]">{card.body}</p>
             {card.note && (
@@ -250,7 +250,7 @@ export function TaxBlock({ content }) {
           <span key={s.label}>
             {i > 0 && ' · '}
             {s.href ? (
-              <a href={s.href} target="_blank" rel="noopener" className="text-black underline decoration-[#c9d3e0] underline-offset-2 hover:text-brand hover:decoration-brand">
+              <a href={s.href} target="_blank" rel="noopener" className="text-black underline decoration-[#c9d3e0] underline-offset-2 hover:text-black hover:decoration-brand">
                 {s.label}
               </a>
             ) : (
@@ -364,7 +364,7 @@ export function Faqs({ content }) {
             key={f.q}
             className="group/faq overflow-hidden rounded-[10px] border border-[#e5e5e5] bg-white transition-[border-color,box-shadow] duration-[250ms] open:border-[rgba(219,20,28,.35)] open:shadow-[0_10px_22px_rgba(11,6,82,.07)]"
           >
-            <summary className="relative cursor-pointer list-none py-[20px] pr-[56px] pl-[24px] text-[15px] leading-[1.4] font-semibold tracking-[-.15px] text-black transition-colors group-open/faq:text-brand [&::-webkit-details-marker]:hidden">
+            <summary className="relative cursor-pointer list-none py-[20px] pr-[56px] pl-[24px] text-[15px] leading-[1.4] font-semibold tracking-[-.15px] text-black transition-colors group-open/faq:text-black [&::-webkit-details-marker]:hidden">
               {f.q}
               <span
                 aria-hidden="true"
@@ -383,7 +383,7 @@ export function Faqs({ content }) {
 }
 
 const NOTE_BOX = 'mx-auto max-w-[760px] rounded-[10px] border border-l-[3px] border-[#e5e5e5] border-l-brand bg-white px-[26px] pt-[22px] pb-[20px]';
-const NOTE_HEAD = 'mb-[10px] text-[10.5px] font-bold uppercase tracking-[.18em] text-brand';
+const NOTE_HEAD = 'mb-[10px] text-[10.5px] font-bold uppercase tracking-[.18em] text-black';
 
 /** Official references for a service page (jurisdiction pages list theirs under the tax block). */
 export function Sources({ sources }) {
@@ -396,7 +396,7 @@ export function Sources({ sources }) {
             <span key={s.label}>
               {i > 0 && ' · '}
               {s.href ? (
-                <a href={s.href} target="_blank" rel="noopener" className="text-black underline decoration-[#c9d3e0] underline-offset-2 hover:text-brand hover:decoration-brand">
+                <a href={s.href} target="_blank" rel="noopener" className="text-black underline decoration-[#c9d3e0] underline-offset-2 hover:text-black hover:decoration-brand">
                   {s.label}
                 </a>
               ) : (

@@ -22,7 +22,7 @@ const PANEL = `invisible absolute top-full left-1/2 z-50 min-w-[340px] -translat
 
 const SUB_PANEL = `invisible absolute top-[-14px] left-full z-[51] ml-[8px] -translate-x-[6px] rounded-[14px] border border-rule-soft bg-white opacity-0 shadow-[0_20px_48px_rgba(10,37,64,.14),0_4px_10px_rgba(10,37,64,.06)] transition-[opacity,transform,visibility] duration-[220ms] ${EASE} before:absolute before:inset-y-0 before:-left-[10px] before:w-[10px] before:content-[''] group-hover/sub:visible group-hover/sub:translate-x-0 group-hover/sub:opacity-100 group-focus-within/sub:visible group-focus-within/sub:translate-x-0 group-focus-within/sub:opacity-100`;
 
-const HEAD = 'mb-[4px] border-b border-brand-light px-[14px] pt-[6px] pb-[10px] text-[10.5px] font-bold uppercase tracking-[.16em] text-brand';
+const HEAD = 'mb-[4px] border-b border-brand-light px-[14px] pt-[6px] pb-[10px] text-[10.5px] font-bold uppercase tracking-[.16em] text-black';
 
 function MenuLink({ item, small = false, chevron = false }) {
   return (
@@ -129,7 +129,7 @@ function MobileMenu({ open, onClose }) {
                   type="button"
                   aria-expanded={isOpen}
                   onClick={() => setSection(isOpen ? -1 : i)}
-                  className="flex w-full cursor-pointer items-center justify-between gap-[12px] px-[2px] py-[15px] text-left font-display text-[15.5px] font-semibold tracking-[-.01em] text-black hover:text-brand"
+                  className="flex w-full cursor-pointer items-center justify-between gap-[12px] px-[2px] py-[15px] text-left font-sans text-[15px] font-medium tracking-[.01em] text-black hover:text-black"
                 >
                   <span>{g.label}</span>
                   <Icon name="chevron-down" size={18} className={`text-brand transition-transform duration-[280ms] ${isOpen ? 'rotate-180' : ''}`} />
@@ -140,7 +140,7 @@ function MobileMenu({ open, onClose }) {
                       <a
                         key={item.href}
                         href={item.href}
-                        className="flex items-center justify-between border-t border-rule-soft py-[11px] pr-[2px] pl-[14px] text-[14px] text-black last:pb-[14px] hover:text-brand"
+                        className="flex items-center justify-between border-t border-rule-soft py-[11px] pr-[2px] pl-[14px] text-[14px] text-black last:pb-[14px] hover:text-black"
                       >
                         {item.title}
                         <Icon name="chevron-right" size={16} className="text-slate-2" />
@@ -195,7 +195,7 @@ export default function Header() {
 
   // Transparent over a dark hero until the page scrolls; solid everywhere else.
   const solid = !overHero || scrolled;
-  const linkColor = solid ? 'text-black group-hover/nav:text-brand' : 'text-white group-hover/nav:text-white';
+  const linkColor = solid ? 'text-black group-hover/nav:text-black' : 'text-white group-hover/nav:text-white';
   const iconColor = solid ? 'text-black hover:bg-grey' : 'text-white hover:bg-white/[.12]';
 
   return (
@@ -237,7 +237,7 @@ export default function Header() {
           </nav>
 
           <div className="ml-auto flex flex-none items-center gap-[4px]">
-            <a href={`tel:${SITE.phone}`} aria-label={`Call ${SITE.short}`} className={`inline-flex h-[38px] w-[38px] items-center justify-center rounded-full transition-colors max-md:hidden ${iconColor} hover:text-brand`}>
+            <a href={`tel:${SITE.phone}`} aria-label={`Call ${SITE.short}`} className={`inline-flex h-[38px] w-[38px] items-center justify-center rounded-full transition-colors max-md:hidden ${iconColor} hover:text-black`}>
               <Icon name="phone" size={18} stroke={1.9} />
             </a>
             <a href={SITE.whatsapp} target="_blank" rel="noopener" aria-label={`WhatsApp ${SITE.short}`} className={`inline-flex h-[38px] w-[38px] items-center justify-center rounded-full transition-colors max-md:hidden ${iconColor} hover:text-[#25d366]`}>

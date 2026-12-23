@@ -49,7 +49,7 @@ export function ReviewCarousel({ quotes = TESTIMONIALS, fits = 4 }) {
               <p className={`mb-[14px] line-clamp-5 text-[14px] leading-[1.65] ${q.placeholder ? 'text-slate-2 italic' : 'text-black'}`}>{q.quote}</p>
             </article>
             <div className="flex items-center gap-[12px] px-[6px] pt-[16px]">
-              <span className={`flex h-[44px] w-[44px] flex-none items-center justify-center rounded-full font-display text-[17px] font-bold tracking-[-.01em] text-white shadow-[0_4px_12px_rgba(10,37,64,.18)] ${AVATARS[i % 3]}`}>
+              <span className={`flex h-[44px] w-[44px] flex-none items-center justify-center rounded-full font-display text-[17px] font-normal tracking-[-.01em] text-white shadow-[0_4px_12px_rgba(10,37,64,.18)] ${AVATARS[i % 3]}`}>
                 {q.initials}
               </span>
               <div className="flex min-w-0 flex-col gap-[2px]">
@@ -75,7 +75,7 @@ export default function Testimonials({ head = TESTIMONIALS_HEAD, quotes = TESTIM
       <div className="mx-auto max-w-[1320px] px-[24px]">
         <Reveal className="relative z-[1] mb-[56px] max-w-[760px] max-md:mb-[28px]">
           <Eyebrow className="mb-[16px]">{head.eyebrow}</Eyebrow>
-          <h2 className="mb-[24px] text-[clamp(28px,3vw,44px)] leading-[1.12] font-bold tracking-[-.026em] text-black">{head.title}</h2>
+          <h2 className="mb-[24px] text-[clamp(36px,4.4vw,62px)] leading-[1.05] font-light tracking-[-.026em] text-black">{head.title}</h2>
           {head.rating && (
             <span className="inline-flex items-center gap-[10px] whitespace-nowrap rounded-full border border-white/95 bg-white/75 px-[18px] py-[10px] shadow-[inset_0_1px_#fff,0_4px_14px_rgba(10,37,64,.06)] max-md:gap-[8px] max-md:px-[14px] max-md:py-[8px]">
               <Stars size={16} />
@@ -98,7 +98,7 @@ export default function Testimonials({ head = TESTIMONIALS_HEAD, quotes = TESTIM
               href={head.reviewsUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="group/rv inline-flex items-center gap-[10px] rounded-full border border-rule bg-white px-[26px] py-[14px] text-[13px] font-semibold tracking-[.02em] text-black shadow-[0_4px_14px_rgba(10,37,64,.05)] transition-all duration-[250ms] hover:-translate-y-[2px] hover:border-brand hover:text-brand-deep hover:shadow-[0_10px_26px_rgba(219,20,28,.12)]"
+              className="group/rv inline-flex items-center gap-[10px] rounded-full border border-rule bg-white px-[26px] py-[14px] text-[13px] font-semibold tracking-[.02em] text-black shadow-[0_4px_14px_rgba(10,37,64,.05)] transition-all duration-[250ms] hover:-translate-y-[2px] hover:border-brand hover:text-black hover:shadow-[0_10px_26px_rgba(219,20,28,.12)]"
             >
               Read all our reviews on Google
               <Icon name="external-link" size={14} className="opacity-55 transition-[transform,opacity] group-hover/rv:translate-x-[2px] group-hover/rv:-translate-y-[1px] group-hover/rv:opacity-100" />

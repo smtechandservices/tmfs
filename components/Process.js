@@ -37,8 +37,8 @@ export default function Process({ content = PROCESS }) {
         <div>
           <div className="navd:sticky navd:top-[108px]">
             <Reveal>
-              <div className="mb-[14px] font-mono text-[11px] uppercase tracking-[.2em] text-brand">{eyebrow}</div>
-              <h2 className="mb-[18px] text-pretty text-[clamp(28px,4.2vw,48px)] font-bold leading-[1.06] tracking-[-.03em]">{title}</h2>
+              <div className="mb-[14px] font-mono text-[11px] uppercase tracking-[.2em] text-black">{eyebrow}</div>
+              <h2 className="mb-[18px] text-pretty text-[clamp(36px,4.4vw,62px)] font-light leading-[1.05] tracking-[-.03em]">{title}</h2>
               <p className="mb-[32px] max-w-[42ch] text-[16px] leading-[1.65] text-muted">{intro}</p>
             </Reveal>
             <ul className="flex flex-col gap-[6px]">
@@ -80,7 +80,7 @@ export default function Process({ content = PROCESS }) {
                 <div className="mb-[14px] inline-block rounded-full bg-cream-2 px-[12px] py-[5px] text-[11px] font-bold tracking-[.04em] text-ink">
                   STEP {step.n}
                 </div>
-                <h3 className="mb-[8px] text-[21px] font-semibold tracking-[-.02em] text-black">{step.title}</h3>
+                <h3 className="mb-[8px] text-[21px] font-normal tracking-[-.02em] text-black">{step.title}</h3>
                 <p className="mb-[16px] max-w-[52ch] text-[15px] leading-[1.55] text-muted">{step.desc}</p>
                 <div className="flex flex-wrap items-center gap-x-[16px] gap-y-[6px]">
                   {step.highlights.map((h) => (

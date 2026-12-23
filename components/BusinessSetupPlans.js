@@ -29,12 +29,12 @@ const TIERS = [
 function TierCard({ tier }) {
   return (
     <div id={tier.id} className="scroll-mt-[112px] flex h-full flex-col rounded-[20px] border border-line bg-white p-[26px]">
-      <span className="mb-[14px] inline-block w-fit rounded-full bg-brand-tint px-[13px] py-[5px] font-mono text-[10px] font-bold uppercase tracking-[.1em] text-brand">
+      <span className="mb-[14px] inline-block w-fit rounded-full bg-brand-tint px-[13px] py-[5px] font-mono text-[10px] font-bold uppercase tracking-[.1em] text-black">
         {tier.tag}
       </span>
-      <h3 className="mb-[10px] text-[22px] font-semibold tracking-[-.02em] text-black">{tier.title}</h3>
+      <h3 className="mb-[10px] text-[22px] font-normal tracking-[-.02em] text-black">{tier.title}</h3>
       <p className="mb-[18px] text-[14.5px] leading-[1.6] text-muted">{tier.desc}</p>
-      <a href="/contact" className="mt-auto text-[14px] font-bold text-black hover:text-brand">
+      <a href="/contact" className="mt-auto text-[14px] font-bold text-black hover:text-black">
         Get started →
       </a>
     </div>
@@ -46,10 +46,10 @@ export default function BusinessSetupPlans() {
     <>
       <section className="mx-auto max-w-[1320px] px-[20px] pt-12 pb-8">
         <Reveal>
-          <span className="mb-[24px] inline-block rounded-full bg-brand-tint px-[14px] py-[6px] text-[11px] font-bold uppercase tracking-[.1em] text-brand">
+          <span className="mb-[24px] inline-block rounded-full bg-brand-tint px-[14px] py-[6px] text-[11px] font-bold uppercase tracking-[.1em] text-black">
             Business Setup Plans
           </span>
-          <h1 className="mb-[18px] max-w-[22ch] text-pretty text-[clamp(32px,5vw,58px)] font-extrabold leading-[1.04] tracking-[-.03em]">
+          <h1 className="mb-[18px] max-w-[22ch] text-pretty text-[clamp(40px,6vw,78px)] font-light leading-[1.02] tracking-[-.03em]">
             Mainland, free zone or offshore, pick the shape, we handle the filing
           </h1>
           <p className="max-w-[54ch] text-[16px] leading-[1.6] text-muted">
@@ -72,16 +72,16 @@ export default function BusinessSetupPlans() {
 
       <section className="border-t border-line bg-white">
         <div className="mx-auto flex max-w-[1320px] flex-wrap items-center justify-between gap-[20px] px-[20px] py-[clamp(40px,6vw,64px)]">
-          <h3 className="max-w-[28ch] text-pretty text-[24px] font-semibold tracking-[-.02em]">Still weighing jurisdictions?</h3>
+          <h3 className="max-w-[28ch] text-pretty text-[24px] font-normal tracking-[-.02em]">Still weighing jurisdictions?</h3>
           <div className="flex flex-wrap gap-[12px]">
-            <a href="/contact" className="flex min-h-[52px] items-center rounded-full bg-brand px-[28px] py-[15px] text-[15px] font-bold text-white hover:bg-blue hover:text-white">
+            <a href="/contact" className="flex min-h-[52px] items-center rounded-full bg-brand px-[28px] py-[15px] text-[12.5px] font-semibold uppercase tracking-[.14em] text-white hover:bg-blue hover:text-white">
               Book a free consultation
             </a>
             <a
               href={SITE.whatsapp}
               target="_blank"
               rel="noopener"
-              className="flex min-h-[52px] items-center rounded-full bg-blue px-[28px] py-[15px] text-[15px] font-bold text-white hover:bg-brand hover:text-white"
+              className="flex min-h-[52px] items-center rounded-full bg-blue px-[28px] py-[15px] text-[12.5px] font-semibold uppercase tracking-[.14em] text-white hover:bg-brand hover:text-white"
             >
               Chat on WhatsApp
             </a>

@@ -29,27 +29,27 @@ function Panel({ place }) {
     <div key={place.key} className="animate-tm-slide-down-fast">
       <span
         className={`inline-flex items-center gap-[5px] rounded-full border bg-white px-[10px] py-[4px] text-[10.5px] font-semibold uppercase tracking-[.1em] ${
-          place.hq ? 'border-brand text-brand' : 'border-blue text-black'
+          place.hq ? 'border-brand text-black' : 'border-blue text-black'
         }`}
       >
         <Icon name="map-pin" size={13} />
         {place.hq ? 'Head office' : 'Emirate'}
       </span>
-      <h3 className="mt-[10px] mb-[2px] text-[22px] font-semibold text-black">{place.name}</h3>
+      <h3 className="mt-[10px] mb-[2px] text-[22px] font-normal text-black">{place.name}</h3>
       <p className="text-[14px] text-[#5a728c]">{place.meta}</p>
       <div className="mt-[14px] flex flex-wrap gap-[8px]">
         {links.map((l) => (
           <a
             key={l.href}
             href={l.href}
-            className="inline-flex items-center gap-[6px] rounded-full border border-[#d7e2f0] bg-white px-[12px] py-[6px] text-[12.5px] font-semibold text-black hover:border-brand hover:text-brand"
+            className="inline-flex items-center gap-[6px] rounded-full border border-[#d7e2f0] bg-white px-[12px] py-[6px] text-[12.5px] font-semibold text-black hover:border-brand hover:text-black"
           >
             {l.title}
             {l.advisory && <span className="text-[9px] font-bold uppercase tracking-[.1em] text-slate-2">Advisory</span>}
           </a>
         ))}
       </div>
-      <a href={mainland.href} className="group/go mt-[14px] inline-flex items-center gap-[7px] text-[13px] font-semibold text-brand hover:text-brand">
+      <a href={mainland.href} className="group/go mt-[14px] inline-flex items-center gap-[7px] text-[13px] font-semibold text-black hover:text-black">
         Explore {place.name} mainland
         <Icon name="arrow-up-right" size={15} className="transition-transform duration-200 group-hover/go:translate-x-[4px]" />
       </a>
@@ -74,7 +74,7 @@ export default function Markets({ content = MARKETS }) {
         <Reveal className="mb-[26px] flex flex-wrap items-end justify-between gap-[24px] max-md:flex-col max-md:items-start">
           <div>
             <Eyebrow className="tracking-[.16em]">{content.eyebrow}</Eyebrow>
-            <h2 className="mt-[10px] text-[clamp(32px,4.2vw,56px)] leading-[1.08] font-semibold tracking-[-.024em] text-black">
+            <h2 className="mt-[10px] text-[clamp(36px,4.4vw,62px)] leading-[1.05] font-light tracking-[-.024em] text-black">
               <Rich value={content.title} />
             </h2>
             <p className="mt-[12px] max-w-[560px] text-[15px] leading-[1.6] text-[#5a728c]">{content.intro}</p>
@@ -110,9 +110,9 @@ export default function Markets({ content = MARKETS }) {
                 onClick={() => setSelected(e.key)}
                 aria-label={`View ${e.name}`}
                 style={{ left: `${p.x}%`, top: `${p.y}%` }}
-                className={`absolute z-[3] -translate-y-1/2 cursor-pointer whitespace-nowrap rounded-full px-[4px] text-[13px] font-bold tracking-[.01em] [text-shadow:0_0_3px_#e8eaf6,0_0_6px_#e8eaf6,0_0_9px_#e8eaf6,0_1px_1px_#fff] transition-[color,opacity] duration-[250ms] hover:text-brand ${
+                className={`absolute z-[3] -translate-y-1/2 cursor-pointer whitespace-nowrap rounded-full px-[4px] text-[13px] font-bold tracking-[.01em] [text-shadow:0_0_3px_#e8eaf6,0_0_6px_#e8eaf6,0_0_9px_#e8eaf6,0_1px_1px_#fff] transition-[color,opacity] duration-[250ms] hover:text-black ${
                   e.side === 'left' ? '-translate-x-full' : ''
-                } ${active ? 'text-brand' : 'text-black'} ${dim ? 'pointer-events-none opacity-25' : ''}`}
+                } ${active ? 'text-black underline decoration-brand decoration-2 underline-offset-4' : 'text-black'} ${dim ? 'pointer-events-none opacity-25' : ''}`}
               >
                 {e.name}
               </button>
@@ -138,7 +138,7 @@ export default function Markets({ content = MARKETS }) {
                     on ? 'border-brand shadow-[0_8px_22px_-12px_rgba(219,20,28,.5)]' : 'border-[#d7e2f0] hover:border-[#9fb6d0] hover:shadow-[0_8px_20px_-12px_rgba(15,44,71,.4)]'
                   }`}
                 >
-                  <span className={`text-[13px] leading-[1.2] font-semibold ${on ? 'text-brand' : 'text-black'}`}>{e.name}</span>
+                  <span className={`text-[13px] leading-[1.2] font-semibold ${on ? 'text-black' : 'text-black'}`}>{e.name}</span>
                 </button>
               );
             })}

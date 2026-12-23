@@ -23,13 +23,13 @@ export default function HomeFAQ({ content = FAQS }) {
       <div className="relative z-[1] mx-auto grid max-w-[1320px] grid-cols-2 items-start gap-[56px] px-[24px] max-[900px]:grid-cols-1 max-[900px]:gap-[40px]">
         <Reveal className="sticky top-[100px] max-[1100px]:static">
           <Eyebrow className="mb-[18px]">{content.eyebrow}</Eyebrow>
-          <h2 className="mb-[22px] text-[clamp(28px,3vw,44px)] leading-[1.1] font-bold tracking-[-.026em] text-black">
+          <h2 className="mb-[22px] text-[clamp(36px,4.4vw,62px)] leading-[1.05] font-light tracking-[-.026em] text-black">
             <Rich value={content.title} />
           </h2>
           <p className="mb-[28px] max-w-[360px] text-[15px] leading-[1.7] text-slate max-[900px]:max-w-full">{content.intro}</p>
           <a
             href={content.action.href}
-            className={`group/ask inline-flex items-center gap-[8px] border-b-2 border-brand py-[12px] text-[12px] font-bold uppercase tracking-[.12em] text-brand transition-[gap,color] duration-[250ms] ${EASE} hover:gap-[12px] hover:border-brand-deep hover:text-brand-deep`}
+            className={`group/ask inline-flex items-center gap-[8px] border-b-2 border-brand py-[12px] text-[12px] font-bold uppercase tracking-[.12em] text-black transition-[gap,color] duration-[250ms] ${EASE} hover:gap-[12px] hover:border-brand-deep hover:text-black`}
           >
             {content.action.label}
             <Icon name="arrow-right" size={16} className="transition-transform duration-[250ms] group-hover/ask:translate-x-[3px]" />
@@ -56,8 +56,8 @@ export default function HomeFAQ({ content = FAQS }) {
                     isOpen ? 'pl-[30px] max-md:pl-[22px]' : 'pl-[26px] hover:pl-[30px] max-md:pl-[18px]'
                   }`}
                 >
-                  <span className="w-[24px] flex-none text-[12px] font-bold tracking-[.12em] text-brand">{String(i + 1).padStart(2, '0')}</span>
-                  <span className="font-display text-[16px] leading-[1.4] font-bold tracking-[-.014em] text-black max-md:text-[14.5px]">{f.q}</span>
+                  <span className="w-[24px] flex-none text-[12px] font-bold tracking-[.12em] text-black">{String(i + 1).padStart(2, '0')}</span>
+                  <span className="font-display text-[16px] leading-[1.4] font-normal tracking-[-.014em] text-black max-md:text-[14.5px]">{f.q}</span>
                   <span
                     aria-hidden="true"
                     className={`relative flex h-[36px] w-[36px] flex-none items-center justify-center rounded-t-[10px] transition-[background,color,transform] duration-[350ms] before:absolute before:top-1/2 before:left-1/2 before:h-[2px] before:w-[14px] before:-translate-1/2 before:rounded-[1px] before:bg-current before:content-[''] after:absolute after:top-1/2 after:left-1/2 after:h-[14px] after:w-[2px] after:-translate-1/2 after:rounded-[1px] after:bg-current after:transition-opacity after:duration-300 after:content-[''] max-md:h-[32px] max-md:w-[32px] ${

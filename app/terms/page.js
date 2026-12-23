@@ -46,15 +46,15 @@ export default function TermsPage() {
   return (
     <div className="w-full">
       <section className="mx-auto px-8 md:px-24 py-[clamp(56px,8vw,96px)]">
-        <div className="mb-[14px] font-mono text-[11px] uppercase tracking-[.2em] text-brand">Legal</div>
-        <h1 className="mb-[8px] text-[clamp(28px,4vw,44px)] font-extrabold tracking-[-.03em]">Terms of Service</h1>
+        <div className="mb-[14px] font-mono text-[11px] uppercase tracking-[.2em] text-black">Legal</div>
+        <h1 className="mb-[8px] text-[clamp(40px,6vw,78px)] font-light tracking-[-.03em]">Terms of Service</h1>
         <p className="mb-[36px] rounded-[14px] border border-line-2 bg-cream-2 px-[16px] py-[12px] text-[13px] leading-[1.6] text-muted-2">
           Placeholder, pending legal review. This is a general summary, not final legal copy. Replace with counsel-reviewed text before relying on it.
         </p>
         <div className="flex flex-col gap-[28px]">
           {SECTIONS.map((s) => (
             <div key={s.h}>
-              <h2 className="mb-[8px] text-[17px] font-bold text-ink">{s.h}</h2>
+              <h2 className="mb-[8px] text-[17px] font-normal text-ink">{s.h}</h2>
               <p className="text-[14.5px] leading-[1.7] text-muted">{s.p}</p>
             </div>
           ))}

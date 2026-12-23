@@ -17,8 +17,8 @@ export default function Hero({ content = HERO }) {
           <span className="mb-[32px] inline-flex items-center gap-[10px] rounded-full border border-white/[.28] bg-[rgba(219,20,28,.22)] px-[16px] py-[8px] text-[12px] font-semibold uppercase tracking-[.16em] before:h-[6px] before:w-[6px] before:rounded-full before:bg-brand-bright before:shadow-[0_0_12px_var(--color-brand-bright)] before:content-[''] max-md:hidden">
             {content.eyebrow}
           </span>
-          <h1 className={`mb-[22px] text-[clamp(38px,5vw,64px)] leading-[1.1] font-bold tracking-[-.024em] text-white max-md:mb-[18px] max-md:text-[clamp(34px,9.5vw,44px)] ${SHADOW}`}>
-            <Rich value={content.title} emClass="text-brand-bright" />
+          <h1 className={`mb-[22px] text-[clamp(40px,6vw,78px)] leading-[1.02] font-light tracking-[-.024em] text-white max-md:mb-[18px] max-md:text-[clamp(34px,9.5vw,44px)] ${SHADOW}`}>
+            <Rich value={content.title} />
           </h1>
           <p className={`mb-[14px] max-w-[620px] text-[clamp(15px,1.15vw,17px)] leading-[1.5] font-medium max-md:mb-[10px] max-md:text-[14.5px] ${SHADOW}`}>{content.sub}</p>
           <p className={`max-w-[600px] text-[clamp(14px,1.05vw,15.5px)] leading-[1.6] text-white/[.92] max-md:hidden ${content.tagline ? 'mb-[14px]' : 'mb-[40px]'} ${SHADOW}`}>{content.intro}</p>
@@ -45,7 +45,7 @@ export default function Hero({ content = HERO }) {
                 </span>
                 <span className="flex min-w-0 flex-1 flex-col gap-[1px]">
                   <span className="text-[11px] font-semibold uppercase tracking-[.12em] text-white/85">{tool.label}</span>
-                  <span className="font-display text-[16px] leading-[1.2] font-bold tracking-[-.01em]">{tool.title}</span>
+                  <span className="font-display text-[16px] leading-[1.2] font-normal tracking-[-.01em]">{tool.title}</span>
                 </span>
                 <Icon name="arrow-right" size={18} className="text-white transition-[transform,color] duration-[250ms] group-hover/tool:translate-x-[3px] group-hover/tool:text-brand-bright" />
               </a>

@@ -125,7 +125,7 @@ function JurisdictionPicker() {
         ))}
         <a
           href="/contact"
-          className="flex min-h-[52px] items-center justify-center rounded-[14px] bg-blue px-[20px] py-[14px] text-[14px] font-bold text-white hover:bg-brand hover:text-white"
+          className="flex min-h-[52px] items-center justify-center rounded-[14px] bg-blue px-[20px] py-[14px] text-[12.5px] font-semibold uppercase tracking-[.14em] text-white hover:bg-brand hover:text-white"
         >
           Get matched
         </a>
@@ -138,9 +138,9 @@ function ItemCard({ item, large }) {
   return (
     <div className={`rounded-[18px] border border-line bg-white ${large ? 'p-[30px]' : 'p-[22px]'}`}>
       <div className="mb-[8px] flex items-center gap-[8px]">
-        <h3 className={`font-semibold tracking-[-.01em] text-black ${large ? 'text-[20px]' : 'text-[17px]'}`}>{item.title}</h3>
+        <h3 className={`font-normal tracking-[-.01em] text-black ${large ? 'text-[20px]' : 'text-[17px]'}`}>{item.title}</h3>
         {item.badge && (
-          <span className="rounded-full bg-brand-tint px-[9px] py-[2px] font-mono text-[9px] font-bold uppercase tracking-[.1em] text-brand">
+          <span className="rounded-full bg-brand-tint px-[9px] py-[2px] font-mono text-[9px] font-bold uppercase tracking-[.1em] text-black">
             {item.badge}
           </span>
         )}
@@ -150,7 +150,7 @@ function ItemCard({ item, large }) {
         <div className="mt-[14px] flex flex-col gap-[10px] border-t border-line-2 pt-[14px]">
           {item.notes.map((n) => (
             <div key={n.label}>
-              <div className="font-mono text-[9px] uppercase tracking-[.14em] text-brand">{n.label}</div>
+              <div className="font-mono text-[9px] uppercase tracking-[.14em] text-black">{n.label}</div>
               <p className="mt-[3px] text-[13px] leading-[1.5] text-muted">{n.text}</p>
             </div>
           ))}
@@ -176,8 +176,8 @@ function Section({ section }) {
         </Reveal>
       )}
       <Reveal className="mb-[28px]">
-        <div className="mb-[14px] font-mono text-[11px] uppercase tracking-[.2em] text-brand">{section.eyebrow}</div>
-        <h2 className="max-w-[24ch] text-pretty text-[clamp(26px,3.6vw,42px)] font-bold leading-[1.08] tracking-[-.03em]">{section.title}</h2>
+        <div className="mb-[14px] font-mono text-[11px] uppercase tracking-[.2em] text-black">{section.eyebrow}</div>
+        <h2 className="max-w-[24ch] text-pretty text-[clamp(36px,4.4vw,62px)] font-light leading-[1.05] tracking-[-.03em]">{section.title}</h2>
       </Reveal>
 
       {section.aside ? (
@@ -186,7 +186,7 @@ function Section({ section }) {
             <ItemCard key={item.title} item={item} large />
           ))}
           <div className="flex flex-col justify-center rounded-[18px] border border-blue bg-blue p-[30px]">
-            <div className="mb-[10px] font-mono text-[11px] uppercase tracking-[.16em] text-brand">{section.aside.label}</div>
+            <div className="mb-[10px] font-mono text-[11px] uppercase tracking-[.16em] text-black">{section.aside.label}</div>
             <p className="text-[15px] leading-[1.65] text-fog-2">{section.aside.text}</p>
           </div>
         </div>
@@ -214,10 +214,10 @@ export default function ServicesDetail() {
     <>
       <section className="mx-auto max-w-[1320px] px-[20px] pt-12 pb-6">
         <Reveal>
-          <span className="mb-[24px] inline-block rounded-full bg-brand-tint px-[14px] py-[6px] text-[11px] font-bold uppercase tracking-[.1em] text-brand">
+          <span className="mb-[24px] inline-block rounded-full bg-brand-tint px-[14px] py-[6px] text-[11px] font-bold uppercase tracking-[.1em] text-black">
             Services
           </span>
-          <h1 className="mb-[18px] max-w-[20ch] text-pretty text-[clamp(32px,5vw,58px)] font-extrabold leading-[1.04] tracking-[-.03em]">
+          <h1 className="mb-[18px] max-w-[20ch] text-pretty text-[clamp(40px,6vw,78px)] font-light leading-[1.02] tracking-[-.03em]">
             One team for the whole UAE stack
           </h1>
           <p className="max-w-[52ch] text-[16px] leading-[1.6] text-muted">
@@ -234,16 +234,16 @@ export default function ServicesDetail() {
 
       <section className="border-t border-line bg-white">
         <div className="mx-auto flex max-w-[1320px] flex-wrap items-center justify-between gap-[20px] px-[20px] py-[clamp(40px,6vw,64px)]">
-          <h3 className="max-w-[28ch] text-pretty text-[24px] font-semibold tracking-[-.02em]">Not sure which service you need?</h3>
+          <h3 className="max-w-[28ch] text-pretty text-[24px] font-normal tracking-[-.02em]">Not sure which service you need?</h3>
           <div className="flex flex-wrap gap-[12px]">
-            <a href="/contact" className="flex min-h-[52px] items-center rounded-full bg-brand px-[28px] py-[15px] text-[15px] font-bold text-white hover:bg-blue hover:text-white">
+            <a href="/contact" className="flex min-h-[52px] items-center rounded-full bg-brand px-[28px] py-[15px] text-[12.5px] font-semibold uppercase tracking-[.14em] text-white hover:bg-blue hover:text-white">
               Book a free consultation
             </a>
             <a
               href={SITE.whatsapp}
               target="_blank"
               rel="noopener"
-              className="flex min-h-[52px] items-center rounded-full bg-blue px-[28px] py-[15px] text-[15px] font-bold text-white hover:bg-brand hover:text-white"
+              className="flex min-h-[52px] items-center rounded-full bg-blue px-[28px] py-[15px] text-[12.5px] font-semibold uppercase tracking-[.14em] text-white hover:bg-brand hover:text-white"
             >
               Chat on WhatsApp
             </a>
