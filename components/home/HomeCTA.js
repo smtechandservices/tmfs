@@ -19,7 +19,7 @@ export default function HomeCTA({ content = CONSULTATION }) {
       <div className="relative z-[1] mx-auto grid max-w-[1320px] grid-cols-[1fr_1.1fr] items-start gap-[80px] px-[24px] max-[1100px]:gap-[56px] max-[900px]:grid-cols-1 max-[900px]:gap-[40px]">
         <Reveal>
           <Eyebrow className="mb-[16px]">{content.eyebrow}</Eyebrow>
-          <h2 className="mb-[24px] max-w-[9ch] text-[clamp(36px,4.4vw,62px)] leading-[1.05] font-light tracking-[-.028em] text-black max-md:text-[32px]">{content.title}</h2>
+          <h2 className="mb-[24px] max-w-[9ch] text-[clamp(28px,3vw,40px)] leading-[1.2] font-normal tracking-[-.01em] text-black max-md:text-[26px]">{content.title}</h2>
           <p className="mb-[36px] max-w-[400px] text-[15px] leading-[1.75] text-slate max-[900px]:max-w-full">{content.intro}</p>
           <div className="flex flex-col gap-[12px]">
             {contacts.map((c) => {

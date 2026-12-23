@@ -21,7 +21,7 @@ export default function Insights({ content = INSIGHTS, articles = ARTICLES }) {
         <Reveal className="mb-[56px] flex items-end justify-between gap-[48px] max-md:mb-[28px] max-md:flex-col max-md:items-start max-md:gap-[14px]">
           <div>
             <Eyebrow className="mb-[20px]">{content.eyebrow}</Eyebrow>
-            <h2 className="mt-[20px] max-w-[680px] text-[clamp(36px,4.4vw,62px)] leading-[1.05] font-light tracking-[-.024em] text-black max-md:mt-0 max-md:text-[32px]">
+            <h2 className="mt-[20px] max-w-[680px] text-[clamp(28px,3vw,40px)] leading-[1.2] font-normal tracking-[-.01em] text-black max-md:mt-0 max-md:text-[26px]">
               <Rich value={content.title} />
             </h2>
           </div>

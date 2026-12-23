@@ -9,7 +9,7 @@ export default function StatsStrip({ head = STATS_HEAD, stats = STATS }) {
       <div className="mx-auto max-w-[1320px] px-[24px]">
         <Reveal className="mx-auto mb-[56px] max-w-[720px] text-center max-md:mb-[40px]">
           <Eyebrow className="mb-[18px]">{head.eyebrow}</Eyebrow>
-          <h2 className="text-[clamp(36px,4.4vw,62px)] leading-[1.05] font-light tracking-[-.026em]">{head.title}</h2>
+          <h2 className="text-[clamp(28px,3vw,40px)] leading-[1.2] font-normal tracking-[-.01em]">{head.title}</h2>
         </Reveal>
         <div className="grid grid-cols-3 gap-[20px] max-[1100px]:gap-[16px] max-md:grid-cols-1 max-md:gap-[12px]">
           {stats.map((s, i) => (

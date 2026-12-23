@@ -10,7 +10,7 @@ export default function Leadership({ content = LEADERSHIP, people = TEAM, id }) 
       <div className="mx-auto max-w-[1320px] px-[24px]">
         <Reveal className="mb-[72px] text-center max-md:mb-[36px]">
           <Eyebrow className="mb-[24px]">{content.eyebrow}</Eyebrow>
-          <h2 className="mx-auto mb-[20px] max-w-[680px] text-[clamp(36px,4.4vw,62px)] leading-[1.05] font-light tracking-[-.024em] text-black">
+          <h2 className="mx-auto mb-[20px] max-w-[680px] text-[clamp(28px,3vw,40px)] leading-[1.2] font-normal tracking-[-.01em] text-black">
             <Rich value={content.title} />
           </h2>
           <p className="mx-auto max-w-[640px] text-[17px] leading-[1.7] text-slate max-md:text-[15px]">{content.intro}</p>

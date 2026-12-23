@@ -16,7 +16,7 @@ export default function About() {
     <section id="about" className="mx-auto max-w-[1320px] px-[20px] py-12">
       <Reveal className="mb-[48px]">
         <div className="mb-[14px] font-mono text-[11px] uppercase tracking-[.2em] text-black">About us</div>
-        <h2 className="max-w-[20ch] text-pretty text-[clamp(36px,4.4vw,62px)] font-light leading-[1.05] tracking-[-.03em]">Time Machine Financial Services</h2>
+        <h2 className="max-w-[20ch] text-pretty text-[clamp(28px,3vw,40px)] font-normal leading-[1.2] tracking-[-.01em]">Time Machine Financial Services</h2>
       </Reveal>
 
       <div className="mb-[56px] grid grid-cols-1 gap-[24px] navp:grid-cols-2">

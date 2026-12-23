@@ -9,7 +9,7 @@ export default function WhyUs({ content = DIFFERENTIATORS }) {
       <div className="mx-auto max-w-[1320px] px-[24px]">
         <Reveal className="relative z-[1] mx-auto mb-[64px] max-w-[760px] text-center max-md:mb-[36px]">
           <Eyebrow className="mb-[20px]">{content.eyebrow}</Eyebrow>
-          <h2 className="mb-[22px] text-[clamp(36px,4.4vw,62px)] leading-[1.05] font-light tracking-[-.028em] text-black max-md:text-[32px]">
+          <h2 className="mb-[22px] text-[clamp(28px,3vw,40px)] leading-[1.2] font-normal tracking-[-.01em] text-black max-md:text-[26px]">
             <Rich value={content.title} />
           </h2>
           <p className="mx-auto max-w-[620px] text-[16px] leading-[1.7] text-slate max-md:text-[14px]">{content.intro}</p>

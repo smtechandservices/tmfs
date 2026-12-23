@@ -5,7 +5,7 @@ import Icon from '../ui/Icon';
 import RelatedCarousel from './RelatedCarousel';
 import { ReviewCarousel } from '../home/Testimonials';
 
-const H2 = 'text-[44px] leading-[1.05] font-light tracking-[-.025em] text-black max-[900px]:text-[32px] max-[900px]:leading-[38px] max-[480px]:text-[26px] max-[480px]:leading-[32px]';
+const H2 = 'text-[40px] leading-[1.2] font-normal tracking-[-.01em] text-black max-[900px]:text-[32px] max-[480px]:text-[26px]';
 const BODY = 'text-[14px] leading-[24px] text-[#333]';
 const CARD = 'rounded-[12px] border border-[#e5e5e5] bg-white transition-[border-color,box-shadow,transform] duration-[250ms] hover:-translate-y-[3px] hover:border-[rgba(219,20,28,.35)] hover:shadow-[0_14px_28px_rgba(11,6,82,.08)]';
 // Navy icon tile that turns red when its card is hovered (card needs `group/card`).

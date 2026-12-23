@@ -1,4 +1,5 @@
 import Logo from './Logo';
+import FooterGroup from './FooterGroup';
 import { SITE, FOOTER_BLURB, DISCLAIMER } from '@/content/site';
 import { FOOTER_COLUMNS, LEGAL_LINKS } from '@/content/nav';
 
@@ -25,23 +26,20 @@ const ICONS = {
 export default function Footer() {
   return (
     <footer className="bg-blue text-white">
-      <div className="mx-auto grid max-w-[1320px] grid-cols-1 gap-[clamp(28px,4vw,48px)] px-[20px] pt-[clamp(48px,7vw,84px)] pb-[36px] navp:grid-cols-2 navd:grid-cols-[1.4fr_repeat(4,1fr)]">
-        <div>
-          <a href="/" className="mb-[22px] inline-block">
-            <Logo className="block h-[96px] w-[96px]" />
+      <div className="mx-auto max-w-[1320px] px-[20px] pt-[44px] pb-[28px] max-navd:pt-[32px]">
+        {/* Brand row: logo, blurb, contact and socials side by side on desktop. */}
+        <div className="grid items-start gap-[20px] border-b border-white/15 pb-[28px] navd:grid-cols-[auto_minmax(0,1.5fr)_minmax(0,1fr)_auto] navd:gap-[40px]">
+          <a href="/" className="inline-block">
+            <Logo className="block h-[64px] w-[64px]" />
           </a>
-          <p className="mb-[20px] max-w-[40ch] text-[14px] leading-[1.65] text-white/75">{FOOTER_BLURB}</p>
-          <ul className="mb-[20px] flex flex-col gap-[8px]">
-            <li className="text-[14px] leading-[1.6] text-white/75">
-              {SITE.address}
-              <br />
-              {SITE.poBox}
+          <p className="max-w-[62ch] text-[13px] leading-[1.6] text-white/75 max-navp:hidden">{FOOTER_BLURB}</p>
+          <ul className="flex flex-col gap-[4px] text-[13px] leading-[1.5]">
+            <li className="text-white/75">
+              {SITE.address}, {SITE.poBox}
             </li>
-            <li>
-              <a href={`tel:${SITE.phone}`} className="text-[15px] font-bold text-white hover:text-white/75">{SITE.phoneDisplay}</a>
-            </li>
-            <li>
-              <a href={SITE.emailHref} className="text-[14px] text-white hover:text-white/75">{SITE.email}</a>
+            <li className="flex flex-wrap gap-x-[16px]">
+              <a href={`tel:${SITE.phone}`} className="font-semibold text-white hover:text-white/75">{SITE.phoneDisplay}</a>
+              <a href={SITE.emailHref} className="text-white hover:text-white/75">{SITE.email}</a>
             </li>
           </ul>
           <div className="flex gap-[8px]">
@@ -53,7 +51,7 @@ export default function Footer() {
                 rel="noopener"
                 aria-label={s.label}
                 style={{ background: s.bg }}
-                className="flex h-[38px] w-[38px] items-center justify-center rounded-[10px] text-white hover:text-white hover:opacity-90 hover:-translate-y-[2px]"
+                className="flex h-[34px] w-[34px] items-center justify-center rounded-[9px] text-white hover:text-white hover:opacity-90 hover:-translate-y-[2px]"
               >
                 {ICONS[s.icon]}
               </a>
@@ -61,32 +59,26 @@ export default function Footer() {
           </div>
         </div>
 
-        {FOOTER_COLUMNS.map((col) => (
-          <div key={col.title}>
-            <h4 className="mb-[16px] font-mono text-[10px] font-medium uppercase tracking-[.16em] text-white/55">{col.title}</h4>
-            <ul className="flex flex-col gap-[9px]">
-              {col.items.map((l) => (
-                <li key={l.href}>
-                  <a href={l.href} className="text-[13.5px] text-white/85 hover:text-white">{l.title}</a>
-                </li>
-              ))}
-            </ul>
-          </div>
-        ))}
+        {/* Link columns; long lists run in two columns so none of them sets the height alone. */}
+        <div className="grid pt-[8px] navd:grid-cols-[2fr_1.15fr_2fr_0.8fr] navd:gap-x-[32px] navd:pt-[28px]">
+          {FOOTER_COLUMNS.map((col) => (
+            <FooterGroup key={col.title} title={col.title} items={col.items} split={col.items.length > 11} />
+          ))}
+        </div>
       </div>
 
-      <div className="mx-auto max-w-[1320px] border-t border-white/15 px-[20px] pt-[22px] pb-[34px]">
-        <div className="mb-[16px] flex flex-wrap items-center justify-between gap-[14px]">
-          <span className="text-[13px] text-white/60">© {SITE.since}–{new Date().getFullYear()} Time Machine Group | All rights reserved</span>
+      <div className="mx-auto max-w-[1320px] border-t border-white/15 px-[20px] pt-[16px] pb-[20px]">
+        <div className="mb-[8px] flex flex-wrap items-center justify-between gap-x-[14px] gap-y-[6px]">
+          <span className="text-[12px] text-white/60">© {SITE.since}–{new Date().getFullYear()} Time Machine Group | All rights reserved</span>
           <ul className="flex gap-[18px]">
             {LEGAL_LINKS.map((l) => (
               <li key={l.href}>
-                <a href={l.href} className="text-[13px] text-white/85 hover:text-white">{l.title}</a>
+                <a href={l.href} className="text-[12px] text-white/85 hover:text-white">{l.title}</a>
               </li>
             ))}
           </ul>
         </div>
-        <p className="max-w-[120ch] text-[11.5px] leading-[1.6] text-white/55">{DISCLAIMER}</p>
+        <p className="text-[11px] leading-[1.5] text-white/55">{DISCLAIMER}</p>
       </div>
     </footer>
   );

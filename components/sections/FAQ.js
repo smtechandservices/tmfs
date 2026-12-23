@@ -23,7 +23,7 @@ export default function FAQ({ content }) {
         <Reveal>
           <div className="navd:sticky navd:top-[100px]">
             <div className="mb-[14px] font-mono text-[11px] uppercase tracking-[.2em] text-black">{content.eyebrow}</div>
-            <h2 className="mb-[16px] text-pretty text-[clamp(36px,4.4vw,62px)] font-light leading-[1.05] tracking-[-.03em]">{content.title}</h2>
+            <h2 className="mb-[16px] text-pretty text-[clamp(28px,3vw,40px)] font-normal leading-[1.2] tracking-[-.01em]">{content.title}</h2>
             {content.intro && <p className="mb-[24px] max-w-[40ch] text-[16px] leading-[1.65] text-muted">{content.intro}</p>}
             {content.action && (
               <a

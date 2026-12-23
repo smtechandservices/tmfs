@@ -20,7 +20,7 @@ export default function Solutions({ head = PRACTICES_HEAD }) {
           <Eyebrow light className="mb-[20px]">
             {head.eyebrow}
           </Eyebrow>
-          <h2 className="mb-[24px] text-[clamp(36px,4.4vw,62px)] leading-[1.05] font-light tracking-[-.026em] text-white max-md:text-[32px]">{head.title}</h2>
+          <h2 className="mb-[24px] text-[clamp(28px,3vw,40px)] leading-[1.2] font-normal tracking-[-.01em] text-white max-md:text-[26px]">{head.title}</h2>
           <p className="max-w-[620px] text-[16px] leading-[1.72] text-white/80 max-md:text-[14.5px]">{head.intro}</p>
         </Reveal>
 

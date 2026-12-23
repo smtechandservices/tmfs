@@ -12,7 +12,7 @@ export default function Story({ content = STORY }) {
     >
       <div className="relative z-[1] mx-auto grid max-w-[1320px] grid-cols-[1.05fr_1fr] items-center gap-[96px] px-[24px] max-[1100px]:grid-cols-1 max-[1100px]:gap-[56px] max-md:gap-[32px]">
         <Reveal>
-          <h2 className="mb-[32px] text-[clamp(36px,4.4vw,62px)] leading-[1.05] font-light tracking-[-.026em] text-black max-md:text-[32px]">{title}</h2>
+          <h2 className="mb-[32px] text-[clamp(28px,3vw,40px)] leading-[1.2] font-normal tracking-[-.01em] text-black max-md:text-[26px]">{title}</h2>
           <p className="mb-[28px] border-l-[3px] border-brand pl-[22px] font-display text-[clamp(17px,1.5vw,21px)] leading-[1.55] font-normal tracking-[-.012em] text-black max-md:pl-[14px] max-md:text-[16px]">
             {pull}
           </p>

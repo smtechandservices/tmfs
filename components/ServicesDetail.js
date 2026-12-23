@@ -177,7 +177,7 @@ function Section({ section }) {
       )}
       <Reveal className="mb-[28px]">
         <div className="mb-[14px] font-mono text-[11px] uppercase tracking-[.2em] text-black">{section.eyebrow}</div>
-        <h2 className="max-w-[24ch] text-pretty text-[clamp(36px,4.4vw,62px)] font-light leading-[1.05] tracking-[-.03em]">{section.title}</h2>
+        <h2 className="max-w-[24ch] text-pretty text-[clamp(28px,3vw,40px)] font-normal leading-[1.2] tracking-[-.01em]">{section.title}</h2>
       </Reveal>
 
       {section.aside ? (

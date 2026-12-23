@@ -9,7 +9,7 @@ export default function Industries({ content = INDUSTRIES }) {
       <div className="mx-auto max-w-[1320px] px-[24px]">
         <Reveal className="relative z-[2] mb-[64px] max-w-[720px] max-md:mb-[36px]">
           <Eyebrow className="mb-[16px]">{content.eyebrow}</Eyebrow>
-          <h2 className="mb-[20px] text-[clamp(36px,4.4vw,62px)] leading-[1.05] font-light tracking-[-.026em] text-black">{content.title}</h2>
+          <h2 className="mb-[20px] text-[clamp(28px,3vw,40px)] leading-[1.2] font-normal tracking-[-.01em] text-black">{content.title}</h2>
           <p className="max-w-[560px] text-[15px] leading-[1.72] text-slate">{content.intro}</p>
         </Reveal>
         <div className="relative z-[2] grid grid-cols-4 gap-[20px] max-[1100px]:grid-cols-3 max-[1100px]:gap-[16px] max-[900px]:grid-cols-2 max-md:gap-[12px]">
